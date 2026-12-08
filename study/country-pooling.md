@@ -106,22 +106,20 @@ countries: an owner that is not linked counts as many.
 
 ## Offline rebuild
 
-Run from the checkout containing the model. Set `input_repo` to the absolute
-path to a directory containing the stored `data/` tree. The probe uses the
-matcher and tracked audience summary from the model checkout. Use a fresh
-temporary directory so the probe rebuilds its Curlie matches from the archive.
+`python3 rebuild.py` runs this step with all the others. Alone, from the
+repository with the stored data in `data/`:
 
 ```sh
 work=$(mktemp -d)
-python3 -I -B study/probe-20261113/analyze.py "$input_repo" "$work" > "$work/probe.log"
-LC_ALL=en_US.UTF-8 Rscript scripts/country_pooling.R "$input_repo" \
+python3 -I -B scripts/news_like.py sets "$work/news_sets.json"
+LC_ALL=en_US.UTF-8 Rscript scripts/country_pooling.R "$PWD" \
   "$work/news_sets.json" "$work/country-pooling.csv"
 cmp study/country-pooling.csv "$work/country-pooling.csv"
 ```
 
 The analysis used R 4.6.2, mgcv 1.9-4 and jsonlite 2.0.0. The probe rules marked 6,101
-names news-like using the stored Curlie archive and the 2026-11-14 Wikidata
-facts. This is the rebuilt signal on those inputs. The original probe note
+names news-like using the stored Curlie matches and the 2026-11-14 Wikidata
+facts; matching again from the Curlie archive gave the same `news_sets.json`. This is the rebuilt signal on those inputs. The original probe note
 reports its earlier Wikidata snapshot.
 
 | Input | SHA-256 |
@@ -129,7 +127,8 @@ reports its earlier Wikidata snapshot.
 | `data/derived/domaininfo-names.csv` | `da0a24ad5739af7da5b0b2e49efafba148410ebabacc5ebb32732d7b25924512` |
 | `data/derived/crux-features.csv` | `1aad29bc21306c4d766234642a6cd9a1c3bc70f66048ac5b5643c62ed04220ee` |
 | `data/derived/wikidata-facts.csv` | `10e46a40f9ba1ea242c3470db1c68b7bc77af19e21626ac5be9ed05aa6aaf3a1` |
-| `data/raw/curlie-20260202/curlie-rdf-all.tar.gz` | `696098a50485445886e763c70f330a32e9214036316b0d66e67dbd54a71b0e04` |
+| `data/derived/curlie-columns.csv` | `3f0379746ef3a3c5cfceb26dc5ba81a5b46efa4d8a290e6c21ffc0911049163d` |
+| `data/raw/curlie-20260202/curlie-rdf-all.tar.gz` (not published) | `696098a50485445886e763c70f330a32e9214036316b0d66e67dbd54a71b0e04` |
 | Rebuilt `news_sets.json` | `c8ffa9a9c05df46ab396d91745d2afc4f77049beb6575bc07e3b2f98e517787e` |
 
 The geographical lookup is the English [UN M49 overview](https://unstats.un.org/unsd/methodology/m49/overview/)

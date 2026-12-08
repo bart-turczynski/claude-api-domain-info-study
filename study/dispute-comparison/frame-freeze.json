@@ -1,10 +1,10 @@
 {
   "frozen_at_utc": "2026-12-04T08:54:02Z",
   "sha256": {
-    "cases.csv": "b1ff200bb20c8e2b04d8e18aca46c3122a9e4b6e58eaefa8f4b2167da94da8ee",
+    "cases.csv": "2982111101b35544214f190e389fba362cfbfed399966cc51e0e183f9f5877e2",
     "parties.csv": "63ed4e8eb3cbb71714670a227111c7dbde295e4a781bb39b615be6a5a064960c",
     "sites.csv": "4d11728c938cf02da02703a3598a2b95a98d1a4da108249a865df31a0ba17a13",
     "searches.csv": "5d47f40e847e4a5d7a26c121e2be62e5358a45b17da922cd364f7c62fbaf3adf"
   },
-  "note": "2026-12-08: the hash of cases.csv was redone after an internal reference in the note of its first row was reworded; nothing else in the frame changed."
+  "note": "2026-12-08: the hash of cases.csv was redone after internal references in its note column were reworded and the notes of A-D01 and A-D11, which hold commas, were put in quotes; nothing else in the frame changed."
 }

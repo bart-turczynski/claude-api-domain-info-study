@@ -36,9 +36,9 @@ def largest_move(design, size):
 
 
 def corrected(blind, fixed):
-    """Second-pass rows with a changed label; a row that was only saved again does not count."""
+    """Second-pass rows with a changed label; a row only saved again, or with another note, does not count."""
     was = {r["name"]: r for r in blind}
-    return sum(any(r[k] != was[r["name"]][k] for k in r if k != "labelled_at") for r in fixed)
+    return sum(any(r[f"{k}_human2"] != was[r["name"]][f"{k}_human2"] for k in rs.COMPARED) for r in fixed)
 
 
 def repeat_agreement(full, repeat, field="news_publisher_haiku"):

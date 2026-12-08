@@ -27,7 +27,7 @@ Everything is rebuilt from stored data. Nothing is downloaded and the endpoint i
    python3 rebuild.py
    ```
 
-`rebuild.py` runs every analysis, then the tables, the figures, the check of each number in the paper against its result, and the paper itself (`paper/build/`). It ends by comparing each result with the stored one, byte for byte: "N of N results are the same: OK".
+`rebuild.py` runs every analysis, then the tables, the figures, the check of each number in the paper against its result, and the paper itself (`paper/build/`). It ends by comparing the hash of each result with the one in `study/results.sha256`: "N of N results are the same: OK".
 
 - `--quick` leaves out the one slow test (about 20 minutes). `--no-paper` stops before the PDF. `--list` prints the steps.
 - The results need Python 3.9 or later (no packages) and R with mgcv and jsonlite. `renv.lock` holds the R versions used (R 4.6.2).
@@ -57,7 +57,7 @@ Start with `study/limits.md` for what the run can and cannot show.
 
 ## What is left out
 
-- Copies of web pages, and text quoted from them. `study/country-explain/eu-owner-pages.csv` lists the address, date and hash of each page read for the owner record.
+- Copies of web pages, and the passages copied from them as evidence. The deal and lawsuit records still quote a few short phrases from announcements and page footers. `study/country-explain/eu-owner-pages.csv` lists the address, date and hash of each page read for the owner record.
 - The free-text notes of the human labels, since some quote pages.
 - The entries of the Common Crawl opt-out ledger for sites outside the top 100,000. No result uses them.
 - 150 phishing hostnames from OpenPhish, whose terms do not allow sharing. The paper reports the outcome only.

@@ -52,7 +52,7 @@ The frame is built without reading any `can_fetch` value. Outcomes are joined on
 
 ## Outcome exposure before this plan (disclosed)
 
-This plan is pre-specified but not blind. Known before writing it: aggregate refusal rates (news-like 17.7%, by country and rank band, the probe and digest); deal-holders' rate (105 of 155); the AGEN fresh answers for the A parties (4 of 15 publisher sites, 2026-12-03); individual answers named in earlier documents (for example `nyt.com`, `transfermarkt.*`, the copyright-services lists; one further example was removed on 2026-12-04 because it is a reference-sample name). The V frame is not yet built and its members' answers have not been read as a group.
+This plan is pre-specified but not blind. Known before writing it: aggregate refusal rates (news-like 17.7%, by country and rank band, the probe and digest); deal-holders' rate (105 of 155); the sibling project's fresh answers for the A parties (4 of 15 publisher sites, 2026-12-03); individual answers named in earlier documents (for example `nyt.com`, `transfermarkt.*`, the copyright-services lists; one further example was removed on 2026-12-04 because it is a reference-sample name). The V frame is not yet built and its members' answers have not been read as a group.
 
 ## Main caveat
 
