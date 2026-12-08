@@ -1,0 +1,2 @@
+on the blocklist: 1326 domains, 1065 with a clear answer, 320 refused or challenged the bot (30.05%)
+not on the blocklist: 26138 domains, 18112 with a clear answer, 2098 refused or challenged the bot (11.58%)

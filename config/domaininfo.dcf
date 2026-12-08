@@ -1,0 +1,57 @@
+# Claude domain_info settings for the Tranco top 100k run (R/domaininfo.R).
+# Pacing and stop rules are news-ai-access
+# config/domaininfo.dcf's, used for its 2026-11-10 run (49,913 names, 0.75 s
+# per name, 45 answers of 429).
+#
+# Only a line with "#" in its first column is a comment. Blank lines are
+# dropped.
+
+# The endpoint Claude Code's WebFetch preflight calls (2.1.322): one bare host
+# per request in the domain parameter; answers {"domain", "can_fetch"}.
+endpoint: https://api.anthropic.com/api/web/domain_info
+
+# The study's tag, as in news-ai-access config/fetch.dcf, and where the run is
+# made from (recorded in run.dcf).
+user_agent: claude-domain-info-study/0.1 (+https://turczynski.pl/bot)
+vantage: vps
+
+# The Tranco list: the standard daily list with the pay-level-domain filter
+# on (filterPLD on, no TLD filter, Dowdall over crux, farsight, majestic,
+# radar, umbrella; 2026-10-13 to 2026-11-11), created 2026-11-11T22:00:02Z.
+# The stored file is the first 100,000 rows of
+# https://tranco-list.eu/download/PY2NJ/1000000 (inputs/tranco/README.md).
+tranco_list_id: PY2NJ
+tranco_file: inputs/tranco/tranco_PY2NJ-top100k.csv
+top_n: 100000
+
+# Where `Rscript run.R --refetch` stores the run (resumed if it is there).
+run_dir: data/raw/domaininfo-tranco-PY2NJ
+
+# One request at a time, a uniform random wait between requests. On
+# 2026-11-03 the endpoint answered 429 at four starts a second and held at
+# one every 0.55 s with four workers.
+interval_min_s: 0.4
+interval_max_s: 1.0
+seed: 20261112
+timeout_s: 20
+
+# A 429 waits Retry-After (at least retry_after_min_s) and asks again. A 5xx
+# or transport failure waits Retry-After or retry_base_s times the attempt,
+# whichever is longer, up to max_attempts tries; any other status is final,
+# and a later resume asks that name again. The run stops after
+# max_consecutive_429 answers of 429 in a row, after max_consecutive_failures
+# failed requests in a row (anything but a 200 with a readable answer), or
+# when Retry-After asks for more than retry_after_cap_s; the entry point
+# resumes it after stop_pause_s (or the longer Retry-After, up to 6 hours),
+# and gives up after max_stops stops in a row that answered no name.
+retry_after_min_s: 5
+retry_after_cap_s: 600
+max_consecutive_429: 5
+max_consecutive_failures: 20
+max_attempts: 3
+retry_base_s: 30
+stop_pause_s: 900
+max_stops: 8
+
+# Where `Rscript run.R` writes the table and counts.
+derived_dir: data/derived

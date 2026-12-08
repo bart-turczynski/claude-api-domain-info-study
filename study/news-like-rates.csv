@@ -1,0 +1,46 @@
+group,band,names,refused
+all,all,100000,1692
+all,1-1k,1000,51
+all,1k-10k,9000,363
+all,10k-50k,40000,823
+all,50k-100k,50000,455
+news-like,all,6101,1076
+news-like,1-1k,72,33
+news-like,1k-10k,863,255
+news-like,10k-50k,3023,534
+news-like,50k-100k,2143,254
+other,all,93899,616
+other,1-1k,928,18
+other,1k-10k,8137,108
+other,10k-50k,36977,289
+other,50k-100k,47857,201
+wikidata: university,all,1074,0
+wikidata: public university,all,680,0
+wikidata: government agency,all,486,0
+ending: .gov,all,457,0
+ending: .edu,all,823,0
+suffix: ac.id,all,86,0
+suffix: ac.in,all,77,0
+suffix: ac.jp,all,83,0
+suffix: ac.uk,all,154,0
+suffix: edu,all,823,0
+suffix: edu.au,all,50,0
+suffix: edu.cn,all,131,0
+suffix: edu.pk,all,43,0
+suffix: edu.tr,all,43,0
+suffix: edu.tw,all,80,0
+suffix: go.id,all,66,0
+suffix: go.jp,all,79,0
+suffix: gob.mx,all,49,0
+suffix: gov,all,457,0
+suffix: gov.au,all,78,0
+suffix: gov.br,all,196,0
+suffix: gov.cn,all,123,0
+suffix: gov.co,all,48,0
+suffix: gov.in,all,281,0
+suffix: gov.tr,all,66,0
+suffix: gov.tw,all,49,0
+suffix: gov.uk,all,97,1
+"covered: Wikidata, or Curlie for the site itself",all,36080,1393
+covered: no Wikidata and no Curlie match of any kind,all,61937,274
+label: transfermarkt,all,24,23

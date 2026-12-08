@@ -1,0 +1,151 @@
+name,state,mark_claude,mark_codex,mark_gemini,final_mark,settled_by,owner,source,access_date,reason
+idealo.at,at,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+willhaben.at,at,no tie found,no tie found,no tie found,no tie found,agreement,Styria Digital Marketplaces GmbH,https://www.willhaben.at/iad/impressum,2026-12-07,No allowed source describes any of these owners as a publisher or broadcaster.
+dpgmedia.be,be,tied,tied,tied,tied,agreement,DPG Media,Q63020424,2026-12-07,The site of the group itself; the item's official website is a deeper page of it.
+immovlan.be,be,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+mobilevikings.be,be,no tie found,no tie found,no tie found,no tie found,agreement,Mobile Vikings nv,https://mobilevikings.be/nl/,2026-12-07,Wikidata describes a telecommunications company and names no owner.
+transfermarkt.be,be,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.be/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+abv.bg,bg,tied,tied,tied,tied,agreement,Net Info AD,Q12270984 Q12288203,2026-12-07,The second item calls the parent a media company.
+dariknews.bg,bg,tied,tied,tied,tied,agreement,„Нет Инфо” ЕАД,https://dariknews.bg/terms Q12288203,2026-12-07,The item describes a media company; Wikidata names another media company as owner.
+edna.bg,bg,tied,tied,tied,tied,agreement,„Нет Инфо” ЕАД,https://www.edna.bg/terms/ Q12288203,2026-12-07,The item describes a media company.
+gong.bg,bg,tied,tied,tied,tied,agreement,Нет Инфо ЕАД,https://gong.bg/terms Q12288203,2026-12-07,The item describes a media company.
+grabo.bg,bg,no tie found,no tie found,no tie found,no tie found,agreement,„Грабо Медия” АД,https://grabo.bg/,2026-12-07,The company name alone does not make it a media group; no source names an owner and there is no Wikidata item.
+netinfo.bg,bg,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: redirects off the domain, no Wikidata item"
+sinoptik.bg,bg,tied,tied,tied,tied,agreement,Net Info AD,Q41529422 Q12288203,2026-12-07,The second item calls the parent a media company.
+vesti.bg,bg,tied,tied,tied,tied,agreement,Net Info AD,Q61140608 Q12288203,2026-12-07,The second item describes a media company.
+akcniceny.cz,cz,tied,tied,tied,tied,agreement,"MAFRA, a.s.",https://www.akcniceny.cz/ Q6714157,2026-12-07,The item describes a media company and publishing house.
+emimino.cz,cz,tied,tied,tied,tied,agreement,"MAFRA, a.s.",https://www.emimino.cz/ Q6714157,2026-12-07,The item describes a media company and publishing house.
+expres.cz,cz,tied,tied,tied,tied,agreement,MAFRA,Q49037620 Q6714157,2026-12-07,The second item describes a media company and publishing house.
+mafra.cz,cz,tied,tied,tied,tied,agreement,MAFRA,Q6714157,2026-12-07,The site of the group itself.
+ard-text.de,de,tied,tied,tied,tied,agreement,Rundfunk Berlin-Brandenburg,Q18640146 Q19899,2026-12-07,The second item describes a public broadcaster.
+ardaudiothek.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"ambiguous: the pages redirect off the domain; the Wikidata items are single podcasts and programmes on deeper pages, which hint at a tie but do not describe the site"
+azubiyo.de,de,tied,tied,tied,tied,agreement,FUNKE Mediengruppe,https://www.azubiyo.de/arbeitgeber/kontakt/ Q137317,2026-12-07,The item describes a media and newspaper company.
+beck-shop.de,de,tied,tied,tied,tied,agreement,Verlag C.H.BECK,https://www.beck-shop.de/über-uns/content/5251/ Q896837,2026-12-07,The item describes a book publisher.
+beck.de,de,tied,tied,tied,tied,agreement,Verlag C.H.Beck GmbH & Co. KG,https://rsw.beck.de/verlag Q896837,2026-12-07,The site of the group itself.
+burda-forward.de,de,tied,tied,tied,tied,agreement,BurdaForward GmbH,https://www.burda-forward.de/company,2026-12-07,The site of the group itself; the page names Hubert Burda Media as its parent.
+businessinsider.de,de,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.businessinsider.de/informationen/impressum/ Q286707,2026-12-07,"The item describes Business Insider as an online newspaper with sites in other countries, owned by Axel Springer SE."
+chefkoch.de,de,tied,tied,tied,tied,agreement,FUNKE Mediengruppe,https://www.chefkoch.de/impressum Q137317,2026-12-07,"The item describes a media and newspaper company; Wikidata names another publisher, Gruner + Jahr, as owner."
+cyberport.de,de,tied,tied,tied,tied,agreement,Hubert Burda Media Holding,Q1147187 Q459029,2026-12-07,"Two ownership statements have ended, a third has no end; the second item describes a media company."
+daserste.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: redirects off the domain, no Wikidata item in the extract (the script keeps none when more than 20 match; see README.md)"
+daskochrezept.de,de,no tie found,no tie found,no tie found,no tie found,agreement,BurdaVerlag Publishing GmbH,https://www.daskochrezept.de/nutzungsbedingungen,2026-12-07,"Only the company's name points to publishing, which the rubric does not accept; no Wikidata item."
+einfachbacken.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: the imprint, terms and privacy pages hold no readable operator, no Wikidata item"
+esquire.de,de,tied,tied,tied,tied,agreement,Hubert Burda Media,https://www.esquire.de/ueber-uns Q459029,2026-12-07,The item describes a media company.
+finanzen100.de,de,unresolved,unresolved,no tie found,unresolved,maintainer,BurdaForward GmbH,https://www.finanzen100.de/static/impressum_de1520ce-ea50-4e1a-94d3-4c0c9d430e15.html,2026-12-07,"ambiguous: the imprint lists press titles as further offers and partners of the company, without saying which are its own; no Wikidata item (rule C: press titles are shown but the source does not say they are the group's)"
+fr-online.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,page unreachable: redirects off the domain; the only Wikidata item is an association on a deeper page
+funkemedien.de,de,tied,tied,tied,tied,agreement,FUNKE Mediengruppe,https://www.funkemedien.de/de/mediengruppe/ueber-funke,2026-12-07,The site of the group itself.
+ga.de,de,tied,tied,tied,tied,agreement,General-Anzeiger Bonn GmbH,https://ga.de/verlag/impressum/impressum_aid-86621835,2026-12-07,The terms also cover print subscriptions of the same company.
+idealo.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+imtest.de,de,tied,tied,tied,tied,agreement,FUNKE Mediengruppe,https://www.imtest.de/ Q137317,2026-12-07,The item describes a media and newspaper company.
+instyle.de,de,tied,tied,tied,tied,agreement,Hubert Burda Media,https://www.instyle.de/ueber-uns Q459029,2026-12-07,The item describes a media company.
+jameda.de,de,no tie found,no tie found,no tie found,no tie found,agreement,DocPlanner Group,https://www.jameda.de/impressum,2026-12-07,No allowed source describes DocPlanner as a publisher or broadcaster.
+markt.de,de,no tie found,no tie found,no tie found,no tie found,agreement,markt.de GmbH & Co. KG,https://www.markt.de/nutzungsbedingungen.htm,2026-12-07,No source names an owner of the company.
+nebenan.de,de,no tie found,no tie found,no tie found,no tie found,agreement,Hubert Burda Media Holding,Q51954410 Q108916306,2026-12-07,"The operator Good Hood has this owner, but no source in the extract describes the owner as a publisher or broadcaster."
+netdoktor.de,de,tied,tied,tied,tied,agreement,Hubert Burda Media Holding,Q1274507 Q459029,2026-12-07,The second item describes a media company; the pages name BurdaVerlag Publishing GmbH as operator.
+playboy.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 402, no Wikidata item"
+reisereporter.de,de,no tie found,no tie found,no tie found,no tie found,agreement,,Q69469177,2026-12-07,No page could be read; the Wikidata item of the site names no owner.
+sol.de,de,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+swr3.de,de,tied,tied,tied,tied,agreement,Südwestrundfunk,Q2208789 Q700133,2026-12-07,The item describes the radio station whose site this is; the second item describes a public broadcaster.
+vox.de,de,tied,tied,tied,tied,agreement,RTL Group,Q684981 Q921159,2026-12-07,"The item's official website is the site's index page, so it describes the site's operator."
+weekli.de,de,no tie found,no tie found,no tie found,no tie found,agreement,yack.rocks GmbH,https://www.weekli.de/i/impressum,2026-12-07,"The newspapers the home page names are cooperation partners, which is not a tie."
+euroinvestor.dk,dk,tied,tied,tied,tied,agreement,Berlingske Media,https://www.euroinvestor.dk/ Q821913,2026-12-07,The item describes a publishing house and media company.
+autoscout24.es,es,tied,tied,tied,tied,agreement,Grupo Vocento,https://www.autoscout24.es/empresa/privacidad/ Q1337706,2026-12-07,"The page names Sumauto as operator; the item lists press, television and radio as the group's products."
+gaceta.es,es,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+idealo.es,es,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+prensaiberica.es,es,tied,tied,tied,tied,agreement,Prensa Ibérica,Q6426448,2026-12-07,The site of the group itself.
+revistavanityfair.es,es,tied,tied,tied,tied,agreement,Condé Nast,https://www.revistavanityfair.es/info/quienes-somos,2026-12-07,
+transfermarkt.es,es,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.es/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+traveler.es,es,tied,tied,tied,tied,agreement,Condé Nast,https://www.traveler.es/info/condiciones-de-uso,2026-12-07,Ediciones Condé Nast S.L. runs the site.
+unidadeditorial.es,es,tied,tied,tied,tied,agreement,Unidad Editorial,https://www.unidadeditorial.es/corporativo.aspx?id=corporativa,2026-12-07,The site of the group itself.
+werstreamt.es,es,tied,tied,tied,tied,agreement,FUNKE Mediengruppe,https://www.werstreamt.es/ Q137317,2026-12-07,The item describes a media and newspaper company.
+6play.fr,fr,unresolved,unresolved,unresolved,unresolved,agreement,,,,"ambiguous: the pages redirect off the domain; the Wikidata items are programmes and one channel of the M6 group on deeper pages, which hint at a tie but do not describe the site"
+autonews.fr,fr,tied,tied,tied,tied,agreement,Horyzon,https://www.autonews.fr/,2026-12-07,The page lists the group's other titles and calls them media.
+cadremploi.fr,fr,tied,tied,tied,tied,agreement,Groupe Figaro,Q2932776 Q70442343,2026-12-07,The second item describes a media company.
+cotemaison.fr,fr,tied,no tie found,no tie found,tied,maintainer,Côté Maison SAS,https://www.cotemaison.fr/ https://www.cotemaison.fr/page/mentions-legales,2026-12-07,"Rule B: the site belongs to a newspaper or magazine that its operator publishes. The company that runs the site sells subscriptions and back issues of the magazine; its ownership by Prisma Media ended on 2026-03-31. Supporting note, outside the allowed sources and not the basis of the mark: https://www.vivendi.com/en/our-assets/v-collection/ (read 2026-12-07) lists Côté Maison in the V Collection portfolio, part of Vivendi since March 2026."
+francetv.fr,fr,unresolved,unresolved,unresolved,unresolved,agreement,,,,"ambiguous: the pages redirect off the domain; the only Wikidata item is one programme of France 2 on a deeper page, which hints at a tie but does not describe the site"
+francetvinfo.fr,fr,unresolved,unresolved,unresolved,unresolved,agreement,,,,"ambiguous: the pages redirect off the domain; the Wikidata items are single programmes on deeper pages, which hint at a tie but do not describe the site"
+idealo.fr,fr,no tie found,no tie found,no tie found,no tie found,agreement,,Q1630943,2026-12-07,No page could be read; the Wikidata item of the site names no owner.
+lacremedugaming.fr,fr,tied,tied,tied,tied,agreement,Groupe Reworld Media,https://www.lacremedugaming.fr/mentions-legales Q18415186,2026-12-07,The item describes a media conglomerate.
+larepubliquedespyrenees.fr,fr,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: endless redirects, no Wikidata item"
+lemondeducampingcar.fr,fr,tied,tied,tied,tied,agreement,Editions Larivière,https://www.lemondeducampingcar.fr/mentions-legales Q3579390,2026-12-07,The item describes a publishing house.
+letour.fr,fr,no tie found,no tie found,no tie found,no tie found,agreement,Amaury Sport Organisation,https://www.letour.fr/en/copyrights Q372681,2026-12-07,"The item names Éditions Philippe Amaury as parent organization, but no source in the extract describes that company."
+lumni.fr,fr,tied,tied,tied,tied,agreement,France Télévisions,Q101568794 Q1124861,2026-12-07,The second item describes a public television group; the legal notice names it as publisher of the service.
+maison-travaux.fr,fr,tied,tied,tied,tied,agreement,Groupe Reworld Media,https://www.maison-travaux.fr/mentions-legales-maison-travaux Q18415186,2026-12-07,The item describes a media conglomerate.
+marieclaire.fr,fr,tied,tied,tied,tied,agreement,MARIE CLAIRE ALBUM S.A.S.,"https://www.marieclaire.fr/,mentions-legales,20214,1711.asp Q112247862",2026-12-07,The item gives the company's industry as the publication of journals and periodicals.
+nationalgeographic.fr,fr,tied,tied,tied,tied,agreement,National Geographic Partners,https://www.nationalgeographic.fr/ Q57155167,2026-12-07,The item describes a media company and publishing house.
+naturabuy.fr,fr,no tie found,no tie found,no tie found,no tie found,agreement,NATURABUY SAS,https://www.naturabuy.fr/mentions-legales.html,2026-12-07,No source names an owner; no Wikidata item.
+nextplz.fr,fr,tied,tied,tied,tied,agreement,Groupe Reworld Media,https://www.nextplz.fr/conditions-generales Q18415186,2026-12-07,The page says the publisher is part of this group; the item describes a media conglomerate.
+parents.fr,fr,tied,tied,tied,tied,agreement,Uni-Médias,https://www.parents.fr/mentions-legales-77655,2026-12-07,
+positivr.fr,fr,tied,unresolved,unresolved,unresolved,maintainer,groupe HORYZON,https://positivr.fr/,2026-12-07,"ambiguous: the page says the site belongs to the group and shows press titles beside that line, but does not say that they are the group's (rule C: press titles are shown but the source does not say they are the group's)"
+sacem.fr,fr,no tie found,no tie found,no tie found,no tie found,agreement,SACEM,Q1806936,2026-12-07,"No page could be read; the Wikidata item describes a copyright collective, not a publisher or broadcaster."
+santemagazine.fr,fr,tied,tied,tied,tied,agreement,Uni-Médias,https://www.santemagazine.fr/mentions-legales-201352,2026-12-07,
+sfr.fr,fr,unresolved,no tie found,no tie found,no tie found,maintainer,Altice France,Q218765 Q20967159,2026-12-07,"Rule E: a company name or the word publisher alone is no evidence. Only the names of two subsidiaries of the parent point to press or broadcasting; no source describes either, or the parent, that way."
+transfermarkt.fr,fr,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.fr/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+zdnet.fr,fr,tied,tied,tied,tied,agreement,Groupe Reworld Media,https://www.zdnet.fr/mentions-legales Q18415186,2026-12-07,The item describes a media company.
+zoomcar.fr,fr,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+gastronomos.gr,gr,tied,tied,tied,tied,agreement,ΝΕΕΣ ΚΑΘΗΜΕΡΙΝΕΣ ΕΚΔΟΣΕΙΣ ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.,https://www.gastronomos.gr/ https://www.gastronomos.gr/privacy-policy/,2026-12-07,The home page names the company as owner; its privacy policy covers subscribers of its newspaper.
+kathimerini.gr,gr,tied,tied,tied,tied,agreement,ΝΕΕΣ ΚΑΘΗΜΕΡΙΝΕΣ ΕΚΔΟΣΕΙΣ ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.,https://www.kathimerini.gr/aboutus/,2026-12-07,The company that owns the site publishes the printed newspaper.
+transfermarkt.gr,gr,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.gr/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+vogue.gr,gr,tied,no tie found,no tie found,tied,maintainer,ΝΕΕΣ ΚΑΘΗΜΕΡΙΝΕΣ ΕΚΔΟΣΕΙΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ,https://vogue.gr/masthead/ https://vogue.gr/oroi-chrisis/,2026-12-07,"Rule B: the site belongs to a newspaper or magazine that its operator publishes. The masthead names the company as owner; the terms say it runs the site, the site of the magazine of the same name."
+njuskalo.hr,hr,tied,tied,tied,tied,agreement,Styria Media Group AG,https://about.njuskalo.hr/,2026-12-07,
+akcios-ujsag.hu,hu,tied,tied,tied,tied,agreement,Central Médiacsoport Zrt.,https://akcios-ujsag.hu/rolunk/,2026-12-07,The next sentence calls it a publisher of online and print brands.
+kiskegyed.hu,hu,tied,tied,tied,tied,agreement,IndaNext Hungary Kft.,https://www.kiskegyed.hu/kiskegyed-magyarorszag-legnepszerubb-noi-oldal/tq0kmyt,2026-12-07,
+nlc.hu,hu,tied,tied,tied,tied,agreement,Central Médiacsoport Zrt.,https://nlc.hu/ Q56378879,2026-12-07,The page lists the site beside the company's other titles; the item lists press titles among its products.
+nosalty.hu,hu,tied,tied,tied,tied,agreement,Central Médiacsoport Zrt.,https://www.nosalty.hu/felhasznalasi-feltetelek,2026-12-07,The terms name the company as the site's operator and describe it and its group in these words.
+rtlplusz.hu,hu,tied,tied,tied,tied,agreement,RTL Hungary,Q85284659 Q42008484,2026-12-07,The second item describes a media company.
+startlap.hu,hu,tied,no tie found,tied,tied,maintainer,Central Médiacsoport Zrt.,https://www.startlap.hu/impresszum/ Q56378879,2026-12-07,Rule A: a source that lists the company's own newspapers or magazines counts as describing it as a publisher. The imprint names the company as publisher and the company's item lists its press titles.
+vezess.hu,hu,tied,no tie found,tied,tied,maintainer,Central Médiacsoport Zrt.,https://www.vezess.hu/impresszum/ Q56378879,2026-12-07,Rule A: a source that lists the company's own newspapers or magazines counts as describing it as a publisher. The imprint names the company as publisher and the company's item lists its press titles.
+dublinlive.ie,ie,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: redirects off the domain, no Wikidata item"
+formulapassion.it,it,unresolved,unresolved,unresolved,unresolved,agreement,GEDI Digital S.r.l.,https://www.formulapassion.it/contatti,2026-12-07,"ambiguous: the home page says it is part of a group whose name is not readable, and no source describes the named publisher"
+gedi.it,it,tied,tied,tied,tied,agreement,GEDI Gruppo Editoriale S.p.A,https://www.gedi.it/it/chi-siamo/il-gruppo-gedi,2026-12-07,The site of the group itself.
+gqitalia.it,it,tied,tied,tied,tied,agreement,Edizioni Condé Nast S.p.A.,https://www.gqitalia.it/news/article/condizioni-di-utilizzo Q119777209,2026-12-07,The item describes a publishing house in Milan; the terms mention the company's print titles.
+idealo.it,it,no tie found,no tie found,no tie found,no tie found,agreement,,Q1630943,2026-12-07,No page could be read; the Wikidata item of the site names no owner.
+kataweb.it,it,tied,tied,tied,tied,agreement,GEDI Gruppo Editoriale,Q3813307 Q1379906,2026-12-07,The second item describes a publishing group.
+marieclaire.it,it,tied,tied,tied,tied,agreement,Hearst Magazines Italia,https://www.marieclaire.it/ Q81173382,2026-12-07,The item describes a publishing house owned by a mass media group.
+raiplaysound.it,it,tied,tied,tied,tied,agreement,RAI,Q3928792 Q19616,2026-12-07,
+redd.it,it,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: redirects off the domain, no Wikidata item"
+transfermarkt.it,it,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.it/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+lasi.lv,lv,tied,tied,tied,tied,agreement,"AS ""Latvijas Mediji""",https://lasi.lv/ Q136557446,2026-12-07,The item describes a publishing house.
+autotrack.nl,nl,no tie found,unresolved,no tie found,no tie found,maintainer,AutoScout24 Nederland B.V.,https://www.autotrack.nl/over-autotrack,2026-12-07,"Rule D: the site's own page says the ownership ended. The page says the site was taken over by AutoScout24 in 2025, after DPG Media and Mediahuis; the Wikidata item still names De Persgroep, without an end date."
+deondernemer.nl,nl,tied,tied,tied,tied,agreement,DPG Media,https://www.deondernemer.nl/colofon Q63020424,2026-12-07,The item describes a media publisher.
+dpgmedia.nl,nl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: redirects off the domain, no Wikidata item"
+dumpert.nl,nl,tied,tied,tied,tied,agreement,MediaHuis Nederland B.V.,https://www.dumpert.nl/ Q2727854,2026-12-07,The page names the company as rights holder; the item describes it as a media company.
+gaspedaal.nl,nl,no tie found,no tie found,no tie found,no tie found,agreement,AutoScout24 Nederland B.V.,https://www.gaspedaal.nl/blog/over-gaspedaal/wie-zijn-wij/over-ons,2026-12-07,The page gives DPG Media and Mediahuis as owners before 2025 only.
+geenstijl.nl,nl,tied,tied,tied,tied,agreement,Mediahuis Nederland,Q2657343 Q2727854,2026-12-07,The second item describes a media company; the pages name GS Magenta B.V. as publisher and say nothing about its owner.
+indebuurt.nl,nl,tied,tied,tied,tied,agreement,DPG Media,Q107604339 Q63020424,2026-12-07,The second item describes a media publisher.
+independer.nl,nl,no tie found,no tie found,no tie found,no tie found,agreement,,Q15876656,2026-12-07,No page could be read; the Wikidata item of the site names no owner.
+jmouders.nl,nl,tied,tied,tied,tied,agreement,Mediahuis Nederland B.V.,https://www.jmouders.nl/ Q2727854,2026-12-07,The contact page gives the same company as the editors' address; the item describes a media company.
+manners.nl,nl,tied,tied,tied,tied,agreement,Mediahuis Nederland B.V.,https://www.manners.nl/ Q2727854,2026-12-07,The contact page gives the same company as the editors' address; the item describes a media company.
+transfermarkt.nl,nl,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.nl/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+vtwonen.nl,nl,tied,tied,tied,tied,agreement,DPG Media,https://www.vtwonen.nl/ Q63020424,2026-12-07,The item describes a media publisher.
+avanti24.pl,pl,unresolved,tied,tied,tied,maintainer,Agora SA,Q9162909 Q395389,2026-12-07,Rule B: the site belongs to a newspaper or magazine that its operator publishes. No page could be read (robots.txt disallows); the item is the magazine whose official website is on this domain.
+domy.pl,pl,no tie found,no tie found,no tie found,no tie found,agreement,Grupa Morizon-Gratka Sp. z o.o.,https://domy.pl/kontakt,2026-12-07,"The pages name the operator but no owner, and no item of the same company was found."
+eurozet.pl,pl,tied,tied,tied,tied,agreement,Grupa Eurozet,https://www.eurozet.pl/,2026-12-07,The site of the group itself.
+gazeta.pl,pl,no tie found,no tie found,no tie found,no tie found,agreement,,Q9266327,2026-12-07,No page could be read; the Wikidata item of the site names no owner.
+gratka.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,Q9275962 Q2153892,2026-12-07,The second item describes a publisher; the home page names the same parent.
+helios.pl,pl,tied,tied,tied,tied,agreement,Agora S.A.,https://helios.pl/o-nas,2026-12-07,
+jakdojade.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: the pages hold only a script notice and do not say who runs the site, no Wikidata item"
+lamoda.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,https://lamoda.pl/o-nas Q2153892,2026-12-07,The item describes a publisher.
+medonet.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,https://www.medonet.pl/ Q2153892,2026-12-07,The item describes a publisher.
+moto.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: robots.txt disallows, no Wikidata item"
+ofeminin.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,https://www.ofeminin.pl/o-nas Q2153892,2026-12-07,The item describes a publisher.
+onet.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,https://polityka-prywatnosci.onet.pl/regulamin.html Q2153892,2026-12-07,The item describes a publisher that also owns Fakt and Newsweek Polska.
+opineo.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: robots.txt disallows, no Wikidata item"
+planeta.pl,pl,tied,tied,tied,tied,agreement,Eurozet,Q11819373 Q9256393,2026-12-07,The second item describes a media organization.
+plejada.pl,pl,tied,tied,tied,tied,agreement,Ringier Axel Springer Polska,https://plejada.pl/ Q2153892,2026-12-07,The item describes a publisher.
+plotek.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: robots.txt disallows, no Wikidata item"
+publio.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: HTTP status 403, no Wikidata item"
+skapiec.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: robots.txt disallows, no Wikidata item"
+sport.pl,pl,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: robots.txt disallows, no Wikidata item"
+transfermarkt.pl,pl,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.pl/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+impresa.pt,pt,tied,tied,tied,tied,agreement,Impresa,Q1125649,2026-12-07,The site of the group itself.
+sicnoticias.pt,pt,unresolved,unresolved,unresolved,unresolved,agreement,,,,"ambiguous: HTTP status 403; the only Wikidata item is one programme of the broadcaster SIC on a deeper page, which hints at a tie but does not describe the site"
+ejobs.ro,ro,tied,tied,tied,tied,agreement,Ringier,Q12727275 Q687721,2026-12-07,The second item describes a media group and publishing house.
+imobiliare.ro,ro,tied,tied,tied,tied,agreement,Ringier,https://www.imobiliare.ro/despre-noi Q687721,2026-12-07,The item describes a media group.
+jobradar24.ro,ro,tied,tied,tied,tied,agreement,Ringier,https://www.jobradar24.ro/despre-noi,2026-12-07,
+transfermarkt.ro,ro,tied,tied,tied,tied,agreement,Axel Springer SE,https://www.transfermarkt.ro/intern/impressum Q163560,2026-12-07,The item describes a media company and publishing house.
+blocket.se,se,no tie found,no tie found,no tie found,no tie found,agreement,Vend,https://www.blocket.se/,2026-12-07,Wikidata describes Vend Marketplaces as a classifieds company; its tie to Schibsted Media ended in 2024.
+bonniernews.se,se,tied,tied,tied,tied,agreement,Bonnier News,https://www.bonniernews.se/organisation,2026-12-07,The site of the group itself.
+sci-hub.se,se,unresolved,unresolved,unresolved,unresolved,agreement,,,,"page unreachable: the host does not resolve, no Wikidata item"
+cas.sk,sk,tied,no tie found,no tie found,tied,maintainer,News and Media Holding a.s.,https://www.cas.sk/,2026-12-07,"Rule B: the site belongs to a newspaper or magazine that its operator publishes. The page presents the site as a daily, sells a print subscription and names the company as publisher."
+centrum.sk,sk,unresolved,no tie found,no tie found,no tie found,maintainer,"News and Media Holding, a.s.",https://pomoc.centrum.sk/vseobecne-podmienky-pouzivania-sluz,2026-12-07,Rule E: a company name or the word publisher alone is no evidence. The terms name the operator and its other portals; no source read for this site says that it publishes a newspaper or magazine.
+pluska.sk,sk,tied,tied,unresolved,tied,maintainer,News and Media Holding a.s.,https://www1.pluska.sk/ Q12773959,2026-12-07,"Rule B: the site belongs to a newspaper or magazine that its operator publishes. The page sells a print subscription and names the company as publisher; the item of the title describes a daily newspaper and names another owner, SPOLOČNOSŤ 7 PLUS."

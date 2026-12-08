@@ -1,0 +1,62 @@
+Endpoint
+  same answer on claude.ai and api.anthropic.com: 4 of 4 domains
+  refused domains that failed through the API with url_not_allowed: 5 of 5
+Matching
+  'thepiratebay.org': refused
+  'THEPIRATEBAY.ORG': refused
+  'foo.bar.thepiratebay.org': refused
+  'xthepiratebay.org': allowed
+  'thepiratebay.org.evil.com': allowed
+  'thepiratebay.se': allowed
+  'https://thepiratebay.org': allowed
+  'thepiratebay.org:8080': allowed
+  'a b': allowed
+  '..': allowed
+Surfaces
+  API: url_not_allowed on 4
+  claude.ai: ROBOTS_DISALLOWED on 1
+  claude.ai: SITE_BLOCKED on 4
+  desktop app: SITE_BLOCKED on 4
+Redirects through the API (an answer counts as live unless it is a page stored before 2026-11-11)
+  allowed into listed, invalid_tool_input: 11 of 11
+  listed start, url_not_allowed: 8 of 8
+  allowed into allowed, followed: 9 of 11
+  not followed: www.lagelufm.com (url_not_allowed), charlestonchronicle.net (url_not_allowed)
+Claude Code
+  redirect into a listed hostname refused at the next call: 12 of 12
+  hostnames refused with the check on: 21; with the check off:
+    http 402: 3
+    page: 13
+    redirect: 4
+    timeout: 1
+Stored copy
+  cnn.com: allowed; robots.txt allows Claude-User: False; API copy dated 2026-02-11
+robots.txt in the Tranco top 3,000
+  domains: 3000, refused: 138, with a readable robots.txt: 1548
+  disallow any Anthropic bot, listed: 82 of 121 (67.8%)
+  disallow any Anthropic bot, not listed: 273 of 1427 (19.1%)
+  disallow ClaudeBot, listed: 79 of 121 (65.3%)
+  disallow ClaudeBot, not listed: 252 of 1427 (17.7%)
+  disallow GPTBot, listed: 61 of 121 (50.4%)
+  disallow GPTBot, not listed: 276 of 1427 (19.3%)
+Category samples
+  gambling: 0 of 303 refused
+  random adult: 1 of 150 refused
+Well-known sites
+  pornhub.com: refused
+  pornhub.org: allowed
+  xvideos.com: refused
+  xvideos.es: allowed
+  xhamster.com: refused
+  xhamster2.com: allowed
+  xnxx.com: refused
+  xnxx.tv: allowed
+  bestgore.com: refused
+  1337x.to: refused
+  4chan.org: refused
+  liveleak.com: allowed
+  nyaa.si: allowed
+  kiwifarms.net: allowed
+  gab.com: allowed
+  rt.com: allowed
+  sputniknews.com: allowed

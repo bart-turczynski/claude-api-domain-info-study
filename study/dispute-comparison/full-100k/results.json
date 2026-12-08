@@ -1,0 +1,365 @@
+{
+ "balance": {
+  "band": {
+   "1-1k": {
+    "comparison_families": 49,
+    "comparison_roots": 50,
+    "exposed_owners": 14,
+    "exposed_roots": 20
+   },
+   "10k-50k": {
+    "comparison_families": 2730,
+    "comparison_roots": 2828,
+    "exposed_owners": 23,
+    "exposed_roots": 122
+   },
+   "1k-10k": {
+    "comparison_families": 732,
+    "comparison_roots": 775,
+    "exposed_owners": 18,
+    "exposed_roots": 64
+   },
+   "50k-100k": {
+    "comparison_families": 2005,
+    "comparison_roots": 2025,
+    "exposed_owners": 13,
+    "exposed_roots": 82
+   }
+  },
+  "country": {
+   "CA": {
+    "comparison_families": 62,
+    "comparison_roots": 64,
+    "exposed_owners": 1,
+    "exposed_roots": 2
+   },
+   "GB": {
+    "comparison_families": 201,
+    "comparison_roots": 207,
+    "exposed_owners": 7,
+    "exposed_roots": 11
+   },
+   "US": {
+    "comparison_families": 692,
+    "comparison_roots": 709,
+    "exposed_owners": 20,
+    "exposed_roots": 84
+   },
+   "other": {
+    "comparison_families": 4417,
+    "comparison_roots": 4698,
+    "exposed_owners": 29,
+    "exposed_roots": 191
+   }
+  },
+  "deal": {
+   "False": {
+    "comparison_families": 5249,
+    "comparison_roots": 5562,
+    "exposed_owners": 23,
+    "exposed_roots": 68
+   },
+   "True": {
+    "comparison_families": 89,
+    "comparison_roots": 116,
+    "exposed_owners": 15,
+    "exposed_roots": 220
+   }
+  }
+ },
+ "collapse_ladder": {
+  "ci_domain": [
+   1.158,
+   2.272
+  ],
+  "ci_owner": [
+   0.505,
+   1.747
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 0,
+  "excluded_roots": 0,
+  "expected": 127.098,
+  "exposed_owners_all": 38,
+  "exposed_roots_all": 288,
+  "observed": 218,
+  "oe_domain": 1.715,
+  "oe_owner": 1.044,
+  "owners": 38,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 288,
+  "top3_owner_share": 0.559
+ },
+ "comparison_exclusions_in_universe": 36,
+ "country_tld_only": {
+  "ci_domain": [
+   1.196,
+   2.508
+  ],
+  "ci_owner": [
+   0.408,
+   1.68
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 5,
+  "excluded_roots": 88,
+  "expected": 76.047,
+  "exposed_owners_all": 38,
+  "exposed_roots_all": 288,
+  "observed": 137,
+  "oe_domain": 1.802,
+  "oe_owner": 0.968,
+  "owners": 33,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 200,
+  "top3_owner_share": 0.49
+ },
+ "exposed_by_sector": {
+  "books": {
+   "owners": 2,
+   "roots": 5,
+   "supported_roots": 2
+  },
+  "magazine/digital media": {
+   "owners": 9,
+   "roots": 82,
+   "supported_roots": 51
+  },
+  "news": {
+   "owners": 27,
+   "roots": 201,
+   "supported_roots": 102
+  }
+ },
+ "haiku_universe": {
+  "ci_domain": [
+   1.327,
+   3.274
+  ],
+  "ci_owner": [
+   0.454,
+   2.31
+  ],
+  "comparison_families": 5460,
+  "comparison_roots": 5803,
+  "excluded_owners": 7,
+  "excluded_roots": 119,
+  "expected": 43.606,
+  "exposed_owners_all": 36,
+  "exposed_roots_all": 255,
+  "observed": 91,
+  "oe_domain": 2.087,
+  "oe_owner": 1.249,
+  "owners": 29,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 136,
+  "top3_owner_share": 0.471
+ },
+ "license_only": {
+  "ci_domain": [
+   1.041,
+   2.352
+  ],
+  "ci_owner": [
+   0.358,
+   2.616
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 5,
+  "excluded_roots": 130,
+  "expected": 65.986,
+  "exposed_owners_all": 38,
+  "exposed_roots_all": 288,
+  "observed": 102,
+  "oe_domain": 1.546,
+  "oe_owner": 1.531,
+  "owners": 33,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 158,
+  "top3_owner_share": 0.481
+ },
+ "named_party_sites_only": {
+  "ci_domain": [
+   1.16,
+   2.687
+  ],
+  "ci_owner": [
+   0.372,
+   2.108
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 9,
+  "excluded_roots": 59,
+  "expected": 26.827,
+  "exposed_owners_all": 37,
+  "exposed_roots_all": 142,
+  "observed": 49,
+  "oe_domain": 1.826,
+  "oe_owner": 1.12,
+  "owners": 28,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 83,
+  "top3_owner_share": 0.386
+ },
+ "no_deal_holders": {
+  "ci_domain": [
+   0.0,
+   4.418
+  ],
+  "ci_owner": [
+   0.0,
+   2.186
+  ],
+  "comparison_families": 5249,
+  "comparison_roots": 5562,
+  "excluded_owners": 2,
+  "excluded_roots": 6,
+  "expected": 7.378,
+  "exposed_owners_all": 23,
+  "exposed_roots_all": 68,
+  "observed": 20,
+  "oe_domain": 2.711,
+  "oe_owner": 0.973,
+  "owners": 21,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 62,
+  "top3_owner_share": 0.516
+ },
+ "notes": {
+  "deal_rows_after_cutoff": 23,
+  "full_100k_departure_from_plan": true,
+  "owner_kinds": {
+   "A": 3,
+   "AV": 13,
+   "V": 75,
+   "V-late": 0
+  },
+  "reference_names_dropped_from_100k": 0,
+  "reference_names_in_frame": 0,
+  "universe_haiku": 6183,
+  "universe_probe": 6101
+ },
+ "primary": {
+  "ci_domain": [
+   1.07,
+   2.487
+  ],
+  "ci_owner": [
+   0.332,
+   1.811
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 7,
+  "excluded_roots": 133,
+  "expected": 58.367,
+  "exposed_owners_all": 38,
+  "exposed_roots_all": 288,
+  "observed": 100,
+  "oe_domain": 1.713,
+  "oe_owner": 0.982,
+  "owners": 31,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 155,
+  "top3_owner_share": 0.484
+ },
+ "unsupported_strata": {
+  "False/1-1k/GB": {
+   "owners": 1,
+   "roots": 1
+  },
+  "False/1-1k/US": {
+   "owners": 1,
+   "roots": 1
+  },
+  "False/1-1k/other": {
+   "owners": 2,
+   "roots": 2
+  },
+  "False/1k-10k/CA": {
+   "owners": 1,
+   "roots": 2
+  },
+  "True/1-1k/GB": {
+   "owners": 3,
+   "roots": 3
+  },
+  "True/1-1k/US": {
+   "owners": 9,
+   "roots": 10
+  },
+  "True/1-1k/other": {
+   "owners": 2,
+   "roots": 3
+  },
+  "True/10k-50k/GB": {
+   "owners": 1,
+   "roots": 2
+  },
+  "True/10k-50k/US": {
+   "owners": 5,
+   "roots": 19
+  },
+  "True/1k-10k/GB": {
+   "owners": 1,
+   "roots": 3
+  },
+  "True/1k-10k/US": {
+   "owners": 8,
+   "roots": 22
+  },
+  "True/50k-100k/GB": {
+   "owners": 1,
+   "roots": 1
+  },
+  "True/50k-100k/US": {
+   "owners": 2,
+   "roots": 15
+  },
+  "True/50k-100k/other": {
+   "owners": 3,
+   "roots": 49
+  }
+ },
+ "v_roots_outside_universe": {
+  "owners": 16,
+  "refused": 17,
+  "roots": 56
+ },
+ "without_incident_owners": {
+  "ci_domain": [
+   1.179,
+   2.579
+  ],
+  "ci_owner": [
+   0.365,
+   2.001
+  ],
+  "comparison_families": 5337,
+  "comparison_roots": 5678,
+  "excluded_owners": 7,
+  "excluded_roots": 129,
+  "expected": 57.225,
+  "exposed_owners_all": 36,
+  "exposed_roots_all": 282,
+  "observed": 100,
+  "oe_domain": 1.747,
+  "oe_owner": 1.05,
+  "owners": 29,
+  "owners_zero_expected": 0,
+  "reading": "descriptive",
+  "roots": 153,
+  "top3_owner_share": 0.49
+ }
+}

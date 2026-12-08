@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-12-05",
+  "protocol_commit": "f6bee48",
+  "second_pass_seed": 20261205,
+  "sha256": {
+    "protocol.md": "951b259dfb519513f8c73311872a293b8631510cfb5e9cf57d4017b5fa4800a1",
+    "deals.csv": "38e2009f9e5de94e8ef5fb6216784f076594707f24dcad10b4846277d2ab85e8",
+    "sites.csv": "62247b14dc27c31e56321211607e982564e610c23df7a89e274337e204e590b0",
+    "searches.csv": "bca08af5080483393d1f8cb06df9b6d4dd8c18d0e1cb4a25e6b74174e3defb8c",
+    "frame-notes.md": "4aca81cf0e2a8b45252eee4017e4ec55769e4f97563667f23b504a638a5a91ff",
+    "second-pass.csv": "de7ce9e68ddf442cc8edacd6d1a84584d160f96059dcbbace6020831971446d5"
+  },
+  "note": "2026-12-08: the hashes of protocol.md and frame-notes.md were redone after a tracker id was removed from each title; nothing else in the frame changed."
+}

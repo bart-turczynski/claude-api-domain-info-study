@@ -1,0 +1,5 @@
+"run_id","group","names","can_fetch_true","can_fetch_false","no_answer","first_asked","last_asked"
+"domaininfo-tranco-PY2NJ","all",100000,98308,1692,0,"2026-11-12T09:27:25.908Z","2026-11-13T06:15:17.514Z"
+"domaininfo-tranco-PY2NJ","rank_1_1000",1000,949,51,0,"2026-11-12T09:27:25.908Z","2026-11-12T09:39:48.025Z"
+"domaininfo-tranco-PY2NJ","rank_1001_10000",9000,8637,363,0,"2026-11-12T09:39:48.862Z","2026-11-12T11:31:27.273Z"
+"domaininfo-tranco-PY2NJ","rank_10001_100000",90000,88722,1278,0,"2026-11-12T11:31:27.921Z","2026-11-13T06:15:17.514Z"

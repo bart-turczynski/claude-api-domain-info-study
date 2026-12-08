@@ -1,0 +1,67 @@
+{
+  "seed": 20261124,
+  "strata": {
+    "refused": 150,
+    "news": 100,
+    "other": 150
+  },
+  "second_look": {
+    "refused": 19,
+    "news": 12,
+    "other": 19
+  },
+  "other_cells": {
+    "refused": 150,
+    "news": 100,
+    "1-1k/recognized": 19,
+    "1-1k/unrecognized": 19,
+    "1k-10k/recognized": 19,
+    "1k-10k/unrecognized": 19,
+    "10k-50k/recognized": 19,
+    "10k-50k/unrecognized": 19,
+    "50k-100k/recognized": 18,
+    "50k-100k/unrecognized": 18
+  },
+  "population": {
+    "1-1k/recognized": 661,
+    "1-1k/unrecognized": 249,
+    "10k-50k/recognized": 26724,
+    "10k-50k/unrecognized": 9964,
+    "1k-10k/recognized": 6345,
+    "1k-10k/unrecognized": 1684,
+    "50k-100k/recognized": 39265,
+    "50k-100k/unrecognized": 8391,
+    "news": 5025,
+    "refused": 1692
+  },
+  "signal": {
+    "names": 100000,
+    "wikidata_news": 5173,
+    "curlie_news": 3196,
+    "news_like": 6101
+  },
+  "inputs": {
+    "domaininfo": {
+      "path": "data/derived/domaininfo-names.csv",
+      "sha256": "da0a24ad5739af7da5b0b2e49efafba148410ebabacc5ebb32732d7b25924512"
+    },
+    "crux": {
+      "path": "data/derived/crux-features.csv",
+      "sha256": "1aad29bc21306c4d766234642a6cd9a1c3bc70f66048ac5b5643c62ed04220ee"
+    },
+    "wikidata_columns": {
+      "path": "data/derived/wikidata-columns.csv",
+      "sha256": "aaf747b74e6301b38d7a23096ef02b8b32664df668175eee57bb7f77055020e8"
+    },
+    "wikidata_facts": {
+      "path": "data/derived/wikidata-facts.csv",
+      "sha256": "10e46a40f9ba1ea242c3470db1c68b7bc77af19e21626ac5be9ed05aa6aaf3a1"
+    },
+    "curlie": {
+      "path": "data/derived/curlie-columns.csv",
+      "sha256": "3f0379746ef3a3c5cfceb26dc5ba81a5b46efa4d8a290e6c21ffc0911049163d"
+    }
+  },
+  "recognized": "a CrUX country list, a Wikidata root match or a Curlie root listing",
+  "weight": "population of the cell / names drawn from it (inverse inclusion probability)"
+}

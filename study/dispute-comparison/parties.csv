@@ -1,0 +1,195 @@
+party_id,name,case_ids,entity_kind,sector,content_publisher,ultimate_parent,parent_evidence_url,in_A,in_V,note
+concord,Concord Music Group Inc.,A-D01;A-D02,organisation,music,yes,Bertelsmann SE & Co. KGaA,https://www.bertelsmann.com/divisions/bmg/,yes,no,"owner_cluster=bertelsmann; lab party; lab clusters Concord and BMG; cluster: Bertelsmann's 2026 BMG page lists BMG (combined with Concord in 2026) as a Bertelsmann division with a minority stake held by Great Mountain Partners affiliates; clustered under Bertelsmann, so Bertelsmann is in A and V"
+bmg,BMG Rights Management (US) LLC,A-D03,organisation,music,yes,Bertelsmann SE & Co. KGaA,https://www.bertelsmann.com/divisions/bmg/,yes,no,owner_cluster=bertelsmann; lab party; cluster: see concord
+umpg,Universal Music Publishing entities (Universal Music Corp.; Songs of Universal; Polygram Publishing; and others),A-D01;A-D02,organisation,music,yes,Universal Music Group N.V.,https://www.umusicpub.com/,yes,no,owner_cluster=umg; lab party; its owner cluster (UMG) is also a V cluster through UMG Recordings
+capitolcmg,Capitol CMG Inc.,A-D01;A-D02,organisation,music,yes,Universal Music Group N.V.,https://www.umusicpub.com/,yes,no,owner_cluster=umg; lab party (UMG subsidiary); Capitol CMG is also named in UMG v.; DistroKid (not an AI developer)
+abkco,ABKCO Music Inc.,A-D01;A-D02,organisation,music,yes,"ABKCO Music & Records, Inc.",https://www.abkco.com/,yes,no,owner_cluster=abkco; lab party
+sonymp,Sony Music Publishing (US) LLC and EMI publishing entities,A-D05,organisation,music,yes,Sony Group Corporation,https://www.sonymusicpub.com/,yes,no,owner_cluster=sony; lab party; owner cluster (Sony) is also a V cluster through Sony Music Entertainment
+hipgnosis,Hipgnosis Songs Group LLC; Hipgnosis SC I and II; Lyra SA and SC III,A-D05,organisation,music,yes,Sony Group Corporation,https://www.sonymusicpub.com/,yes,no,owner_cluster=sony; lab party (relationship to Sony not verified by the lab)
+wcm,Warner Chappell Music Inc. and affiliated publishers,A-D05,organisation,music,yes,Access Industries (controlling holder of Warner Music Group),https://www.accessindustries.com/,yes,no,owner_cluster=wmg; lab party; owner cluster (WMG) is also a V cluster through its record labels
+round,Round Hill Music LP,A-D04;V065,organisation,music,yes,Round Hill Music LP,https://roundhillmusic.com/,yes,yes,owner_cluster=round; A and V
+reservoir,Reservoir Media Management Inc.,A-D06;V069,organisation,music,yes,"Reservoir Media, Inc.",https://www.reservoir-media.com/,yes,yes,owner_cluster=reservoir; A and V
+raleigh,Raleigh Music Publishing LLC,A-D07;V071,organisation,music,yes,"not determined (Raleigh Music Publishing and ABG EPE IP clustered by shared address, lab)",,yes,yes,owner_cluster=elvis-group; A and V (V071 plaintiff list partly read)
+abg-epe,ABG EPE IP LLC,A-D07;V071,organisation,other,no,"not determined (Raleigh Music Publishing and ABG EPE IP clustered by shared address, lab)",,yes,yes,owner_cluster=elvis-group; brand-rights holder (lab: not a publishing business)
+abilene,Abilene Music LLC,A-D07;V071,organisation,music,yes,Abilene Music LLC,,yes,yes,owner_cluster=abilene; lab: no first-party domain found
+elvis-trusts,Three Creatore/Aberbach trusts and one individual,A-D07;V071,trust/individual,music,no,,,yes,yes,not organisations with sites
+reddit,Reddit Inc.,A-D08;V033,organisation,other,no,"Reddit, Inc.",https://cdn.arstechnica.net/wp-content/uploads/2025/06/Reddit-v-Anthropic-Complaint-6-4-25.pdf,yes,yes,owner_cluster=reddit; platform; not a content publisher under the plan
+postmedia,Postmedia Network Inc.,A-D09;V006,organisation,news,yes,Postmedia Network Canada Corp.,https://www.postmedia.com/brands/,yes,yes,owner_cluster=postmedia; A and V
+pni,PNI Maritimes LP,A-D09;V006,organisation,news,yes,Postmedia Network Canada Corp.,https://www.postmedia.com/brands/,yes,yes,owner_cluster=postmedia; Postmedia subsidiary
+torstar,Toronto Star Newspapers Ltd.,A-D09;V006;V052,organisation,news,yes,Torstar Corporation (Nordstar Capital),https://www.thestar.com/,yes,yes,owner_cluster=torstar; A and V
+metroland,Metroland Media Group Ltd.,A-D09;V006,organisation,news,yes,Torstar Corporation (Nordstar Capital),https://www.thestar.com/,yes,yes,owner_cluster=torstar; Torstar subsidiary
+globe,The Globe and Mail Inc.,A-D09;V006,organisation,news,yes,The Woodbridge Company Limited,https://newswire.ca/news-releases/woodbridge-acquires-direct-ownership-of-the-globe-and-mail-545462382.html,yes,yes,owner_cluster=woodbridge; A and V; cluster: The Woodbridge Company (Thomson family) owns The Globe and Mail directly; same ultimate parent as Thomson Reuters
+cp,The Canadian Press (Canadian Press Enterprises Inc.),A-D09;V006,organisation,news,yes,The Canadian Press Enterprises Inc.,https://www.thecanadianpress.com/,yes,yes,owner_cluster=cp; A and V
+cognella,Cognella Inc.,A-D12;V047;V085,organisation,books,yes,Cognella Inc.,https://cognella.com/history/,yes,yes,owner_cluster=cognella; A and V
+chickensoup,Chicken Soup for the Soul LLC,A-D13;V046;V085,organisation,books,yes,Chicken Soup for the Soul LLC,https://chickensoup.com/about/faq,yes,yes,owner_cluster=chickensoup; A and V
+wclark,Wahida Clark Presents Publishing LLC,A-D17,organisation,books,yes,Wahida Clark Presents Publishing LLC,https://wclarkpublishing.com/about,yes,no,owner_cluster=wclark; lab party
+carlson,Carlson LLC,A-D18,organisation,books,yes,Carlson LLC,https://dontsweat.com/,yes,no,owner_cluster=carlson; A case also names Meta (filed 2026-11-19: would be V-late against Meta)
+author-entities-a,Author-side companies in A suits (Andrea Bartz Inc.; MJ + KJ Inc.; Cambronne Inc.; Ascalon LLC; Lynn Sonberg Book Associates; Mackenzie Blue LLC; Soul Writers LLC; Rose Books Inc.; Busby Ross Inc.; Sarah Edmondson Inc.; Resource Development Press Inc.; Empellon Holdings LLC),A-D10;A-D11;A-D14;A-D15;A-D17;V085,organisation,books,no,,,yes,no,author loan-out/holding companies (lab: not used); Cambronne Inc.; is also a V085 plaintiff
+individuals-a,Individual authors and consumers in A suits,A-D10;A-D11;A-D14;A-D15;A-D16;A-D17;A-D23,individual,other,no,,,yes,no,
+class-a,Bartz settlement class,A-D10,class,books,no,,,yes,no,represented class members
+nonpub-a,Global Printing (MYTHOS); Flinn AI Technologies; University of Tennessee Research Foundation; Public Citizen; Irreplaceable Education Fund; Heat Initiative; The Alliance for Secure AI,A-D19;A-D20;A-D21;A-D22,organisation,other,no,,,yes,no,non-content A plaintiffs
+nyt,The New York Times Company,V001;V035;V054,organisation,news,yes,The New York Times Company,https://www.nytco.com/,no,yes,owner_cluster=nyt
+rawstory,Raw Story Media Inc.,V002,organisation,news,yes,John Byrne (majority owner of Raw Story Media; owner of AlterNet Media),https://www.rawstory.com/st/About_Us_Raw_Story,no,yes,owner_cluster=rawstory
+alternet,AlterNet Media Inc.,V002,organisation,news,yes,John Byrne (majority owner of Raw Story Media; owner of AlterNet Media),https://www.rawstory.com/st/About_Us_Raw_Story,no,yes,owner_cluster=rawstory
+intercept,The Intercept Media Inc.,V003,organisation,news,yes,The Intercept Media Inc. (independent nonprofit; no parent named),https://theintercept.com/about/,no,yes,owner_cluster=intercept
+dailynews,Daily News LP (New York Daily News),V004;V055,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+chicagotribune,Chicago Tribune Company LLC,V004;V034;V055,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+orlandosentinel,Orlando Sentinel,V004;V055,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+sunsentinel,South Florida Sun Sentinel,V004,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+mercurynews,San Jose Mercury News,V004,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+denverpost,DP Media Network LLC (The Denver Post),V004,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+ocregister,ORB Publishing LLC (Orange County Register),V004,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+pioneerpress,Northwest Publications LLC (St. Paul Pioneer Press),V004,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden
+mng-cnp,"California Newspapers Partnership; The San Diego Union-Tribune LLC; publishers of LA Daily News, San Bernardino Sun, Boston Herald, Hartford Courant, The Morning Call, Daily Camera, Daily Press, The Virginian-Pilot",V011,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden; nine MediaNews Group papers; entity names other than the lead two not read
+tribune-7,Seven further dailies added to Chicago Tribune v. Perplexity,V034,organisation,news,yes,Alden Global Capital (via MediaNews Group / Tribune Publishing),https://www.denverpost.com/,no,yes,owner_cluster=alden; names not read; Alden ownership per MediaPost report (assumption)
+cir,The Center for Investigative Reporting Inc.,V005,organisation,news,yes,The Center for Investigative Reporting (nonprofit; publishes Mother Jones),https://www.motherjones.com/about/,no,yes,owner_cluster=cir
+cbc,Canadian Broadcasting Corporation (CBC/Radio-Canada),V006,organisation,news,yes,CBC/Radio-Canada (federal Crown corporation),,no,yes,owner_cluster=cbc; public broadcaster; news content
+ani,ANI Media Pvt. Ltd.,V007,organisation,news,yes,ANI Media Pvt. Ltd.,,no,yes,owner_cluster=ani
+fip,Federation of Indian Publishers,V008,organisation,books,no,,,no,yes,trade body; member publishers not named plaintiffs
+ziffdavis,Ziff Davis Inc. and affiliates,V009,organisation,magazine/digital media,yes,"Ziff Davis, Inc.",https://www.ziffdavis.com/brands/technology/,no,yes,owner_cluster=ziffdavis
+usnews,"U.S. News & World Report, L.P.",V010,organisation,news,yes,"U.S. News & World Report, L.P. (owner not verified)",,no,yes,owner_cluster=usnews
+gracenote,Gracenote Media Services LLC,V012,organisation,other,no,,,no,yes,entertainment metadata (Nielsen); not one of the plan's sectors
+britannica,"Encyclopaedia Britannica, Inc.",V013;V032,organisation,reference,yes,"The Britannica Group (Encyclopaedia Britannica, Inc.)",https://corporate.britannica.com/?p=16,no,yes,owner_cluster=britannica
+merriamwebster,"Merriam-Webster, Inc.",V013;V032,organisation,reference,yes,"The Britannica Group (Encyclopaedia Britannica, Inc.)",https://corporate.britannica.com/?p=16,no,yes,owner_cluster=britannica
+prh,Penguin Random House Verlagsgruppe,V014,organisation,books,yes,Bertelsmann SE & Co. KGaA,https://www.bertelsmann.com/divisions/bmg/,no,yes,owner_cluster=bertelsmann
+richner,"Richner Communications, Inc.",V015,organisation,news,yes,"Richner Communications, Inc.",https://www.riverdalepress.com/,no,yes,owner_cluster=richner
+aim-in,"AIM Media Indiana Operating, LLC",V015,organisation,news,yes,"HD Media Company, LLC",https://hdmediallc.com/,no,yes,owner_cluster=hdmedia; cluster: AIM Indiana titles moved to HD Media LLC on 2026-09-01 per hdmediallc.com
+aim-mw,"AIM Media Midwest Operating, LLC",V015,organisation,news,yes,"HD Media Company, LLC",https://hdmediallc.com/,no,yes,owner_cluster=hdmedia; cluster: AIM Midwest titles moved to HD Media LLC on 2026-09-01 per hdmediallc.com
+aim-tx,"AIM Media Texas Operating, LLC",V015,organisation,news,yes,AIM Media Management (not verified),,no,yes,owner_cluster=aim
+amnews,AmNews Corp. d/b/a The New York Amsterdam News,V015,organisation,news,yes,AmNews Corp.,https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=amnews
+adg,"Arkansas Democrat-Gazette, Inc.",V015,organisation,news,yes,"WEHCO Media, Inc.",https://www.wehco.com/,no,yes,owner_cluster=wehco; complaint: WEHCO is its corporate parent
+casagrande,Casa Grande Valley Newspapers Inc.,V015,organisation,news,yes,"Casa Grande Valley Newspapers, Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=casagrande
+cherryroad,CherryRoad Media Inc.,V015,organisation,news,yes,"CherryRoad Media, Inc.",https://cherryroad-media.com/newspapers/,no,yes,owner_cluster=cherryroad
+communityimpact,Community Impact Newspaper Co.,V015,organisation,news,yes,Community Impact Newspaper Co.,https://communityimpact.com/,no,yes,owner_cluster=communityimpact
+concordpub,"Concord Publishing House, Inc.",V015,organisation,news,yes,Rust Communications,https://www.rustcommunications.com/newspapers/newspapers-b99cffd1,no,yes,owner_cluster=rust
+drmedia,"D-R Media and Investments, LLC",V015,organisation,news,yes,"D-R Media and Investments, LLC",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=drmedia
+dapub,"D.A. Publishing, LC",V015,organisation,news,yes,Rust Communications,https://www.rustcommunications.com/newspapers/newspapers-b99cffd1,no,yes,owner_cluster=rust
+eagle,Eagle Urban Media LLC,V015,organisation,news,yes,Eagle Urban Media LLC,https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=eagle
+elcrepusculo,"El Crepusculo, Inc.",V015,organisation,news,yes,"El Crepusculo, Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=elcrepusculo
+hsgere,"H.S. Gere & Sons, Inc.",V015,organisation,news,yes,"Newspapers of New England, Inc.",https://www.concordmonitor.com/,no,yes,owner_cluster=nne; complaint: Newspapers of New England is its parent
+iowainfo,Iowa Information Inc.,V015,organisation,news,yes,Iowa Information Inc.,https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=iowainfo
+lakeway,"Lakeway Publishers, Inc.",V015,organisation,news,yes,"Lakeway Publishers, Inc.",https://www.lakewaypublishers.com/,no,yes,owner_cluster=lakeway
+newmexican,The New Mexican Inc.,V015,organisation,news,yes,"The New Mexican, Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=newmexican
+nom,"Newspapers of Massachusetts, Inc.",V015,organisation,news,yes,"Newspapers of New England, Inc.",https://www.concordmonitor.com/,no,yes,owner_cluster=nne
+nne,"Newspapers of New England, Inc.",V015,organisation,news,yes,"Newspapers of New England, Inc.",https://www.concordmonitor.com/,no,yes,owner_cluster=nne; parent of hsgere; nom; nonh (complaint)
+nonh,"Newspapers of New Hampshire, Inc.",V015,organisation,news,yes,"Newspapers of New England, Inc.",https://www.concordmonitor.com/,no,yes,owner_cluster=nne
+northcountry,"North Country This Week, Inc.",V015,organisation,news,yes,"North Country This Week, Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=northcountry
+ogden,"The Ogden Newspapers, Inc.",V015,organisation,news,yes,"The Ogden Newspapers, Inc.",https://www.ogdennews.com/,no,yes,owner_cluster=ogden
+patchogue,"Patchogue Advance, Inc.",V015,organisation,news,yes,"Patchogue Advance, Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=patchogue
+rust-id,"Rust Publishing ID, LC",V015,organisation,news,yes,Rust Communications,https://www.rustcommunications.com/newspapers/newspapers-b99cffd1,no,yes,owner_cluster=rust
+rust-moks,"Rust Publishing MOKS, LC",V015,organisation,news,yes,Rust Communications,https://www.rustcommunications.com/newspapers/newspapers-b99cffd1,no,yes,owner_cluster=rust
+rust-ne,"Rust Publishing NE, LC",V015,organisation,news,yes,Rust Communications,https://www.rustcommunications.com/newspapers/newspapers-b99cffd1,no,yes,owner_cluster=rust
+ryemedia,Rye Media Partners LLC,V015,organisation,news,yes,Rye Media Partners LLC,https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=ryemedia
+sentinel,"Sentinel Media Co., Inc.",V015,organisation,news,yes,"Sentinel Media Co., Inc.",https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=sentinel
+shaw,"Shaw Family Holdings, Inc.",V015,organisation,news,yes,Shaw Media (Shaw Family Holdings),https://www.shawlocal.com/,no,yes,owner_cluster=shaw
+straus-manhattan,"Straus Media-Manhattan, LLC",V015,organisation,news,yes,Straus News (Straus family),https://www.strausnews.com/,no,yes,owner_cluster=straus
+straus,"Straus Newspapers, Inc.",V015,organisation,news,yes,Straus News (Straus family),https://www.strausnews.com/,no,yes,owner_cluster=straus
+wehco,"WEHCO Newspapers, Inc.",V015,organisation,news,yes,"WEHCO Media, Inc.",https://www.wehco.com/,no,yes,owner_cluster=wehco
+whitemountain,White Mountain Publishing LLC,V015,organisation,news,yes,White Mountain Publishing LLC,https://www.courthousenews.com/wp-content/uploads/2026/06/Richner-publishers-openAI-complaint.pdf,no,yes,owner_cluster=whitemountain
+wick,Wick Communications,V015,organisation,news,yes,Wick Communications (Wick family),https://www.wenatcheeworld.com/,no,yes,owner_cluster=wick
+wikihow,"wikiHow, Inc.",V016,organisation,reference,yes,"wikiHow, Inc. (owner not verified)",,no,yes,owner_cluster=wikihow
+perfil,Editorial Perfil S.A.,V017,organisation,news,yes,Editorial Perfil S.A.,https://www.perfil.com/,no,yes,owner_cluster=perfil
+seattletimes,The Seattle Times Company,V018,organisation,news,yes,The Seattle Times Company (Blethen family),https://company.seattletimes.com/who-we-are/,no,yes,owner_cluster=seattletimes
+newsday,"Newsday, LLC",V018;V052,organisation,news,yes,Newsday LLC,https://www.newsday.com/,no,yes,owner_cluster=newsday
+timespub,Times Publishing Company,V019,organisation,news,yes,Poynter Institute for Media Studies,https://www.poynter.org/about/,no,yes,owner_cluster=tampabay
+anf,Alternative Newsweekly Foundation,V019,organisation,news,yes,Alternative Newsweekly Foundation (nonprofit),https://altnewsfoundation.org/fiscal-sponsorship/,no,yes,owner_cluster=anf; fiscal sponsor of digital news projects
+austinchronicle,Austin Chronicle Corp.,V019,organisation,news,yes,Austin Chronicle Corp.,https://www.austinchronicle.com/columns/we-have-an-issue/why-the-austin-chronicle-has-joined-the-copyright-lawsuit-against-openai-and-microsoft/,no,yes,owner_cluster=austinchronicle
+bnn,"Boston Neighborhood News, Inc.",V019,organisation,news,yes,"Boston Neighborhood News, Inc.",https://www.dotnews.com/about,no,yes,owner_cluster=bnn
+capegazette,"Cape Gazette, Ltd.",V019,organisation,news,yes,"Cape Gazette, Ltd.",https://thecapecurrent.com/,no,yes,owner_cluster=capegazette
+chapman,"Chapman Hyperlocal Media, Inc. d/b/a Nancy On Norwalk",V019,organisation,news,yes,"Chapman Hyperlocal Media, Inc. (Connecticut nonprofit)",https://www.norwalkcurrent.com/about/,no,yes,owner_cluster=nancyonnorwalk
+conrad,"Conrad Communications, LLC",V019,organisation,news,yes,"Conrad Communications, LLC",,no,yes,owner_cluster=thisisreno
+contemporary,"Contemporary Media, Inc.",V019,organisation,magazine/digital media,yes,"Noisy Creek, Inc.",https://www.noisycreek.com/,no,yes,owner_cluster=noisycreek; cluster: Memphis Magazine (2026-08-03): it and the Memphis Flyer are joining Noisy Creek; structure not stated
+egnews,East Greenwich News,V019,organisation,news,yes,East Greenwich News (founder/editor Elizabeth McNamara),,no,yes,owner_cluster=egnews
+ecori,ecoRI Inc.,V019,organisation,news,yes,ecoRI Inc. (501(c)(3) nonprofit),https://ecori.org/about/,no,yes,owner_cluster=ecori
+floridatrend,"Florida Trend Magazines, Inc.",V019,organisation,magazine/digital media,yes,Poynter Institute for Media Studies,https://www.poynter.org/about/,no,yes,owner_cluster=tampabay; cluster: Florida Trend is run as a separate business unit within Times Publishing Company
+hdmedia,"HD Media Company, LLC",V019,organisation,news,yes,"HD Media Company, LLC",https://hdmediallc.com/,no,yes,owner_cluster=hdmedia
+mmf,"Massachusetts Media Fund, Inc.",V019,organisation,news,yes,"Massachusetts Media Fund, Inc. d/b/a Boston Institute for Nonprofit Journalism (nonprofit)",https://binj.news/about/,no,yes,owner_cluster=mmf
+nhcpij,New Hampshire Center for Public Interest Journalism,V019,organisation,news,yes,New Hampshire Center for Public Interest Journalism (501(c)(3) nonprofit),https://indepthnh.org/about/,no,yes,owner_cluster=indepthnh
+noisycreek,"Noisy Creek, Inc.",V019,organisation,news,yes,"Noisy Creek, Inc.",https://www.noisycreek.com/,no,yes,owner_cluster=noisycreek
+richland,"Richland Times, LLC (Source Media Properties)",V019,organisation,news,yes,Carlton Fernyak,https://www.ashlandsource.com/about/,no,yes,owner_cluster=sourcemedia
+sfjcp,"San Francisco Jewish Community Publications, Inc.",V019,organisation,news,yes,"San Francisco Jewish Community Publications, Inc. (501(c)(3) nonprofit)",https://jweekly.com/about-j/,no,yes,owner_cluster=jweekly
+swimswam,"SwimSwam Partners, LLC",V019,organisation,news,yes,"SwimSwam Partners, LLC",,no,yes,owner_cluster=swimswam
+tap,"The Alternative Press, LLC",V019,organisation,news,yes,"The Alternative Press, LLC / TAP IP, LLC (founder-CEO Michael Shapiro)",,no,yes,owner_cluster=tapinto
+tapip,"TAP IP, LLC",V019,organisation,news,yes,"The Alternative Press, LLC / TAP IP, LLC (founder-CEO Michael Shapiro)",,no,yes,owner_cluster=tapinto
+calais,"The Calais Advertiser, Inc.",V019,organisation,news,yes,Pierre and Wendy Little,https://www.calais.news/calais-and-machias-newspapers-bring-home-47-awards-from-maine-press-association/,no,yes,owner_cluster=calais
+hvlnl,The Hudson Valley Local News Lab Inc.,V019,organisation,news,yes,The Hudson Valley Local News Lab Inc. (501(c)(3) nonprofit),https://pelhamexaminer.com/about/,no,yes,owner_cluster=pelham
+jewishlink,"The Jewish Link of Bergen County and Northern NJ, LLC",V019,organisation,news,yes,"The Jewish Link of Bergen County and Northern NJ, LLC (co-founders/co-publishers Moshe Kinderlehrer and Mark Schwartz)",https://jewishlink.news/about-us/,no,yes,owner_cluster=jewishlink
+machias,"The Machias Valley News Observer, Inc.",V019,organisation,news,yes,Pierre and Wendy Little,https://www.calais.news/calais-and-machias-newspapers-bring-home-47-awards-from-maine-press-association/,no,yes,owner_cluster=calais; cluster: same publisher (Pierre Little); Calais Advertiser calls the Machias paper its sister publication
+tirc,Tucson Investigative Reporting Center Inc.,V019,organisation,news,yes,Tucson Investigative Reporting Center Inc. (Arizona 501(c)(3) nonprofit),https://www.tucsonsentinel.com/about/,no,yes,owner_cluster=tirc
+weha,We-Ha.com LLC,V019,organisation,news,yes,We-Ha.com LLC,,no,yes,owner_cluster=weha
+emmerich,"Emmerich Newspapers, Inc.",V020;V038,organisation,news,yes,Emmerich Newspapers Inc.,,no,yes,owner_cluster=emmerich
+ojai,"Ojai Media, LLC",V020,organisation,news,yes,"Ojai Media, LLC",,no,yes,owner_cluster=ojai; cluster per helper evidence; cluster: helper found no ownership link to Emmerich; own cluster
+coopwood,"Coopwood Publishing Group, Inc.; Coopwood Magazine, Inc.; Coopwood Media Group, Inc.; Coopwood Newspapers, Inc.",V020,organisation,news,yes,Coopwood Publishing Group Inc.,https://msbusinessjournal.com/,no,yes,owner_cluster=coopwood
+usatoday,"USA TODAY Co., Inc. and affiliated newspapers",V021,organisation,news,yes,"USA TODAY Co., Inc.",https://www.usatodayco.com/,no,yes,owner_cluster=usatoday; formerly Gannett Co.
+boone,"Boone Newsmedia, Inc.",V022,organisation,news,yes,"Boone Newsmedia, Inc. (private; controlled by family of the late Jim Boone)",https://boonenewsmedia.com/history/,no,yes,owner_cluster=boone
+kbs,Korean Broadcasting System,V023;V084,organisation,news,yes,Korean Broadcasting System,,no,yes,owner_cluster=kbs; broadcaster suing over news content
+mbc,Munhwa Broadcasting Corporation,V023;V084,organisation,news,yes,Munhwa Broadcasting Corporation,,no,yes,owner_cluster=mbc; broadcaster suing over news content
+sbs,SBS,V023;V084,organisation,news,yes,SBS,,no,yes,owner_cluster=sbs; broadcaster suing over news content
+dpcmo,DPCMO (Danish Press Publications' Collective Management Organisation),V024,organisation,news,no,,,no,yes,collective management organisation; members not named plaintiffs
+folha,Empresa Folha da Manha S.A. (Folha de S.Paulo),V025,organisation,news,yes,Empresa Folha da Manha S.A. (Folha de S.Paulo),,no,yes,owner_cluster=folha
+gema,GEMA,V026;V058,organisation,music,no,,,no,yes,collecting society
+authorsguild,The Authors Guild,V027,organisation,books,no,,,no,yes,trade body
+dowjones,"Dow Jones & Company, Inc.",V028;V053,organisation,news,yes,News Corp,https://newscorp.com/,no,yes,owner_cluster=newscorp
+nypost,"NYP Holdings, Inc. (New York Post)",V028;V053,organisation,news,yes,News Corp,https://newscorp.com/,no,yes,owner_cluster=newscorp
+yomiuri,The Yomiuri Shimbun (three entities),V029,organisation,news,yes,The Yomiuri Shimbun (three entities),,no,yes,owner_cluster=yomiuri
+nikkei,Nikkei Inc.,V030,organisation,news,yes,Nikkei Inc.,https://www.nikkei.co.jp/nikkeiinfo/en/corporate/group/,no,yes,owner_cluster=nikkei
+asahi,The Asahi Shimbun Company,V031,organisation,news,yes,The Asahi Shimbun Company,,no,yes,owner_cluster=asahi
+rti,RTI S.p.A.,V036,organisation,other,no,,,no,yes,TV/film content claim (MFE-Mediaset)
+medusa,Medusa Film S.p.A.,V036,organisation,other,no,,,no,yes,film
+cnn,"Cable News Network, Inc.",V037,organisation,news,yes,Skydance (formerly Paramount Skydance; acquired Warner Bros. Discovery),https://www.skydance.com/about/brands,no,yes,owner_cluster=wbd
+helena,"Helena World Chronicle, LLC",V038,organisation,news,yes,Helena World Chronicle LLC,https://www.helenaworld.org/,no,yes,owner_cluster=helena
+chegg,"Chegg, Inc.",V039,organisation,reference,yes,"Chegg, Inc. (NYSE-listed, widely held)",https://investor.chegg.com/,no,yes,owner_cluster=chegg; education Q&A content; coded reference (judgment call)
+likecompany,Like Company Kft.,V040,organisation,news,yes,Like Company Kft.,https://www.likecompany.hu/,no,yes,owner_cluster=likecompany
+penske,Penske Media Corporation and 14 affiliates,V041,organisation,magazine/digital media,yes,Penske Media Corporation (Jay Penske),https://www.pmc.com/about-us/,no,yes,owner_cluster=penske
+hachette,"Hachette Book Group, Inc.",V042;V048,organisation,books,yes,Louis Hachette Group S.A.,https://www.hachette.com/en/,no,yes,owner_cluster=louishachette
+cengage,"Cengage Learning, Inc.",V042;V048,organisation,books,yes,Cengage Group (privately held; controlling holder not stated on a first-party page),https://www.cengagegroup.com/about/ourhistory/,no,yes,owner_cluster=cengage
+elsevier,Elsevier Inc.,V042;V048,organisation,books,yes,RELX PLC,https://www.relx.com/our-business/our-business-overview/our-business-tabs/legal,no,yes,owner_cluster=relx; scholarly books and journals
+turow,"Scott Turow; S.C.R.I.B.E., Inc.",V042;V048,individual,books,no,,,no,yes,author and his company
+mufanatics,Manchester United Fanatics Klub Magyarorszag,V043,organisation,news,yes,Manchester United Fanatics Klub Magyarorszag Egyesulet,https://www.manutdfanatics.hu/impresszum,no,yes,owner_cluster=mufanatics; supporters' association publishing a fan news portal
+mobilguru,Mobilguru Kft.,V044,organisation,magazine/digital media,yes,Mobilguru Kft.,,no,yes,owner_cluster=mobilguru
+entrepreneur,Entrepreneur Media LLC,V045,organisation,magazine/digital media,yes,"Entrepreneur Media, LLC (privately held; owner not stated)",https://www.entrepreneur.com/staff,no,yes,owner_cluster=entrepreneur
+macmillan,"Macmillan Publishing Group, LLC d/b/a Macmillan Publishers",V048,organisation,books,yes,Georg von Holtzbrinck GmbH & Co. KG (Holtzbrinck Publishing Group),https://www.holtzbrinck.com/en/our-group,no,yes,owner_cluster=holtzbrinck
+mcgrawhill,McGraw Hill LLC,V048,organisation,books,yes,Platinum Equity (controlling shareholder of McGraw Hill Inc.),https://www.mheducation.com/about-us.html,no,yes,owner_cluster=mcgrawhill
+sne-sgdl-snac,SNE; SGDL; SNAC,V049,organisation,books,no,,,no,yes,trade bodies
+strike3,Strike 3 Holdings LLC,V050,organisation,other,no,,,no,yes,adult film
+pictoright,Pictoright,V051,organisation,other,no,,,no,yes,visual-art collecting society
+advancelocal,Advance Local Media LLC,V052,organisation,news,yes,Advance Publications (Newhouse family),https://www.advance.com/,no,yes,owner_cluster=advance
+condenast,Advance Magazine Publishers Inc. d/b/a Conde Nast,V052,organisation,magazine/digital media,yes,Advance Publications (Newhouse family),https://www.advance.com/,no,yes,owner_cluster=advance
+atlantic,The Atlantic Monthly Group LLC,V052,organisation,magazine/digital media,yes,The Atlantic Monthly Group,https://www.theatlantic.com/,no,yes,owner_cluster=atlantic
+forbes,Forbes Media LLC,V052,organisation,magazine/digital media,yes,Forbes Media LLC,https://www.forbes.com/,no,yes,owner_cluster=forbes
+guardian,Guardian News & Media Limited,V052,organisation,news,yes,Guardian Media Group (owned by The Scott Trust),https://www.theguardian.com/about,no,yes,owner_cluster=guardian
+insider,"Insider, Inc.",V052,organisation,magazine/digital media,yes,Axel Springer SE,https://www.axelspringer.com/en/brands,no,yes,owner_cluster=axelspringer
+latimes,Los Angeles Times Communications LLC,V052,organisation,news,yes,Los Angeles Times Media Group (Patrick Soon-Shiong),https://www.latimes.com/about,no,yes,owner_cluster=latimes
+mcclatchy,"The McClatchy Company, LLC",V052,organisation,news,yes,Chatham Asset Management (via McClatchy Media Company),https://www.mcclatchy.com/about/news/mcclatchy-acquired-by-chatham-asset-management-llc,no,yes,owner_cluster=mcclatchy
+plaindealer,Plain Dealer Publishing Co.,V052,organisation,news,yes,Advance Publications (Newhouse family),https://www.advance.com/,no,yes,owner_cluster=advance
+politico,Politico LLC,V052,organisation,news,yes,Axel Springer SE,https://www.axelspringer.com/en/brands,no,yes,owner_cluster=axelspringer
+republican,The Republican Company,V052,organisation,news,yes,Advance Publications (Newhouse family),https://www.advance.com/,no,yes,owner_cluster=advance
+vox,"Vox Media, LLC",V052,organisation,magazine/digital media,yes,Lupa Systems (James Murdoch),https://www.voxmedia.com/2026/07/08/lupa-systems-completes-acquisition-of-new-york-magazine-vox-media-podcast-network-and-vox/,no,yes,owner_cluster=vox
+umg,"UMG Recordings, Inc. and label affiliates (Capitol Records and others)",V056;V057;V068,organisation,music,yes,Universal Music Group N.V.,https://www.umusicpub.com/,no,yes,owner_cluster=umg; owner cluster also holds A party umpg
+sonymusic,Sony Music Entertainment and affiliated labels,V056;V057;V064;V068,organisation,music,yes,Sony Group Corporation,https://www.sonymusicpub.com/,no,yes,owner_cluster=sony; owner cluster also holds A party sonymp
+wmg,Warner Music Group labels (Atlantic Recording; Warner Records; Rhino and others),V056;V057,organisation,music,yes,Access Industries (controlling holder of Warner Music Group),https://www.accessindustries.com/,no,yes,owner_cluster=wmg; owner cluster also holds A party wcm; later settled with Suno and Udio
+koda,KODA,V059,organisation,music,no,,,no,yes,collecting society
+attackthesound,Attack the Sound LLC,V060,organisation,music,no,,,no,yes,artist-owned company (treated like author loan-outs)
+poseidon,Poseidon Wave Media LLC,V061;V087,organisation,music,no,,,no,yes,artist-owned company (The American Dollar)
+jamendo,S.A. Jamendo,V062;V063,organisation,music,yes,Winamp Group SA (formerly Llama Group),https://www.finanznachrichten.de/nachrichten-2026-06/68898739-winamp-group-announces-the-filing-of-a-u-s-lawsuit-against-suno-004.htm,no,yes,owner_cluster=jamendo; music platform and licensor
+gerencia360,"Gerencia 360 Music, Inc.",V066,organisation,music,yes,Gerencia 360 Music Inc.,,no,yes,owner_cluster=gerencia360
+socan,SOCAN,V067,organisation,music,no,,,no,yes,collecting society
+eightmile,Eight Mile Style LLC,V070,organisation,music,yes,"Eight Mile Style, LLC",,no,yes,owner_cluster=eightmile
+martinaffiliated,Martin Affiliated LLC,V070,organisation,music,yes,Martin Affiliated LLC,,no,yes,owner_cluster=martinaffiliated; co-plaintiff; own site not searched
+epe,"Elvis Presley Enterprises, LLC",V071,organisation,other,no,"not determined (Raleigh Music Publishing and ABG EPE IP clustered by shared address, lab)",,no,yes,owner_cluster=elvis-group; brand licensor; plaintiffs overlap A case D07
+getty,Getty Images (US) Inc. and affiliates,V072;V073,organisation,other,no,,,no,yes,photo agency; not one of the plan's sectors
+disney,Disney Enterprises Inc. and affiliates,V074;V076,organisation,other,no,,,no,yes,film studio
+universal-studios,Universal City Studios and affiliates (NBCUniversal),V074;V076,organisation,other,no,,,no,yes,film studio
+warnerbros,Warner Bros. Entertainment Inc. and affiliates,V075;V076,organisation,other,no,Skydance (formerly Paramount Skydance; acquired Warner Bros. Discovery),https://www.skydance.com/about/brands,no,yes,owner_cluster=wbd; film studio; same parent as CNN
+iqiyi,iQIYI,V077,organisation,other,no,,,no,yes,video platform
+evox,EVOX Productions LLC,V078,organisation,other,no,,,no,yes,vehicle-image library
+tedent,"Ted Entertainment, Inc. and co-plaintiffs",V079,organisation,other,no,,,no,yes,YouTube creator company
+acecam,"Ace Cam, Inc.; Businessing LLC",V080,organisation,other,no,,,no,yes,video creator companies
+druyansagan,"Druyan-Sagan Associates, Inc.",V081,organisation,other,no,,,no,yes,rights holder of Carl Sagan works
+thomsonreuters,Thomson Reuters Enterprise Centre GmbH; West Publishing Corp.,V082,organisation,reference,yes,The Woodbridge Company Limited,https://newswire.ca/news-releases/woodbridge-acquires-direct-ownership-of-the-globe-and-mail-545462382.html,no,yes,"owner_cluster=woodbridge; cluster: Woodbridge is Thomson Reuters' controlling shareholder (TR board page); same ultimate parent as The Globe and Mail, an A party"
+dpg,DPG Media B.V.,V083,organisation,news,yes,DPG Media B.V.,,no,yes,owner_cluster=dpg
+mediahuis-nl,Mediahuis Nederland B.V.; Mediahuis NRC B.V.,V083,organisation,news,yes,Mediahuis Nederland B.V.; Mediahuis NRC B.V.,,no,yes,owner_cluster=mediahuis
+individuals-v,Individual authors/artists/musicians/consumers in V suits,V027;V042;V048;V060;V086,individual,other,no,,,no,yes,
+ipa,Independent Publishers Alliance (with Movement for an Open Web; Foxglove),R001,organisation,news,no,,,no,no,V-reg only; trade body
+epc,European Publishers Council,R002,organisation,news,no,,,no,no,V-reg only; trade body
+tradesun,"TradeSun, Inc.",T001,organisation,other,no,,,no,no,V-tm only; not a content party

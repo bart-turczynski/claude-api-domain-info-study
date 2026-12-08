@@ -1,0 +1,52 @@
+Post hoc: deal sites of owners with no recorded lawsuit, by owner size (names in the top 100k)
+
+===== Sites: owner size, side, opt-out
+  group                           sites  refused  owners
+  1-9, deal, no                      69       25      59
+  1-9, deal, yes                     25       10      15
+  1-9, deal, any                     94       35      73
+  1-9, comparison, no             4,873      447   4,616
+  1-9, comparison, yes              306       90     302
+  1-9, comparison, any            5,179      537   4,906
+  10+, deal, no                     133       47      12
+  10+, deal, yes                     76       62       8
+  10+, deal, any                    209      109      15
+  10+, comparison, no                56       19      23
+  10+, comparison, yes               11       10       3
+  10+, comparison, any               67       29      24
+
+===== Cells 1: expected from comparison sites of the same owner size, opt-out
+  size          sites    of  owners  refused  expected    O/E    low   high  dropped  supported
+  1-9              94    94      73       35      13.7   2.56   1.67   3.65        0         94
+  10+             209   209      15      109     114.2   0.95   0.53   5.00       87        133
+
+===== Cells 2: expected from comparison sites of the same owner size, opt-out, rank band
+  size          sites    of  owners  refused  expected    O/E    low   high  dropped  supported
+  1-9              94    94      73       35      18.9   1.85   1.21   2.63        0         94
+  10+             202   209      15      107     108.5   0.99   0.54   2.03      421          0
+
+===== Cells 3: expected from comparison sites of the same owner size, opt-out, rank band, region
+  size          sites    of  owners  refused  expected    O/E    low   high  dropped  supported
+  1-9              94    94      73       35      16.6   2.11   1.45   3.00        4         82
+  10+             166   209      15       81      53.1   1.52   0.77   2.92     1688          0
+
+===== Apart 1: owners with one name and with two to nine held apart; same opt-out
+  size          sites  refused  expected    O/E    low   high  dropped  owner   olow  ohigh
+  1                38        8       3.6   2.20   0.86   3.83        0   2.20   0.86   3.83
+  2-9              56       27      11.5   2.35   1.33   3.62        0   2.34   1.41   3.58
+  1-9              94       35      15.1   2.31   1.49   3.39        0   2.29   1.54   3.29
+
+===== Apart 2: owners with one name and with two to nine held apart; same opt-out, rank band
+  size          sites  refused  expected    O/E    low   high  dropped  owner   olow  ohigh
+  1                38        8       5.3   1.52   0.63   2.55        0   1.52   0.63   2.55
+  2-9              56       27      14.3   1.89   1.06   3.15        0   1.88   1.16   2.95
+  1-9              94       35      19.6   1.79   1.15   2.68        0   1.75   1.19   2.52
+
+===== Apart 3: owners with one name and with two to nine held apart; same opt-out, rank band, region
+  size          sites  refused  expected    O/E    low   high  dropped  owner   olow  ohigh
+  1                38        8       4.0   2.02   1.05   2.97        0   2.02   1.05   2.97
+  2-9              56       27      12.1   2.24   1.42   3.76      890   2.37   1.61   3.66
+  1-9              94       35      16.0   2.18   1.47   3.16      893   2.24   1.63   2.98
+
+supported: deal sites whose cell holds comparison sites of at least 20 owners, the plan's floor.
+dropped: resamples, of 2,000, in which a needed cell was empty.

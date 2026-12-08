@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reference labelling</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Served by scripts/reference_sample.py serve. Labels follow
+     study/labels.md v1 and study/audience-rule.md. The server sends names and the
+     stored homepage fetch only: no can_fetch, stratum, rank or model answer. -->
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e2e0da;
+    --accent: #2f5fd0; --accent-soft: #e6ecfa; --done: #2c7a4b; --done-soft: #e3f2e8;
+    --warn: #b3541e; --warn-soft: #fbeadf; --key: #f0eee9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --panel: #201f1e; --ink: #ecebe7; --muted: #9b9a95; --line: #34332f;
+      --accent: #7ea2ff; --accent-soft: #26304a; --done: #6fcf97; --done-soft: #1d3326;
+      --warn: #f0a070; --warn-soft: #3d2a1e; --key: #2c2b28;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--ink); font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  header { display: flex; align-items: center; gap: 16px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  .pass-second { background: var(--warn-soft); color: var(--warn); padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+  .progress { flex: 1; display: flex; align-items: center; gap: 10px; color: var(--muted); }
+  .bar { flex: 1; max-width: 360px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--done); width: 0; }
+  #jump { width: 70px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--ink); }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; height: calc(100% - 47px); }
+  .left { overflow: auto; padding: 14px 16px; }
+  .right { overflow: auto; padding: 14px 16px; border-left: 1px solid var(--line); background: var(--panel); }
+  .name { font-size: 26px; font-weight: 650; letter-spacing: -0.01em; word-break: break-all; }
+  .sub { color: var(--muted); margin: 2px 0 10px; }
+  .sub a { color: var(--accent); }
+  .shot { width: 100%; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); display: block; max-height: 55vh; object-fit: cover; object-position: top; cursor: zoom-in; }
+  .shot.full { max-height: none; cursor: zoom-out; }
+  .noshot { padding: 40px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 6px; }
+  .card { margin-top: 4px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); padding: 10px 12px; }
+  .card dl { display: grid; grid-template-columns: 110px 1fr; gap: 3px 10px; margin: 0; }
+  .card dt { color: var(--muted); }
+  .card dd { margin: 0; word-break: break-word; }
+  .snippet { color: var(--muted); font-size: 13px; max-height: 220px; overflow: auto; }
+  .chip { display: inline-block; background: var(--key); border-radius: 4px; padding: 0 6px; margin: 1px 2px 1px 0; font-size: 12.5px; }
+  .orig { color: var(--muted); font-size: 12px; }
+  .dead { background: var(--warn-soft); color: var(--warn); font-weight: 600; font-size: 15px; padding: 8px 10px; border-radius: 6px; margin-bottom: 8px; }
+  .trnote { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+  .redirect { color: var(--warn); font-weight: 600; }
+  .field { border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; padding: 8px 10px; }
+  .field.active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+  .field.skip { opacity: 0.45; }
+  .field h3 { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: flex; justify-content: space-between; cursor: pointer; }
+  .field h3 .val { text-transform: none; letter-spacing: 0; color: var(--done); font-weight: 600; font-size: 13px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+  .opts.one { grid-template-columns: 1fr 1fr 1fr; }
+  .opt { display: flex; align-items: baseline; gap: 6px; padding: 2px 4px; border-radius: 4px; cursor: pointer; }
+  .opt:hover { background: var(--key); }
+  .opt.sel { background: var(--done-soft); color: var(--done); font-weight: 600; }
+  .opt.nonanswer { color: var(--muted); }
+  kbd { font: 600 12px ui-monospace, Menlo, monospace; background: var(--key); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; min-width: 20px; text-align: center; display: inline-block; color: var(--ink); }
+  .field input { width: 100%; padding: 5px 8px; font: 14px ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--ink); }
+  .field input.bad { border-color: var(--warn); }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 3px; }
+  .hint b { color: var(--ink); }
+  .checks { margin: 6px 0 0; }
+  .checks div { background: var(--warn-soft); color: var(--warn); font-size: 13px; padding: 5px 8px; border-radius: 5px; margin-bottom: 4px; }
+  .presets { margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .presets span { margin-right: 10px; white-space: nowrap; }
+  .status { min-height: 20px; margin: 6px 0 10px; font-weight: 600; }
+  .status.ok { color: var(--done); } .status.err { color: var(--warn); }
+  .keys { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .keys div { margin: 2px 0; }
+  .saved-tag.draft { background: var(--warn-soft); color: var(--warn); }
+  .saved-tag { background: var(--done-soft); color: var(--done); border-radius: 4px; padding: 1px 6px; font-size: 12px; font-weight: 600; margin-left: 8px; vertical-align: middle; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Reference labelling</h1>
+  <span id="passTag"></span>
+  <div class="progress"><div class="bar"><div id="bar"></div></div><span id="prog"></span></div>
+  <label style="color:var(--muted)">go to <input id="jump" placeholder="# or name" title="Press / to focus"></label>
+</header>
+<main>
+  <section class="left">
+    <div class="name" id="name"></div>
+    <div class="sub" id="sub"></div>
+    <div class="card" id="card"></div>
+    <div id="shotWrap" style="margin-top:12px"></div>
+  </section>
+  <aside class="right">
+    <div id="fields"></div>
+    <div class="checks" id="checks"></div>
+    <div class="status" id="status"></div>
+    <div class="keys">
+      <div>Every answer is kept as you give it; a name is saved once all its fields are valid. Leaving a name half-done keeps the draft.</div>
+      <div><kbd>Enter</kbd> next field; on the last one, go to the next unlabelled name &nbsp; <kbd>⇧</kbd><kbd>Enter</kbd> save now</div>
+      <div>Site type step, presets: <kbd>1</kbd> news general · <kbd>2</kbd> news local · <kbd>3</kbd> news specialist (sport, gaming, tech, cars, business, entertainment) · <kbd>4</kbd> editorial, not news (lifestyle, reviews, opinion). <kbd>i</kbd> infrastructure fills in publisher no and language zxx.</div>
+      <div><kbd>Backspace</kbd> back one field &nbsp; <kbd>Esc</kbd> leave a text box</div>
+      <div>Outside a text box (<kbd>Esc</kbd> leaves one):</div>
+      <div><kbd>Space</kbd> open the live site in a new tab</div>
+      <div><kbd>←</kbd><kbd>→</kbd> previous / next name &nbsp; <kbd>.</kbd> next unlabelled &nbsp; <kbd>/</kbd> go to</div>
+      <div>Language box: filled in from the page's own lang when the fetch worked; <kbd>u</kbd> unknown, <kbd>x</kbd> zxx, <kbd>m</kbd> mul; up to three codes, most prominent first.</div>
+      <div>Audience box: 1 to 3 country codes (narrow); a region such as <kbd>arab</kbd> or <kbd>latam</kbd>, optionally with its focus countries (<kbd>eg arab</kbd>); <kbd>w</kbd> broad (4+ countries or worldwide, optionally with focus countries); <kbd>u</kbd> or an empty Enter for unknown. Spaces or commas.</div>
+      <details><summary>Definitions (labels.md v1)</summary>
+        <p><b>Unit:</b> the name as a whole, not one page. Country and language editions are labelled as themselves; multi-tenant platforms as the platform (community). Redirect to the same organisation: label the destination; to another organisation: label what it does now and note the redirect.</p>
+        <p><b>Tie-breaks:</b> parked_spam / adult / gambling first; infrastructure if no page for people; then the function the organisation exists for.</p>
+        <p><b>News publisher = yes</b> when recurring, edited coverage of current events, from its own reporting, for an outside audience is a main function. Trade and specialist news count (scope specialist). Lifestyle and review magazines, aggregators and portals, opinion-only sites, press-release distributors, corporate newsrooms: no.</p>
+        <p><b>Scope:</b> general (all kinds, a country or the world), local (below country level), specialist (one topic; topic beats place).</p>
+        <p><b>Language:</b> BCP 47 language subtag, no region; zh and sr need a script (zh-Hans, zh-Hant, sr-Cyrl, sr-Latn). zxx for nothing to read, mul for many with no main one. The TLD and the name's wording are not evidence.</p>
+        <p><b>Audience:</b> who the site is aimed at. Narrow: 1 to 3 countries; regional: a named region (hover a region for what it covers), with up to 3 focus countries; broad: 4 or more countries or worldwide. Kept apart from origin country and language. A site aimed at one country (usually, not always, its home country) is <code>narrow</code> to that country unless it has an explicit international layer (editions for several countries, international shipping or pricing, or it says it serves the world; language editions alone are not one: a Swiss de/fr/it site is <code>ch</code>); being large, famous or in English is not enough. Type <code>u</code> only when the site gives no evidence.</p>
+        <p><b>Audience, special cases:</b> infrastructure takes the audience of the service it serves when you can tell which (twimg.com, t-msedge.net <code>w</code>; usgovcloudapi.net <code>us</code>; qhstatic.com <code>cn</code>), else <code>u</code>. Adult sites are <code>w</code> by default; a clear local marking (a script or language tied to a place: Hindi, Arabic script, Thai; or plainly aimed at one country) gives the locale that fits best, a country where one is plain, else a region (Arabic-only: regional arab). A national paper based in one city (sueddeutsche.de, blic.rs) is scope general, not local.</p>
+        <p><b>Localized directories</b> on a site with a main language (unsplash.com/de): the language is the root's; <code>mul</code> only for a gateway with no main language.</p>
+        <p><b>Sport:</b> sports news (own reporting, recurring) <code>editorial</code>, publisher yes, scope specialist; clubs, leagues, live-score and streaming sites <code>entertainment</code>, publisher no; stats databases <code>reference</code>; federations and governing bodies <code>public_civic</code>; betting and tips <code>gambling</code>; free fantasy leagues <code>online_service</code>, paid-entry fantasy for cash prizes <code>gambling</code> (labels.md Q7); sports shops <code>commerce</code>.</p>
+        <p><b>Professional societies, trade unions, associations</b> (ASME, IEEE): <code>public_civic</code>, unless the name is mainly a journal platform (<code>reference</code>) or a shop (<code>commerce</code>). Publisher no, unless the name is the society's own news outlet.</p>
+      </details>
+    </div>
+  </aside>
+</main>
+<script>
+"use strict";
+const PASS = new URLSearchParams(location.search).get("pass") === "second" ? "second" : "first";
+const SITE = [
+  ["e", "editorial", "own staff's content: news, magazines, reviews"],
+  ["r", "reference", "encyclopedia, database, docs, journals"],
+  ["c", "community", "user-made: social, forums, blog hosts"],
+  ["t", "entertainment", "streaming, games, teams, TV"],
+  ["s", "commerce", "shop, marketplace, booking"],
+  ["o", "corporate", "company presenting itself"],
+  ["w", "online_service", "tool used on site: SaaS, search, portal"],
+  ["i", "infrastructure", "CDN, ads, trackers, APIs"],
+  ["f", "finance", "banks, payments, crypto, insurers"],
+  ["p", "public_civic", "government, NGO, party, federation"],
+  ["d", "education_research", "universities, schools, institutes"],
+  ["x", "adult", "sexual content"],
+  ["g", "gambling", "takes bets or sends to them"],
+  ["k", "parked_spam", "parked, for sale, link farm, scam"],
+  ["u", "unknown", "no grounded evidence", true],
+  ["z", "unavailable", "down, error or block page", true],
+  ["n", "no_fit", "known, but no category fits", true],
+  ["b", "ambiguous", "two categories, can't settle", true],
+];
+// Presets on the site-type step: the labeller's own choice of a whole editorial answer in one key.
+const PRESETS = [
+  ["1", "news general", { site_type: "editorial", news_publisher: "yes", news_scope: "general" }],
+  ["2", "news local", { site_type: "editorial", news_publisher: "yes", news_scope: "local" }],
+  ["3", "news specialist", { site_type: "editorial", news_publisher: "yes", news_scope: "specialist" }],
+  ["4", "editorial, not news", { site_type: "editorial", news_publisher: "no", news_scope: "" }],
+];
+const NEWS_WORDS = /\b(news|noticias|notícias|nachrichten|actualit|actu\b|notizie|nieuws|wiadomo|novinky|haber|berita|uutiset|nyheter|nyheder|zprávy|vijesti|știri)|новост|ข่าว|新聞|新闻|뉴스|ニュース|أخبار|خبر/i;
+const LANG_REGIONS = new Set(["francophone", "hispanic", "latam", "anglo", "lusophone", "arab", "dach"]);
+const PUB = [["y", "yes"], ["n", "no"], ["u", "unknown"]];
+const SCOPE = [["g", "general"], ["l", "local"], ["s", "specialist"], ["u", "unknown"]];
+const FIELDS = ["site_type", "news_publisher", "news_scope", "language", "audience", "evidence"];
+const TITLES = { site_type: "Site type", news_publisher: "News publisher", news_scope: "News scope",
+  language: "Language", audience: "Audience", evidence: "Evidence (optional)" };
+const SCRIPT_REQUIRED = { zh: ["Hans", "Hant"], sr: ["Cyrl", "Latn"] };
+
+let S = { items: [], labels: {}, drafts: {}, languages: new Set(), countries: new Set(), regions: {}, method: "human" };
+let idx = 0, field = 0, draft = {}, shownAt = Date.now(), spent = 0;
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function load() {
+  const r = await fetch(`/api/state?pass=${PASS}`);
+  const d = await r.json();
+  S.items = d.items; S.labels = d.labels; S.drafts = d.drafts || {}; S.method = d.method;
+  // Drafts from the server are what it holds: mark them acknowledged, versions as numbers.
+  for (const [name, dr] of Object.entries(S.drafts)) {
+    dr._v = Number(dr._v || 0); acked[name] = dr._v; lastVersion = Math.max(lastVersion, dr._v);
+  }
+  S.languages = new Set(d.languages); S.countries = new Set(d.countries); S.regions = d.regions || {};
+  $("passTag").innerHTML = PASS === "second"
+    ? '<span class="pass-second">Second look: blind, first-pass labels are not shown</span>'
+    : '<span style="color:var(--muted)">First pass</span>';
+  // A complete answer with no label row (a save the server refused, say, or a code it has
+  // learnt to accept since) is sent again, so the labels file catches up without a revisit.
+  for (const [name, dr] of Object.entries(S.drafts)) {
+    if (!missing(dr).length && !S.labels[name]) {
+      const snap = { ...dr, _v: nextVersion() };
+      S.drafts[name] = snap;
+      queue = queue.then(() => (S.drafts[name] === snap ? send(name, snap) : true));
+    }
+  }
+  const first = S.items.findIndex((it) => !S.labels[it.name]);
+  show(first < 0 ? 0 : first);
+}
+
+function item() { return S.items[idx]; }
+function col(f) { return `${f}_${S.method}`; }
+
+function show(i) {
+  idx = Math.max(0, Math.min(S.items.length - 1, i));
+  const it = item(), saved = S.labels[it.name], kept = S.drafts[it.name];
+  draft = kept ? { ...kept } : saved ? {
+    site_type: saved[col("site_type")], news_publisher: saved[col("news_publisher")],
+    news_scope: saved[col("news_scope")], language: saved[col("language")],
+    audience: savedAudience(saved),
+    evidence: saved[col("evidence")],
+  } : {};
+  spent = kept ? Number(kept._spent || 0) : saved ? Number(saved.seconds || 0) : 0;
+  delete draft._spent; delete draft._v;
+  shownAt = Date.now();
+  field = 0;  // a saved name opens unfocused, so ← → . / Space keep browsing
+  status(writeError, !!writeError);
+  renderItem(); renderFields(); renderProgress();
+}
+
+function savedAudience(saved) {
+  const cls = saved[col("audience_class")], cc = (saved[col("audience_countries")] || "").split(";").filter(Boolean);
+  const reg = (saved[col("audience_region")] || "").split(";").filter(Boolean);
+  if (cls === "unknown") return "u";
+  if (cls === "broad") return ["w", ...cc].join(" ");
+  if (cls === "regional") return [...cc, ...reg].join(" ");
+  return cc.join(" ");
+}
+
+function stateTag() {
+  const it = item(), saved = S.labels[it.name], kept = S.drafts[it.name];
+  if (!kept) return saved ? '<span class="saved-tag">saved ✓</span>' : "";
+  const miss = missing(kept), held = acked[it.name] === kept._v;
+  if (!held) return '<span class="saved-tag draft">writing…</span>';
+  if (!miss.length) return saved ? '<span class="saved-tag">saved ✓</span>' : '<span class="saved-tag draft">complete, not saved (see the message below)</span>';
+  const what = saved ? "an earlier answer is saved; this one is" : "draft kept,";
+  return `<span class="saved-tag draft">${what} missing ${esc(miss.join(", "))}</span>`;
+}
+function refreshTag() { $("name").innerHTML = esc(item().name) + stateTag(); renderProgress(); }
+
+// ---- Persistence ---------------------------------------------------------------
+// One write per change: the whole answer for one name, with a version stamp, sent with
+// keepalive so closing the tab does not cancel it. The server keeps the answer
+// (drafts-<pass>.json) and, in the same step, writes the label row whenever the answer is
+// complete; it ignores a version older than the one it holds. So the labels file always
+// holds the latest complete answer, and nothing typed is lost to a closed tab.
+const acked = {};     // name -> version the server holds
+let lastVersion = 0;  // versions are time-based, so they keep rising across reloads
+let queue = Promise.resolve(), writeError = "";
+
+function nextVersion() { lastVersion = Math.max(lastVersion + 1, Date.now() * 1000); return lastVersion; }
+function setWriteError(msg) { writeError = msg; if (msg) status(msg, true); }
+
+function answerBody(name, snap) {
+  const it = S.items.find((x) => x.name === name), d = {};
+  for (const k of FIELDS) if (snap[k] !== undefined && String(snap[k]).trim() !== "") d[k] = snap[k];
+  return { name, v: snap._v, draft: { ...d, _spent: snap._spent }, record: missing(snap).length ? null : record(it, snap) };
+}
+async function send(name, snap) {
+  try {
+    const r = await fetch(`/api/answer?pass=${PASS}`, { method: "POST", keepalive: true,
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify(answerBody(name, snap)) });
+    let d = {}; try { d = await r.json(); } catch (e) { /* empty body */ }
+    if (!r.ok) throw new Error(`the server refused it (${r.status}${(d.errors || []).length ? ": " + d.errors.join(", ") : ""})`);
+    acked[name] = Math.max(acked[name] || 0, snap._v);
+    if (d.saved) { const it = S.items.find((x) => x.name === name); S.labels[name] = { ...d.saved, order: it.order }; }
+    if (d.errors && d.errors.length) setWriteError(`${name}: kept as a draft, not saved: ${d.errors.join(", ")}`);
+    else if (writeError) setWriteError("");
+    return true;
+  } catch (e) {
+    setWriteError(`${name}: answers not written yet (${e.message || "the server is not reachable"}). They stay in this tab and are retried; is reference_sample.py serve running?`);
+    return false;
+  } finally {
+    if (item() && item().name === name) refreshTag(); else renderProgress();
+  }
+}
+
+function changed() {
+  const name = item().name;
+  const snap = { ...draft, _spent: Math.round(spent + (Date.now() - shownAt) / 1000), _v: nextVersion() };
+  S.drafts[name] = snap;
+  refreshTag();
+  queue = queue.then(() => (S.drafts[name] === snap ? send(name, snap) : true));
+  return queue;
+}
+// Retry anything the server has not acknowledged, every few seconds.
+setInterval(() => {
+  for (const [name, snap] of Object.entries(S.drafts)) {
+    if (snap._v && acked[name] !== snap._v) queue = queue.then(() => (S.drafts[name] === snap && acked[name] !== snap._v ? send(name, snap) : true));
+  }
+}, 4000);
+
+// Closing or reloading: writes still waiting in the queue would never start, so send the
+// latest unacknowledged answer of every name now. The server drops anything older.
+window.addEventListener("pagehide", () => {
+  for (const [name, snap] of Object.entries(S.drafts)) {
+    if (snap._v && acked[name] !== snap._v) {
+      fetch(`/api/answer?pass=${PASS}`, { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(answerBody(name, snap)) }).catch(() => {});
+    }
+  }
+});
+
+function missing(d) {
+  const miss = [];
+  if (!d.site_type) miss.push("site type");
+  if (!d.news_publisher) miss.push("publisher");
+  if (d.news_publisher === "yes" && !d.news_scope) miss.push("scope");
+  if (!d.language || !validLang(normLang(d.language))) miss.push("language");
+  if (!d.audience || parseAudience(d.audience).error) miss.push("audience");
+  if (["no_fit", "ambiguous"].includes(d.site_type) && !(d.evidence || "").trim()) miss.push("evidence");
+  return miss;
+}
+
+function record(it, d) {
+  const a = parseAudience(d.audience), m = S.method;
+  return {
+    name: it.name,
+    [`site_type_${m}`]: d.site_type, [`news_publisher_${m}`]: d.news_publisher,
+    [`news_scope_${m}`]: d.news_publisher === "yes" ? d.news_scope : "",
+    [`language_${m}`]: normLang(d.language),
+    [`audience_class_${m}`]: a.cls, [`audience_countries_${m}`]: a.cc, [`audience_region_${m}`]: a.region,
+    [`evidence_${m}`]: (d.evidence || "").trim(),
+    inspected_url: it.fetch.final_url || it.fetch.url || `https://${it.name}/`,
+    labelled_at: new Date().toISOString().slice(0, 19) + "Z",
+    seconds: Number(d._spent || 0),
+  };
+}
+
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } }
+function liveUrl() { const f = item().fetch; return f.final_url || f.url || `https://${item().name}/`; }
+
+function renderItem() {
+  const it = item(), f = it.fetch, saved = S.labels[it.name];
+  $("name").innerHTML = esc(it.name) + stateTag();
+  $("sub").innerHTML = `#${it.order} of ${S.items.length} · <a href="${esc(liveUrl())}" target="_blank" rel="noopener noreferrer">open live site</a> <kbd>Space</kbd>`;
+  $("shotWrap").innerHTML = f.shot
+    ? `<img class="shot" id="shot" src="/shots/${encodeURIComponent(it.name)}.jpg" alt="Screenshot of ${esc(it.name)}">`
+    : `<div class="noshot">No screenshot stored${f.error ? ": the fetch failed" : ""}. Press <kbd>Space</kbd> to open the live site.</div>`;
+  const img = $("shot"); if (img) img.onclick = () => img.classList.toggle("full");
+  const fin = f.final_url || "";
+  const h = hostOf(fin);
+  const moved = fin && h && h !== it.name && !h.endsWith("." + it.name);
+  const tr = f.translation;
+  const dead = f.error || !f.status;
+  const list = (xs) => (xs || []).map((x) => `<span class="chip">${esc(x)}</span>`).join(" ");
+  const rows = [
+    ["Fetched", f.error ? `<span class="redirect">failed: ${esc(f.error)}</span>` : `HTTP ${esc(f.status)} · ${esc((f.fetched_at || "").slice(0, 10))}`],
+    ["Final URL", fin ? `<span class="${moved ? "redirect" : ""}">${esc(fin)}${moved ? " (other name)" : ""}</span>` : "—"],
+    ["Title", (esc(tr ? tr.title : f.title) || "—") + (tr && f.title ? `<div class="orig">${esc(f.title)}</div>` : "")],
+    ["Site name", esc(f.site_name) || "—"],
+    ["Description", (esc(tr ? tr.description : f.description) || "—") + (tr && f.description ? `<div class="orig">${esc(f.description)}</div>` : "")],
+    ["Navigation", list(tr ? tr.nav : f.nav) || "—"],
+    ["Headings", list(tr ? tr.headings : f.headings) || "—"],
+    ["html lang", `${esc(f.html_lang) || "—"}${f.content_language ? ` · Content-Language ${esc(f.content_language)}` : ""}`],
+  ];
+  if (f.meta_refresh) rows.push(["Meta refresh", esc(f.meta_refresh)]);
+  const body = tr ? tr.text : (f.text || f.snippet);
+  $("card").innerHTML =
+    (dead ? `<div class="dead">No homepage: ${esc(f.error || "no answer")}. Usually <kbd>z</kbd> unavailable, or <kbd>i</kbd> infrastructure if the name serves machines (APIs, CDN, tracking).</div>` : "")
+    + (tr ? `<div class="trnote">Machine translation from ${esc(tr.source_language)} (Claude Haiku). The original is in grey and in the page text below.</div>` : "")
+    + `<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`
+    + (body ? `<details open style="margin-top:6px"><summary>Page text${tr ? " (English)" : ""}</summary><div class="snippet">${esc(body)}</div></details>` : "")
+    + (tr && (f.text || f.snippet) ? `<details style="margin-top:6px"><summary>Page text (original)</summary><div class="snippet">${esc(f.text || f.snippet)}</div></details>` : "");
+}
+
+function langHint() {
+  // A failed fetch or an error page (often a bot check) says nothing about the site's language.
+  const st = Number(item().fetch.status || 0);
+  if (item().fetch.error || !st || st >= 400) return "";
+  const raw = (item().fetch.html_lang || item().fetch.content_language || "").split(",")[0].trim();
+  if (!raw) return "";
+  const p = raw.replace(/_/g, "-").split("-");
+  const l = p[0].toLowerCase();
+  if (l === "zh") {
+    const rest = p.slice(1).join("-").toLowerCase();
+    if (/hant/.test(rest)) return "zh-Hant";
+    if (/hans/.test(rest)) return "zh-Hans";
+    if (/tw|hk|mo/.test(rest)) return "zh-Hant";
+    if (/cn|sg/.test(rest)) return "zh-Hans";
+    return "";
+  }
+  if (l === "sr") {
+    const rest = p.slice(1).join("-").toLowerCase();
+    return /cyrl/.test(rest) ? "sr-Cyrl" : /latn/.test(rest) ? "sr-Latn" : "";
+  }
+  if (l === "iw") return "he";
+  if (l === "in") return "id";
+  return S.languages.has(l) ? l : "";
+}
+
+function normLang(v) {
+  v = v.trim();
+  if (!v) return "";
+  if (v === "u") return "unknown";
+  if (v === "x") return "zxx";
+  if (v === "m") return "mul";
+  // labels.md: no region subtags (pt, not pt-BR), so a region is dropped; a script is kept.
+  return v.split(/[\s,;]+/).filter(Boolean).map((c) => {
+    const [l, ...rest] = c.replace(/_/g, "-").split("-");
+    const s = rest.find((x) => /^[a-z]{4}$/i.test(x));
+    return s ? `${l.toLowerCase()}-${s[0].toUpperCase()}${s.slice(1).toLowerCase()}` : l.toLowerCase();
+  }).join(";");
+}
+function validLang(v) {
+  if (["unknown", "mul", "zxx"].includes(v)) return true;
+  const parts = v.split(";");
+  if (parts.length < 1 || parts.length > 3 || new Set(parts).size !== parts.length) return false;
+  return parts.every((p) => {
+    const m = /^([a-z]{2,3})(?:-([A-Z][a-z]{3}))?$/.exec(p);
+    if (!m || !S.languages.has(m[1])) return false;
+    return SCRIPT_REQUIRED[m[1]] ? SCRIPT_REQUIRED[m[1]].includes(m[2]) : true;
+  });
+}
+// Audience: up to 3 country codes, plus w (broad) or 1 or 2 regions, or u alone.
+//   "pl" / "us gb"   narrow: aimed at those countries
+//   "arab" / "eg arab" / "eg,w,arab"   regional: aimed at a region (countries = its focus)
+//   "w" / "w us"     broad: 4+ countries or worldwide (countries = its focus, if any)
+// Returns { cls, cc, region } or { error }.
+function parseAudience(v) {
+  const toks = v.trim().toLowerCase().split(/[\s,;]+/).filter(Boolean).map((c) => (c === "uk" ? "gb" : c.replace(/_/g, "-")));
+  if (!toks.length) return { error: "empty" };
+  const isRegion = (t) => Object.hasOwn(S.regions, t);
+  if (toks.includes("u") || toks.includes("unknown")) {
+    return toks.length === 1 ? { cls: "unknown", cc: "", region: "" } : { error: "u (unknown) goes alone" };
+  }
+  const broad = toks.some((t) => t === "w" || t === "broad");
+  const regions = [...new Set(toks.filter(isRegion))];
+  const cc = [...new Set(toks.filter((t) => S.countries.has(t)))];
+  const bad = toks.filter((t) => !(t === "w" || t === "broad" || isRegion(t) || S.countries.has(t)));
+  if (bad.length) return { error: `not a country code or region: ${bad.join(", ")}` };
+  if (cc.length > 3) return { error: "at most 3 countries; for more, use w or a region" };
+  if (regions.length > 2) return { error: "at most 2 regions" };
+  if (regions.length) return { cls: "regional", cc: cc.join(";"), region: regions.join(";") };
+  if (broad) return { cls: "broad", cc: cc.join(";"), region: "" };
+  return { cls: "narrow", cc: cc.join(";"), region: "" };
+}
+
+function skipped(f) {
+  if (f === "news_scope") return draft.news_publisher !== "yes";
+  return false;
+}
+function valueText(f) {
+  if (f === "language") return draft.language ? normLang(draft.language) : "";
+  if (f === "audience") {
+    if (!draft.audience) return "";
+    const a = parseAudience(draft.audience);
+    if (a.error) return "?";
+    return a.cls === "narrow" ? a.cc : [a.cls, a.region, a.cc].filter(Boolean).join(" · ");
+  }
+  return draft[f] || "";
+}
+
+function renderFields() {
+  const html = FIELDS.map((f, i) => {
+    const cls = ["field", i === field ? "active" : "", skipped(f) ? "skip" : ""].join(" ");
+    let body = "";
+    if (f === "site_type") {
+      body = `<div class="opts">${SITE.map(([k, v, d, na]) => `<div class="opt ${draft.site_type === v ? "sel" : ""} ${na ? "nonanswer" : ""}" data-f="${f}" data-v="${v}" title="${esc(d)}"><kbd>${k}</kbd>${v}</div>`).join("")}</div>`
+        + `<div class="presets">${PRESETS.map(([k, label]) => `<span><kbd>${k}</kbd> ${label}</span>`).join("")}</div>`;
+    } else if (f === "news_publisher" || f === "news_scope") {
+      const list = f === "news_publisher" ? PUB : SCOPE;
+      body = `<div class="opts one">${list.map(([k, v]) => `<div class="opt ${draft[f] === v ? "sel" : ""}" data-f="${f}" data-v="${v}"><kbd>${k}</kbd>${v}</div>`).join("")}</div>`;
+    } else {
+      const ph = f === "language" ? "e.g. en, de;en, zh-Hans, u, x, m"
+        : f === "audience" ? "e.g. pl · us gb · eg arab · w · Enter alone = unknown" : "one short sentence (Enter saves)";
+      const hint = f === "language" ? `Page says: <b>${esc(item().fetch.html_lang || "—")}</b>${langHint() && !draft.language ? " (filled in: Enter confirms it)" : ""}`
+        : f === "audience" ? `Who the site is aimed at, not where the owner is based. Regions: ${Object.keys(S.regions).map((r) => `<span title="${esc(S.regions[r])}">${r}</span>`).join(", ")}.` : "Redirects, aggregator, press-release distributor, why unknown…";
+      const shown = draft[f] || (f === "language" ? langHint() : "");
+      body = `<input id="in_${f}" value="${esc(shown)}" placeholder="${esc(ph)}" autocomplete="off" spellcheck="false"><div class="hint">${hint}</div>`;
+      if (f === "evidence" && ["no_fit", "ambiguous"].includes(draft.site_type)) body = body.replace('placeholder="', 'placeholder="required: ' + (draft.site_type === "no_fit" ? "what the site is · " : "both candidates · "));
+    }
+    const v = valueText(f);
+    return `<div class="${cls}" data-i="${i}"><h3 data-i="${i}"><span>${TITLES[f]}</span><span class="val">${esc(skipped(f) ? "" : v)}</span></h3>${body}</div>`;
+  }).join("");
+  $("fields").innerHTML = html;
+  document.querySelectorAll(".opt").forEach((el) => el.onclick = () => choose(el.dataset.f, el.dataset.v));
+  document.querySelectorAll(".field h3").forEach((el) => el.onclick = () => go(Number(el.dataset.i)));
+  for (const f of ["language", "audience", "evidence"]) {
+    const el = $(`in_${f}`);
+    el.oninput = () => {
+      draft[f] = el.value; el.classList.remove("bad");
+      el.closest(".field").querySelector(".val").textContent = valueText(f);
+      renderChecks();
+      changed();
+    };
+    el.onfocus = () => { if (field !== FIELDS.indexOf(f)) { field = FIELDS.indexOf(f); markActive(); } };
+  }
+  renderChecks();
+  focusField();
+}
+
+// Rule reminders from the labeller's own answers and the stored fetch; they never block a save.
+function renderChecks() {
+  const out = [], d = draft, f = item().fetch || {};
+  const text = [f.title, f.description, ...(f.headings || []).slice(0, 8), f.translation && f.translation.title].filter(Boolean).join(" ");
+  const a = d.audience ? parseAudience(d.audience) : {};
+  if (["entertainment", "reference"].includes(d.site_type) && NEWS_WORDS.test(text))
+    out.push(`The page calls itself news: sports, gaming and entertainment news sites are editorial · yes · specialist (<kbd>3</kbd>).`);
+  if (d.site_type === "editorial" && d.news_publisher === "no" && NEWS_WORDS.test(text))
+    out.push(`The page calls itself news: if it reports (dated, own stories), it is publisher yes: scope general for all-round news, specialist for one topic. Lifestyle, reviews and opinion stay no.`);
+  if (a.cls === "regional" && a.region.split(";").some((r) => LANG_REGIONS.has(r)) && a.cc.split(";").filter(Boolean).length <= 1)
+    out.push(`A language region with one focus country: language is not an international layer. Is it narrow ${esc(a.cc || "…")}?`);
+  if (a.cls === "narrow" && ["online_service", "community", "commerce", "entertainment"].includes(d.site_type) && a.cc === "us")
+    out.push(`narrow us for a service: check for an international layer (country editions, local pricing or shipping, worldwide events). If there is one, it's w.`);
+  if (d.site_type && !["infrastructure", "unavailable"].includes(d.site_type) && normLang(d.language || "") === "zxx")
+    out.push(`zxx is only for infrastructure with nothing to read.`);
+  $("checks").innerHTML = out.map((m) => `<div>${m}</div>`).join("");
+}
+function markActive() {
+  document.querySelectorAll(".field").forEach((el) => el.classList.toggle("active", Number(el.dataset.i) === field));
+}
+function focusField() {
+  const f = FIELDS[field], el = $(`in_${f}`);
+  if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+  else if (document.activeElement && document.activeElement.tagName === "INPUT" && document.activeElement.id !== "jump") document.activeElement.blur();
+}
+function go(i) {
+  field = Math.max(0, Math.min(FIELDS.length - 1, i));
+  renderFields();
+}
+function next() {
+  let i = field + 1;
+  while (i < FIELDS.length && skipped(FIELDS[i])) i++;
+  if (i >= FIELDS.length) return save();
+  go(i);
+}
+function back() {
+  let i = field - 1;
+  while (i > 0 && skipped(FIELDS[i])) i--;
+  go(i);
+}
+
+function choose(f, v) {
+  if (f === "site_type" && draft.site_type === "unavailable" && v !== "unavailable") {
+    draft.news_publisher = ""; draft.language = "";
+  }
+  if (f === "site_type" && draft.site_type === "infrastructure" && v !== "infrastructure") {
+    // Undo the infrastructure auto-fill, as leaving unavailable does.
+    draft.news_publisher = ""; draft.news_scope = "";
+    if (draft.language === "zxx") draft.language = "";
+  }
+  if (f === "site_type" && v === "infrastructure") {
+    // labels.md v1: infrastructure has nothing to read (zxx) and is never a news publisher.
+    draft.site_type = v; draft.news_publisher = "no"; draft.news_scope = ""; draft.language = "zxx";
+    changed();
+    field = FIELDS.indexOf("audience"); return renderFields();
+  }
+  draft[f] = v;
+  if (f === "news_publisher" && v !== "yes") draft.news_scope = "";
+  if (f === "site_type" && v === "unavailable") {
+    // labels.md v1: an unavailable site gets news_publisher unknown, no scope, language unknown.
+    draft.news_publisher = "unknown"; draft.news_scope = ""; draft.language = "unknown";
+    changed();
+    field = FIELDS.indexOf("audience"); return renderFields();
+  }
+  changed();
+  field = FIELDS.indexOf(f);
+  next();
+}
+
+function applyPreset(p) {
+  if (draft.site_type === "unavailable" || draft.site_type === "infrastructure") draft.language = "";
+  Object.assign(draft, p);
+  changed();
+  field = FIELDS.indexOf("language"); renderFields();
+}
+
+function commitText(f) {
+  const el = $(`in_${f}`);
+  if (f === "language") {
+    const v = normLang(el.value || langHint());
+    if (!validLang(v)) { el.classList.add("bad"); return status(v ? `"${v}" is not a valid language value` : "type a language, or u for unknown", true); }
+    draft.language = v; el.value = v;
+  } else if (f === "audience") {
+    if (!el.value.trim()) el.value = "u";
+    const a = parseAudience(el.value);
+    if (a.error) { el.classList.add("bad"); return status(`audience: ${a.error}`, true); }
+    draft.audience = el.value;
+  } else {
+    draft.evidence = el.value;
+  }
+  if (f !== "evidence") changed();  // Enter on evidence goes on to save(), which writes it
+  status(writeError, !!writeError);
+  next();
+}
+
+// Enter on the last field, or Shift+Enter: write this name now, then go to the next
+// unlabelled name, unless the answer is incomplete or the labeller has moved on meanwhile.
+async function save() {
+  const it = item();
+  const el = $("in_language");
+  if (el && !draft.language && el.value.trim()) draft.language = normLang(el.value);  // the shown page lang, confirmed by saving
+  const miss = missing(draft);
+  if (miss.length) {
+    changed();
+    go(FIELDS.indexOf({ "site type": "site_type", publisher: "news_publisher", scope: "news_scope", language: "language", audience: "audience", evidence: "evidence" }[miss[0]]));
+    return status("missing: " + miss.join(", "), true);
+  }
+  await changed();
+  const snap = S.drafts[it.name];
+  if (item().name !== it.name || acked[it.name] !== snap._v || !S.labels[it.name]) return;
+  const nxt = nextUnlabelled(idx);
+  if (nxt < 0) { refreshTag(); return status("all names labelled. Thank you!"); }
+  show(nxt); status(`saved ${it.name}`);
+}
+function nextUnlabelled(from) {
+  for (let k = 1; k <= S.items.length; k++) {
+    const j = (from + k) % S.items.length;
+    if (!S.labels[S.items[j].name]) return j;
+  }
+  return -1;
+}
+
+function status(msg, err) { const el = $("status"); el.textContent = msg; el.className = "status " + (err ? "err" : "ok"); }
+function renderProgress() {
+  const n = S.items.filter((it) => S.labels[it.name]).length;
+  const k = Object.keys(S.drafts).filter((nm) => !S.labels[nm]).length;
+  $("prog").textContent = `${n} / ${S.items.length} labelled` + (k ? ` · ${k} incomplete` : "");
+  $("bar").style.width = `${(100 * n) / S.items.length}%`;
+}
+function openLive() { window.open(liveUrl(), "_blank", "noopener,noreferrer"); }
+
+document.addEventListener("keydown", (e) => {
+  const t = e.target, inInput = t.tagName === "INPUT";
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (t.id === "jump") {
+    if (e.key === "Enter") {
+      const v = t.value.trim(); t.value = ""; t.blur();
+      const j = /^\d+$/.test(v) ? S.items.findIndex((it) => it.order === Number(v)) : S.items.findIndex((it) => it.name === v.toLowerCase());
+      if (j >= 0) show(j); else status(`no name "${v}" here`, true);
+    } else if (e.key === "Escape") { t.value = ""; t.blur(); focusField(); }
+    return;
+  }
+  if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); return save(); }
+  if (inInput) {
+    const f = t.id.replace(/^in_/, "");
+    if (e.key === "Enter") { e.preventDefault(); return commitText(f); }
+    if (e.key === "Escape") { e.preventDefault(); t.blur(); return; }
+    if (e.key === "Backspace" && t.value === "") { e.preventDefault(); return back(); }
+    return;
+  }
+  const f = FIELDS[field];
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  const list = f === "site_type" ? SITE : f === "news_publisher" ? PUB : f === "news_scope" ? SCOPE : null;
+  if (f === "site_type") {
+    const pre = PRESETS.find((o) => o[0] === k);
+    if (pre) { e.preventDefault(); return applyPreset(pre[2]); }
+  }
+  if (list) {
+    const hit = list.find((o) => o[0] === k);
+    if (hit) { e.preventDefault(); return choose(f, hit[1]); }
+  }
+  if (k === " ") { e.preventDefault(); return openLive(); }
+  if (k === "Enter") { e.preventDefault(); return next(); }
+  if (k === "Backspace") { e.preventDefault(); return back(); }
+  if (k === "ArrowRight" || k === "]") { e.preventDefault(); return show(idx + 1); }
+  if (k === "ArrowLeft" || k === "[") { e.preventDefault(); return show(idx - 1); }
+  if (k === ".") { e.preventDefault(); const j = nextUnlabelled(idx); return j >= 0 ? show(j) : status("all names labelled"); }
+  if (k === "/") { e.preventDefault(); return $("jump").focus(); }
+  if (k === "Escape") { focusField(); }
+});
+load().catch((e) => status("could not load: " + e, true));
+</script>
+</body>
+</html>

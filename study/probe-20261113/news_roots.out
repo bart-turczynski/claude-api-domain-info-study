@@ -1,0 +1,20 @@
+data/raw/domaininfo-2026-11-10/answers.tsv sha256 fd28ba9089b6346ab82db79e3acf345d5e6168e08e325109322a4e861c57bbe1
+data/derived/frame.csv sha256 f4646485c4373cafc8e7a9a6f284268667de0a045fd950a1a5afd5e16e224080
+public_suffix_list.dat sha256 8576b335b871dea99dc0fccd04138311bd43f7a8da256c31bf964f11e2f7c179
+
+F03: 2 of 1,666 refused subdomains had an allowed root
+
+W13: frame roots asked: 27,464; with no pub_country 5,588, with several 6, both left out
+  with exactly one: 21,870, refused 984 (4.50%)
+  FRA: 109, refused 64 (58.7%)
+  DEU: 229, refused 71 (31.0%)
+  GBR: 348, refused 92 (26.4%)
+  ESP: 313, refused 69 (22.0%)
+  POL: 72, refused 9 (12.5%)
+  CAN: 1,089, refused 118 (10.8%)
+  USA: 8,469, refused 351 (4.1%)
+  RUS: 213, refused 0 (0.0%)
+  NOR: 237, refused 0 (0.0%)
+  CHN: 196, refused 0 (0.0%)
+  VNM: 172, refused 0 (0.0%)
+  BGD: 244, refused 0 (0.0%)

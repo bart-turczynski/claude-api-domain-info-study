@@ -1,0 +1,250 @@
+country,continent,m49_name
+ad,Europe,Andorra
+ae,Asia,United Arab Emirates
+af,Asia,Afghanistan
+ag,Latin America and the Caribbean,Antigua and Barbuda
+ai,Latin America and the Caribbean,Anguilla
+al,Europe,Albania
+am,Asia,Armenia
+ao,Africa,Angola
+aq,,Antarctica
+ar,Latin America and the Caribbean,Argentina
+as,Oceania,American Samoa
+at,Europe,Austria
+au,Oceania,Australia
+aw,Latin America and the Caribbean,Aruba
+ax,Europe,Åland Islands
+az,Asia,Azerbaijan
+ba,Europe,Bosnia and Herzegovina
+bb,Latin America and the Caribbean,Barbados
+bd,Asia,Bangladesh
+be,Europe,Belgium
+bf,Africa,Burkina Faso
+bg,Europe,Bulgaria
+bh,Asia,Bahrain
+bi,Africa,Burundi
+bj,Africa,Benin
+bl,Latin America and the Caribbean,Saint Barthélemy
+bm,Northern America,Bermuda
+bn,Asia,Brunei Darussalam
+bo,Latin America and the Caribbean,Bolivia (Plurinational State of)
+bq,Latin America and the Caribbean,"Bonaire, Sint Eustatius and Saba"
+br,Latin America and the Caribbean,Brazil
+bs,Latin America and the Caribbean,Bahamas
+bt,Asia,Bhutan
+bv,Latin America and the Caribbean,Bouvet Island
+bw,Africa,Botswana
+by,Europe,Belarus
+bz,Latin America and the Caribbean,Belize
+ca,Northern America,Canada
+cc,Oceania,Cocos (Keeling) Islands
+cd,Africa,Democratic Republic of the Congo
+cf,Africa,Central African Republic
+cg,Africa,Congo
+ch,Europe,Switzerland
+ci,Africa,Côte d’Ivoire
+ck,Oceania,Cook Islands
+cl,Latin America and the Caribbean,Chile
+cm,Africa,Cameroon
+cn,Asia,China
+co,Latin America and the Caribbean,Colombia
+cr,Latin America and the Caribbean,Costa Rica
+cu,Latin America and the Caribbean,Cuba
+cv,Africa,Cabo Verde
+cw,Latin America and the Caribbean,Curaçao
+cx,Oceania,Christmas Island
+cy,Asia,Cyprus
+cz,Europe,Czechia
+de,Europe,Germany
+dj,Africa,Djibouti
+dk,Europe,Denmark
+dm,Latin America and the Caribbean,Dominica
+do,Latin America and the Caribbean,Dominican Republic
+dz,Africa,Algeria
+ec,Latin America and the Caribbean,Ecuador
+ee,Europe,Estonia
+eg,Africa,Egypt
+eh,Africa,Western Sahara
+er,Africa,Eritrea
+es,Europe,Spain
+et,Africa,Ethiopia
+fi,Europe,Finland
+fj,Oceania,Fiji
+fk,Latin America and the Caribbean,Falkland Islands (Malvinas)
+fm,Oceania,Micronesia (Federated States of)
+fo,Europe,Faroe Islands
+fr,Europe,France
+ga,Africa,Gabon
+gb,Europe,United Kingdom of Great Britain and Northern Ireland
+gd,Latin America and the Caribbean,Grenada
+ge,Asia,Georgia
+gf,Latin America and the Caribbean,French Guiana
+gg,Europe,Guernsey
+gh,Africa,Ghana
+gi,Europe,Gibraltar
+gl,Northern America,Greenland
+gm,Africa,Gambia
+gn,Africa,Guinea
+gp,Latin America and the Caribbean,Guadeloupe
+gq,Africa,Equatorial Guinea
+gr,Europe,Greece
+gs,Latin America and the Caribbean,South Georgia and the South Sandwich Islands
+gt,Latin America and the Caribbean,Guatemala
+gu,Oceania,Guam
+gw,Africa,Guinea-Bissau
+gy,Latin America and the Caribbean,Guyana
+hk,Asia,"China, Hong Kong Special Administrative Region"
+hm,Oceania,Heard Island and McDonald Islands
+hn,Latin America and the Caribbean,Honduras
+hr,Europe,Croatia
+ht,Latin America and the Caribbean,Haiti
+hu,Europe,Hungary
+id,Asia,Indonesia
+ie,Europe,Ireland
+il,Asia,Israel
+im,Europe,Isle of Man
+in,Asia,India
+io,Africa,British Indian Ocean Territory
+iq,Asia,Iraq
+ir,Asia,Iran (Islamic Republic of)
+is,Europe,Iceland
+it,Europe,Italy
+je,Europe,Jersey
+jm,Latin America and the Caribbean,Jamaica
+jo,Asia,Jordan
+jp,Asia,Japan
+ke,Africa,Kenya
+kg,Asia,Kyrgyzstan
+kh,Asia,Cambodia
+ki,Oceania,Kiribati
+km,Africa,Comoros
+kn,Latin America and the Caribbean,Saint Kitts and Nevis
+kp,Asia,Democratic People's Republic of Korea
+kr,Asia,Republic of Korea
+kw,Asia,Kuwait
+ky,Latin America and the Caribbean,Cayman Islands
+kz,Asia,Kazakhstan
+la,Asia,Lao People's Democratic Republic
+lb,Asia,Lebanon
+lc,Latin America and the Caribbean,Saint Lucia
+li,Europe,Liechtenstein
+lk,Asia,Sri Lanka
+lr,Africa,Liberia
+ls,Africa,Lesotho
+lt,Europe,Lithuania
+lu,Europe,Luxembourg
+lv,Europe,Latvia
+ly,Africa,Libya
+ma,Africa,Morocco
+mc,Europe,Monaco
+md,Europe,Republic of Moldova
+me,Europe,Montenegro
+mf,Latin America and the Caribbean,Saint Martin (French Part)
+mg,Africa,Madagascar
+mh,Oceania,Marshall Islands
+mk,Europe,North Macedonia
+ml,Africa,Mali
+mm,Asia,Myanmar
+mn,Asia,Mongolia
+mo,Asia,"China, Macao Special Administrative Region"
+mp,Oceania,Northern Mariana Islands
+mq,Latin America and the Caribbean,Martinique
+mr,Africa,Mauritania
+ms,Latin America and the Caribbean,Montserrat
+mt,Europe,Malta
+mu,Africa,Mauritius
+mv,Asia,Maldives
+mw,Africa,Malawi
+mx,Latin America and the Caribbean,Mexico
+my,Asia,Malaysia
+mz,Africa,Mozambique
+na,Africa,Namibia
+nc,Oceania,New Caledonia
+ne,Africa,Niger
+nf,Oceania,Norfolk Island
+ng,Africa,Nigeria
+ni,Latin America and the Caribbean,Nicaragua
+nl,Europe,Netherlands (Kingdom of the)
+no,Europe,Norway
+np,Asia,Nepal
+nr,Oceania,Naoero
+nu,Oceania,Niue
+nz,Oceania,New Zealand
+om,Asia,Oman
+pa,Latin America and the Caribbean,Panama
+pe,Latin America and the Caribbean,Peru
+pf,Oceania,French Polynesia
+pg,Oceania,Papua New Guinea
+ph,Asia,Philippines
+pk,Asia,Pakistan
+pl,Europe,Poland
+pm,Northern America,Saint Pierre and Miquelon
+pn,Oceania,Pitcairn
+pr,Latin America and the Caribbean,Puerto Rico
+ps,Asia,State of Palestine
+pt,Europe,Portugal
+pw,Oceania,Palau
+py,Latin America and the Caribbean,Paraguay
+qa,Asia,Qatar
+re,Africa,Réunion
+ro,Europe,Romania
+rs,Europe,Serbia
+ru,Europe,Russian Federation
+rw,Africa,Rwanda
+sa,Asia,Saudi Arabia
+sb,Oceania,Solomon Islands
+sc,Africa,Seychelles
+sd,Africa,Sudan
+se,Europe,Sweden
+sg,Asia,Singapore
+sh,Africa,Saint Helena
+si,Europe,Slovenia
+sj,Europe,Svalbard and Jan Mayen Islands
+sk,Europe,Slovakia
+sl,Africa,Sierra Leone
+sm,Europe,San Marino
+sn,Africa,Senegal
+so,Africa,Somalia
+sr,Latin America and the Caribbean,Suriname
+ss,Africa,South Sudan
+st,Africa,Sao Tome and Principe
+sv,Latin America and the Caribbean,El Salvador
+sx,Latin America and the Caribbean,Sint Maarten (Dutch part)
+sy,Asia,Syrian Arab Republic
+sz,Africa,Eswatini
+tc,Latin America and the Caribbean,Turks and Caicos Islands
+td,Africa,Chad
+tf,Africa,French Southern Territories
+tg,Africa,Togo
+th,Asia,Thailand
+tj,Asia,Tajikistan
+tk,Oceania,Tokelau
+tl,Asia,Timor-Leste
+tm,Asia,Turkmenistan
+tn,Africa,Tunisia
+to,Oceania,Tonga
+tr,Asia,Türkiye
+tt,Latin America and the Caribbean,Trinidad and Tobago
+tv,Oceania,Tuvalu
+tw,Asia,Taiwan
+tz,Africa,United Republic of Tanzania
+ua,Europe,Ukraine
+ug,Africa,Uganda
+um,Oceania,United States Minor Outlying Islands
+us,Northern America,United States of America
+uy,Latin America and the Caribbean,Uruguay
+uz,Asia,Uzbekistan
+va,Europe,Holy See
+vc,Latin America and the Caribbean,Saint Vincent and the Grenadines
+ve,Latin America and the Caribbean,Venezuela (Bolivarian Republic of)
+vg,Latin America and the Caribbean,British Virgin Islands
+vi,Latin America and the Caribbean,United States Virgin Islands
+vn,Asia,Viet Nam
+vu,Oceania,Vanuatu
+wf,Oceania,Wallis and Futuna Islands
+ws,Oceania,Samoa
+ye,Asia,Yemen
+yt,Africa,Mayotte
+za,Africa,South Africa
+zm,Africa,Zambia
+zw,Africa,Zimbabwe

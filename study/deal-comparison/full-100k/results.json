@@ -1,0 +1,3948 @@
+{
+ "anthropic_cases": {
+  "cases": [
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:McGraw Hill",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 48820,
+    "refused": false,
+    "root": "achieve3000.com"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:McGraw Hill",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 21012,
+    "refused": false,
+    "root": "aleks.com"
+   },
+   {
+    "companion_cell": "1-10k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.1096,
+    "family": "D:Associated Press",
+    "news_like": true,
+    "primary_cell": "1-10k/gTLD-unmapped/False/True",
+    "primary_comparison_rate": 0.4062,
+    "rank": 780,
+    "refused": true,
+    "root": "apnews.com"
+   },
+   {
+    "companion_cell": "50k-100k/US/*/*",
+    "companion_comparison_rate": 0.0368,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "50k-100k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 83003,
+    "refused": false,
+    "root": "apress.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 1424,
+    "refused": false,
+    "root": "biomedcentral.com"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 44991,
+    "refused": false,
+    "root": "digital-science.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Dun & Bradstreet",
+    "news_like": false,
+    "primary_cell": "1-10k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.3234,
+    "rank": 6298,
+    "refused": false,
+    "root": "dnb.com"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Dun & Bradstreet",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.239,
+    "rank": 24362,
+    "refused": false,
+    "root": "dnb.de"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Dun & Bradstreet",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.239,
+    "rank": 38322,
+    "refused": false,
+    "root": "dnb.nl"
+   },
+   {
+    "companion_cell": "10k-50k/other/*/*",
+    "companion_comparison_rate": 0.0484,
+    "family": "D:Dun & Bradstreet",
+    "news_like": false,
+    "primary_cell": "10k-50k/other/False/False",
+    "primary_comparison_rate": 0.0488,
+    "rank": 16889,
+    "refused": false,
+    "root": "dnb.no"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:John Wiley & Sons",
+    "news_like": true,
+    "primary_cell": "10k-50k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0388,
+    "rank": 15966,
+    "refused": false,
+    "root": "dummies.com"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Experian",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.239,
+    "rank": 29672,
+    "refused": false,
+    "root": "experian.co.uk"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Experian",
+    "news_like": false,
+    "primary_cell": "1-10k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.3234,
+    "rank": 5301,
+    "refused": false,
+    "root": "experian.com"
+   },
+   {
+    "companion_cell": "50k-100k/other/*/*",
+    "companion_comparison_rate": 0.0407,
+    "family": "D:Experian",
+    "news_like": false,
+    "primary_cell": "50k-100k/other/False/False",
+    "primary_comparison_rate": 0.0407,
+    "rank": 79708,
+    "refused": false,
+    "root": "experian.in"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:FactSet",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/False/False",
+    "primary_comparison_rate": 0.0252,
+    "rank": 16133,
+    "refused": false,
+    "root": "factset.com"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:Financial Modeling Prep",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0388,
+    "rank": 37497,
+    "refused": false,
+    "root": "financialmodelingprep.com"
+   },
+   {
+    "companion_cell": "50k-100k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.1621,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "50k-100k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 74516,
+    "refused": false,
+    "root": "fischerverlage.de"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:IBISWorld",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0388,
+    "rank": 11861,
+    "refused": false,
+    "root": "ibisworld.com"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:LSEG",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/False/False",
+    "primary_comparison_rate": 0.239,
+    "rank": 19363,
+    "refused": false,
+    "root": "lseg.com"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 13442,
+    "refused": false,
+    "root": "macmillan.com"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 27065,
+    "refused": false,
+    "root": "macmillan.org.uk"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 20652,
+    "refused": false,
+    "root": "macmillanlearning.com"
+   },
+   {
+    "companion_cell": "1-10k/US/*/*",
+    "companion_comparison_rate": 0.06,
+    "family": "D:McGraw Hill",
+    "news_like": false,
+    "primary_cell": "1-10k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 2905,
+    "refused": false,
+    "root": "mheducation.com"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:McGraw Hill",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 39527,
+    "refused": false,
+    "root": "mhmedical.com"
+   },
+   {
+    "companion_cell": "50k-100k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.055,
+    "family": "D:Moody's",
+    "news_like": false,
+    "primary_cell": "50k-100k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0443,
+    "rank": 58216,
+    "refused": false,
+    "root": "moodys.cloud"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:Moody's",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/False/False",
+    "primary_comparison_rate": 0.0252,
+    "rank": 11494,
+    "refused": false,
+    "root": "moodys.com"
+   },
+   {
+    "companion_cell": "50k-100k/US/*/*",
+    "companion_comparison_rate": 0.0368,
+    "family": "D:Moody's",
+    "news_like": false,
+    "primary_cell": "50k-100k/US/False/False",
+    "primary_comparison_rate": 0.0355,
+    "rank": 55172,
+    "refused": false,
+    "root": "moodysanalytics.com"
+   },
+   {
+    "companion_cell": "1-10k/US/*/*",
+    "companion_comparison_rate": 0.06,
+    "family": "D:Morningstar",
+    "news_like": false,
+    "primary_cell": "1-10k/US/False/False",
+    "primary_comparison_rate": 0.0263,
+    "rank": 3622,
+    "refused": false,
+    "root": "morningstar.com"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:MSCI",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/False/False",
+    "primary_comparison_rate": 0.0252,
+    "rank": 16505,
+    "refused": false,
+    "root": "msci.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Springer Nature",
+    "news_like": true,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 294,
+    "refused": false,
+    "root": "nature.com"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 11136,
+    "refused": false,
+    "root": "nature.org"
+   },
+   {
+    "companion_cell": "10k-50k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.2847,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 26045,
+    "refused": false,
+    "root": "palgrave.com"
+   },
+   {
+    "companion_cell": "50k-100k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.055,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "50k-100k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 55965,
+    "refused": false,
+    "root": "panmacmillan.com"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:Morningstar",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/False/False",
+    "primary_comparison_rate": 0.0252,
+    "rank": 10944,
+    "refused": false,
+    "root": "pitchbook.com"
+   },
+   {
+    "companion_cell": "50k-100k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.1621,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "50k-100k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 85585,
+    "refused": true,
+    "root": "reuters.co.uk"
+   },
+   {
+    "companion_cell": "50k-100k/US/*/*",
+    "companion_comparison_rate": 0.0368,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "50k-100k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 59172,
+    "refused": false,
+    "root": "reuters.tv"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 12789,
+    "refused": false,
+    "root": "reutersmedia.net"
+   },
+   {
+    "companion_cell": "50k-100k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.1621,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "50k-100k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 79576,
+    "refused": false,
+    "root": "rowohlt.de"
+   },
+   {
+    "companion_cell": "1-10k/US/*/*",
+    "companion_comparison_rate": 0.06,
+    "family": "D:Springer Nature",
+    "news_like": true,
+    "primary_cell": "1-10k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 1998,
+    "refused": false,
+    "root": "scientificamerican.com"
+   },
+   {
+    "companion_cell": "1-10k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.1096,
+    "family": "D:S&P Global",
+    "news_like": false,
+    "primary_cell": "1-10k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0909,
+    "rank": 3420,
+    "refused": false,
+    "root": "spglobal.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Springer Nature",
+    "news_like": true,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 309,
+    "refused": false,
+    "root": "springer.com"
+   },
+   {
+    "companion_cell": "50k-100k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.1621,
+    "family": "D:Springer Nature",
+    "news_like": true,
+    "primary_cell": "50k-100k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 63063,
+    "refused": false,
+    "root": "springer.de"
+   },
+   {
+    "companion_cell": "1-10k/US/*/*",
+    "companion_comparison_rate": 0.06,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "1-10k/US/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 6334,
+    "refused": false,
+    "root": "springernature.com"
+   },
+   {
+    "companion_cell": "10k-50k/other/*/*",
+    "companion_comparison_rate": 0.0484,
+    "family": "D:Springer Nature",
+    "news_like": false,
+    "primary_cell": "10k-50k/other/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 23339,
+    "refused": false,
+    "root": "springernature.io"
+   },
+   {
+    "companion_cell": "50k-100k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.055,
+    "family": "D:Third Bridge",
+    "news_like": false,
+    "primary_cell": "50k-100k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0443,
+    "rank": 63124,
+    "refused": false,
+    "root": "thirdbridge.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 6135,
+    "refused": false,
+    "root": "thomsonreuters.co.uk"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 2603,
+    "refused": false,
+    "root": "thomsonreuters.com"
+   },
+   {
+    "companion_cell": "1-10k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.1096,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "1-10k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 6130,
+    "refused": false,
+    "root": "thomsonreuters.net"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 12549,
+    "refused": false,
+    "root": "thomsonreuters.org"
+   },
+   {
+    "companion_cell": "10k-50k/US/*/*",
+    "companion_comparison_rate": 0.0313,
+    "family": "D:Verisk",
+    "news_like": false,
+    "primary_cell": "10k-50k/US/False/False",
+    "primary_comparison_rate": 0.0252,
+    "rank": 27416,
+    "refused": false,
+    "root": "verisk.com"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:The Globe and Mail Inc.",
+    "news_like": true,
+    "primary_cell": "10k-50k/gTLD-unmapped/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 13144,
+    "refused": true,
+    "root": "westlaw.com"
+   },
+   {
+    "companion_cell": "1-10k/US/*/*",
+    "companion_comparison_rate": 0.06,
+    "family": "D:John Wiley & Sons",
+    "news_like": true,
+    "primary_cell": "1-10k/US/False/False",
+    "primary_comparison_rate": 0.0263,
+    "rank": 318,
+    "refused": false,
+    "root": "wiley.com"
+   },
+   {
+    "companion_cell": "1-10k/CA/GB/EU/*/*",
+    "companion_comparison_rate": 0.3782,
+    "family": "D:Springer Nature",
+    "news_like": true,
+    "primary_cell": "1-10k/CA/GB/EU/True/False",
+    "primary_comparison_rate": "unsupported",
+    "rank": 2437,
+    "refused": true,
+    "root": "zeit.de"
+   },
+   {
+    "companion_cell": "10k-50k/gTLD-unmapped/*/*",
+    "companion_comparison_rate": 0.0631,
+    "family": "D:John Wiley & Sons",
+    "news_like": false,
+    "primary_cell": "10k-50k/gTLD-unmapped/False/False",
+    "primary_comparison_rate": 0.0388,
+    "rank": 47119,
+    "refused": false,
+    "root": "zybooks.com"
+   }
+  ],
+  "families": 25,
+  "news_like_refused": 4,
+  "news_like_roots": 11,
+  "reference_names_counted_not_listed": 2,
+  "reference_names_withheld": 0,
+  "refused": 5,
+  "roots": 56
+ },
+ "balance": {
+  "band4": {
+   "1-1k": {
+    "comparison_families": 31,
+    "comparison_roots": 32,
+    "exposed_owners": 26,
+    "exposed_roots": 31
+   },
+   "10k-50k": {
+    "comparison_families": 2523,
+    "comparison_roots": 2651,
+    "exposed_owners": 47,
+    "exposed_roots": 280
+   },
+   "1k-10k": {
+    "comparison_families": 627,
+    "comparison_roots": 675,
+    "exposed_owners": 60,
+    "exposed_roots": 141
+   },
+   "50k-100k": {
+    "comparison_families": 1939,
+    "comparison_roots": 1964,
+    "exposed_owners": 21,
+    "exposed_roots": 132
+   }
+  },
+  "lit": {
+   "False": {
+    "comparison_families": 4930,
+    "comparison_roots": 5246,
+    "exposed_owners": 88,
+    "exposed_roots": 303
+   },
+   "True": {
+    "comparison_families": 21,
+    "comparison_roots": 76,
+    "exposed_owners": 18,
+    "exposed_roots": 281
+   }
+  },
+  "opt": {
+   "False": {
+    "comparison_families": 4659,
+    "comparison_roots": 5000,
+    "exposed_owners": 81,
+    "exposed_roots": 293
+   },
+   "True": {
+    "comparison_families": 307,
+    "comparison_roots": 322,
+    "exposed_owners": 37,
+    "exposed_roots": 291
+   }
+  },
+  "region": {
+   "CA/GB/EU": {
+    "comparison_families": 1374,
+    "comparison_roots": 1480,
+    "exposed_owners": 35,
+    "exposed_roots": 159
+   },
+   "US": {
+    "comparison_families": 655,
+    "comparison_roots": 673,
+    "exposed_owners": 37,
+    "exposed_roots": 109
+   },
+   "gTLD-unmapped": {
+    "comparison_families": 1686,
+    "comparison_roots": 1724,
+    "exposed_owners": 45,
+    "exposed_roots": 268
+   },
+   "other": {
+    "comparison_families": 1345,
+    "comparison_roots": 1445,
+    "exposed_owners": 24,
+    "exposed_roots": 48
+   }
+  }
+ },
+ "companion": {
+  "ci_owner": [
+   2.249,
+   3.8
+  ],
+  "ci_site": [
+   3.315,
+   7.563
+  ],
+  "comparison_families": 4951,
+  "comparison_roots": 5322,
+  "expected": 75.57,
+  "exposed_owners_all": 106,
+  "exposed_roots_all": 584,
+  "observed": 405,
+  "oe_owner": 2.945,
+  "oe_site": 5.359,
+  "owner_ratio_mean_diagnostic": 2.971,
+  "owners": 106,
+  "owners_zero_expected": 0,
+  "pool_level_roots": {
+   "0": 584,
+   "1": 0,
+   "2": 0
+  },
+  "reading": "associated (above 1)",
+  "resamples": 2000,
+  "resamples_no_pool": 0,
+  "resamples_zero_expected_owner": 0,
+  "resamples_zero_expected_site": 0,
+  "roots": 584,
+  "tipping_point": {
+   "direction": "above 1",
+   "intervals_at_k_star": {
+    "ci_owner": [
+     1.535,
+     2.892
+    ],
+    "ci_site": [
+     0.982,
+     2.485
+    ],
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0
+   },
+   "k_star": 22,
+   "removed": [
+    "D:USA TODAY Co.",
+    "D:Cond\u00e9 Nast",
+    "D:McClatchy",
+    "D:Hearst",
+    "D:K\u00f6lner Stadt-Anzeiger Medien (DuMont)",
+    "D:News Corp",
+    "D:People Inc (IAC)",
+    "D:Independent Digital News & Media",
+    "D:Groupe Le Monde",
+    "D:Cr\u00e9dit Mutuel Alliance F\u00e9d\u00e9rale (EBRA)",
+    "D:Vox Media",
+    "D:Australian Broadcasting Corporation",
+    "D:Nine Entertainment",
+    "D:Groupe Dassault (Groupe Figaro)",
+    "D:DMGT",
+    "D:Nikkei (Financial Times Group)",
+    "D:Penske Media Corporation (PMX)",
+    "D:Groupe Ebra (Humanoid)",
+    "D:LVMH (Groupe Les Echos-Le Parisien)",
+    "D:Indian Express Group",
+    "D:Sankei Shimbun",
+    "D:Lee Enterprises"
+   ],
+   "without_top15_multi_root": {
+    "ci_owner": [
+     1.831,
+     3.248
+    ],
+    "ci_site": [
+     1.39,
+     2.984
+    ],
+    "dropped": [
+     "D:USA TODAY Co.",
+     "D:Cond\u00e9 Nast",
+     "D:McClatchy",
+     "D:Hearst",
+     "D:K\u00f6lner Stadt-Anzeiger Medien (DuMont)",
+     "D:News Corp",
+     "D:People Inc (IAC)",
+     "D:Independent Digital News & Media",
+     "D:Groupe Le Monde",
+     "D:Cr\u00e9dit Mutuel Alliance F\u00e9d\u00e9rale (EBRA)",
+     "D:Vox Media",
+     "D:Australian Broadcasting Corporation",
+     "D:Nine Entertainment",
+     "D:Groupe Dassault (Groupe Figaro)",
+     "D:DMGT"
+    ],
+    "expected": 22.021,
+    "observed": 46,
+    "oe_owner": 2.47,
+    "oe_site": 2.089,
+    "owner_ratio_mean_diagnostic": 2.293,
+    "owners": 91,
+    "owners_dropped": 15,
+    "owners_zero_expected": 0,
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 189
+   }
+  },
+  "top3_owner_share": 0.368,
+  "unsupported": {
+   "owners": 0,
+   "refused": 0,
+   "roots": 0
+  }
+ },
+ "concentration_top3_share": {
+  "companion": 0.368,
+  "primary": 0.366
+ },
+ "cutoff": "2026-11-11",
+ "exposed_outside_universe": {
+  "by_sector": {
+   "commerce": {
+    "owners": 5,
+    "refused": 1,
+    "roots": 14
+   },
+   "community": {
+    "owners": 4,
+    "refused": 6,
+    "roots": 9
+   },
+   "corporate": {
+    "owners": 2,
+    "refused": 1,
+    "roots": 2
+   },
+   "editorial": {
+    "owners": 28,
+    "refused": 35,
+    "roots": 82
+   },
+   "education_research": {
+    "owners": 1,
+    "refused": 0,
+    "roots": 1
+   },
+   "entertainment": {
+    "owners": 2,
+    "refused": 1,
+    "roots": 6
+   },
+   "online_service": {
+    "owners": 3,
+    "refused": 0,
+    "roots": 3
+   },
+   "reference": {
+    "owners": 5,
+    "refused": 1,
+    "roots": 6
+   },
+   "unknown": {
+    "owners": 8,
+    "refused": 6,
+    "roots": 13
+   }
+  },
+  "exposed_roots_not_in_100k": 715,
+  "reference_names_dropped": 0
+ },
+ "notes": {
+  "anthropic_deal_roots_in_frame": 31,
+  "exposed_roots_in_frame": 1443,
+  "joined_after_cutoff_recorded": 0,
+  "litigant_roots": 1306,
+  "optout_later_or_undated_only_in_100k": 3,
+  "optout_roots_in_100k": 834,
+  "other_deal_roots_in_frame": 146,
+  "reference_names_dropped": {
+   "comparison_arm": 0,
+   "exposed_arm": 0,
+   "news_like_universe_total": 0
+  },
+  "universe_haiku_before_exclusions": 6183,
+  "universe_news_like_after_anthropic_and_reference_exclusions": 6090,
+  "universe_news_like_before_exclusions": 6101
+ },
+ "outcome": "real, FULL 100k (reference sample kept; the frozen plan drops it)",
+ "overlap": [
+  {
+   "deal": "anthropic-deal family",
+   "expected": 0.384,
+   "litigant": false,
+   "oe": 0.0,
+   "optout": false,
+   "owner_size": "2-9",
+   "refused": 0,
+   "roots": 2,
+   "small": true
+  },
+  {
+   "deal": "anthropic-deal family",
+   "expected": 0.237,
+   "litigant": false,
+   "oe": 4.22,
+   "optout": true,
+   "owner_size": "1",
+   "refused": 1,
+   "roots": 1,
+   "small": true
+  },
+  {
+   "deal": "anthropic-deal family",
+   "expected": 2.479,
+   "litigant": true,
+   "oe": 0.807,
+   "optout": false,
+   "owner_size": "10+",
+   "refused": 2,
+   "roots": 7,
+   "small": true
+  },
+  {
+   "deal": "anthropic-deal family",
+   "expected": 0.478,
+   "litigant": true,
+   "oe": 2.092,
+   "optout": true,
+   "owner_size": "10+",
+   "refused": 1,
+   "roots": 1,
+   "small": true
+  },
+  {
+   "deal": "no",
+   "expected": 654.078,
+   "litigant": false,
+   "oe": 0.483,
+   "optout": false,
+   "owner_size": "1",
+   "refused": 316,
+   "roots": 4020,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 22.682,
+   "litigant": false,
+   "oe": 1.455,
+   "optout": false,
+   "owner_size": "10+",
+   "refused": 33,
+   "roots": 91,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 165.806,
+   "litigant": false,
+   "oe": 0.844,
+   "optout": false,
+   "owner_size": "2-9",
+   "refused": 140,
+   "roots": 872,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 49.598,
+   "litigant": false,
+   "oe": 1.532,
+   "optout": true,
+   "owner_size": "1",
+   "refused": 76,
+   "roots": 257,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 4.778,
+   "litigant": false,
+   "oe": 2.302,
+   "optout": true,
+   "owner_size": "10+",
+   "refused": 11,
+   "roots": 13,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 12.615,
+   "litigant": false,
+   "oe": 1.11,
+   "optout": true,
+   "owner_size": "2-9",
+   "refused": 14,
+   "roots": 50,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 0.947,
+   "litigant": true,
+   "oe": 0.0,
+   "optout": false,
+   "owner_size": "1",
+   "refused": 0,
+   "roots": 7,
+   "small": true
+  },
+  {
+   "deal": "no",
+   "expected": 24.262,
+   "litigant": true,
+   "oe": 1.855,
+   "optout": false,
+   "owner_size": "10+",
+   "refused": 45,
+   "roots": 133,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 4.04,
+   "litigant": true,
+   "oe": 0.0,
+   "optout": false,
+   "owner_size": "2-9",
+   "refused": 0,
+   "roots": 22,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 0.237,
+   "litigant": true,
+   "oe": 0.0,
+   "optout": true,
+   "owner_size": "1",
+   "refused": 0,
+   "roots": 1,
+   "small": true
+  },
+  {
+   "deal": "no",
+   "expected": 7.19,
+   "litigant": true,
+   "oe": 3.755,
+   "optout": true,
+   "owner_size": "10+",
+   "refused": 27,
+   "roots": 35,
+   "small": false
+  },
+  {
+   "deal": "no",
+   "expected": 0.955,
+   "litigant": true,
+   "oe": 5.238,
+   "optout": true,
+   "owner_size": "2-9",
+   "refused": 5,
+   "roots": 5,
+   "small": true
+  },
+  {
+   "deal": "yes",
+   "expected": 8.231,
+   "litigant": false,
+   "oe": 0.972,
+   "optout": false,
+   "owner_size": "1",
+   "refused": 8,
+   "roots": 35,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 28.432,
+   "litigant": false,
+   "oe": 1.653,
+   "optout": false,
+   "owner_size": "10+",
+   "refused": 47,
+   "roots": 133,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 7.884,
+   "litigant": false,
+   "oe": 2.156,
+   "optout": false,
+   "owner_size": "2-9",
+   "refused": 17,
+   "roots": 34,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 0.531,
+   "litigant": false,
+   "oe": 0.0,
+   "optout": true,
+   "owner_size": "1",
+   "refused": 0,
+   "roots": 3,
+   "small": true
+  },
+  {
+   "deal": "yes",
+   "expected": 17.966,
+   "litigant": false,
+   "oe": 3.451,
+   "optout": true,
+   "owner_size": "10+",
+   "refused": 62,
+   "roots": 76,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 6.294,
+   "litigant": false,
+   "oe": 1.589,
+   "optout": true,
+   "owner_size": "2-9",
+   "refused": 10,
+   "roots": 22,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 0.474,
+   "litigant": true,
+   "oe": 2.111,
+   "optout": false,
+   "owner_size": "1",
+   "refused": 1,
+   "roots": 2,
+   "small": true
+  },
+  {
+   "deal": "yes",
+   "expected": 23.407,
+   "litigant": true,
+   "oe": 3.076,
+   "optout": false,
+   "owner_size": "10+",
+   "refused": 72,
+   "roots": 89,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 0.951,
+   "litigant": true,
+   "oe": 3.153,
+   "optout": true,
+   "owner_size": "1",
+   "refused": 3,
+   "roots": 3,
+   "small": true
+  },
+  {
+   "deal": "yes",
+   "expected": 29.253,
+   "litigant": true,
+   "oe": 6.085,
+   "optout": true,
+   "owner_size": "10+",
+   "refused": 178,
+   "roots": 180,
+   "small": false
+  },
+  {
+   "deal": "yes",
+   "expected": 1.39,
+   "litigant": true,
+   "oe": 5.037,
+   "optout": true,
+   "owner_size": "2-9",
+   "refused": 7,
+   "roots": 7,
+   "small": true
+  }
+ ],
+ "primary": {
+  "ci_owner": [
+   1.359,
+   2.318
+  ],
+  "ci_site": [
+   1.598,
+   2.918
+  ],
+  "comparison_families": 4951,
+  "comparison_roots": 5322,
+  "expected": 63.182,
+  "exposed_owners_all": 106,
+  "exposed_roots_all": 584,
+  "observed": 144,
+  "oe_owner": 1.807,
+  "oe_site": 2.279,
+  "owner_ratio_mean_diagnostic": 1.323,
+  "owners": 88,
+  "owners_zero_expected": 0,
+  "pool_level_roots": {
+   "0": 268,
+   "1": 11,
+   "2": 24
+  },
+  "reading": "associated (above 1)",
+  "resamples": 2000,
+  "resamples_no_pool": 0,
+  "resamples_zero_expected_owner": 0,
+  "resamples_zero_expected_site": 0,
+  "roots": 303,
+  "tipping_point": {
+   "direction": "above 1",
+   "intervals_at_k_star": {
+    "ci_owner": [
+     1.187,
+     2.18
+    ],
+    "ci_site": [
+     0.996,
+     1.97
+    ],
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0
+   },
+   "k_star": 7,
+   "removed": [
+    "D:K\u00f6lner Stadt-Anzeiger Medien (DuMont)",
+    "D:Hearst",
+    "D:People Inc (IAC)",
+    "D:Groupe Le Monde",
+    "D:Cr\u00e9dit Mutuel Alliance F\u00e9d\u00e9rale (EBRA)",
+    "D:Nine Entertainment",
+    "D:Groupe Dassault (Groupe Figaro)"
+   ],
+   "without_top15_multi_root": {
+    "ci_owner": [
+     0.977,
+     2.001
+    ],
+    "ci_site": [
+     0.626,
+     1.616
+    ],
+    "dropped": [
+     "D:K\u00f6lner Stadt-Anzeiger Medien (DuMont)",
+     "D:Hearst",
+     "D:People Inc (IAC)",
+     "D:Groupe Le Monde",
+     "D:Cr\u00e9dit Mutuel Alliance F\u00e9d\u00e9rale (EBRA)",
+     "D:Nine Entertainment",
+     "D:Groupe Dassault (Groupe Figaro)",
+     "D:Lee Enterprises",
+     "D:Indian Express Group",
+     "D:Sankei Shimbun",
+     "D:Groupe Ebra (Humanoid)",
+     "D:RTL Deutschland",
+     "D:DMGT",
+     "D:Schibsted Media",
+     "D:LVMH (Groupe Les Echos-Le Parisien)"
+    ],
+    "expected": 18.925,
+    "observed": 20,
+    "oe_owner": 1.469,
+    "oe_site": 1.057,
+    "owner_ratio_mean_diagnostic": 0.902,
+    "owners": 73,
+    "owners_dropped": 15,
+    "owners_zero_expected": 0,
+    "reading": "descriptive",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 132
+   }
+  },
+  "top3_owner_share": 0.366,
+  "unsupported": {
+   "owners": 18,
+   "refused": 261,
+   "roots": 281
+  }
+ },
+ "resamples": 2000,
+ "run_id": "domaininfo-tranco-PY2NJ",
+ "seed": 20261205,
+ "variants": {
+  "10_other_deal_families_out_of_comparison": {
+   "companion": {
+    "ci_owner": [
+     2.379,
+     3.935
+    ],
+    "ci_site": [
+     3.532,
+     7.888
+    ],
+    "comparison_families": 4941,
+    "comparison_roots": 5275,
+    "expected": 72.062,
+    "exposed_owners_all": 106,
+    "exposed_roots_all": 584,
+    "observed": 405,
+    "oe_owner": 3.042,
+    "oe_site": 5.62,
+    "owner_ratio_mean_diagnostic": 3.101,
+    "owners": 106,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 584,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 584,
+    "top3_owner_share": 0.368,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.413,
+     2.383
+    ],
+    "ci_site": [
+     1.624,
+     3.021
+    ],
+    "comparison_families": 4941,
+    "comparison_roots": 5275,
+    "expected": 61.417,
+    "exposed_owners_all": 106,
+    "exposed_roots_all": 584,
+    "observed": 144,
+    "oe_owner": 1.85,
+    "oe_site": 2.345,
+    "owner_ratio_mean_diagnostic": 1.342,
+    "owners": 88,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 268,
+     "1": 11,
+     "2": 24
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 303,
+    "top3_owner_share": 0.366,
+    "unsupported": {
+     "owners": 18,
+     "refused": 261,
+     "roots": 281
+    }
+   }
+  },
+  "11_out_of_ledger_holdout": {
+   "companion": {
+    "ci_owner": [
+     1.732,
+     3.069
+    ],
+    "ci_site": [
+     1.684,
+     3.264
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 13.664,
+    "exposed_owners_all": 55,
+    "exposed_roots_all": 91,
+    "observed": 34,
+    "oe_owner": 2.367,
+    "oe_site": 2.488,
+    "owner_ratio_mean_diagnostic": 1.732,
+    "owners": 55,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 91,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 91,
+    "top3_owner_share": 0.242,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.179,
+     2.299
+    ],
+    "ci_site": [
+     1.055,
+     2.044
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 21.649,
+    "exposed_owners_all": 55,
+    "exposed_roots_all": 91,
+    "observed": 33,
+    "oe_owner": 1.696,
+    "oe_site": 1.524,
+    "owner_ratio_mean_diagnostic": 1.193,
+    "owners": 53,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 80,
+     "1": 2,
+     "2": 7
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 89,
+    "top3_owner_share": 0.247,
+    "unsupported": {
+     "owners": 2,
+     "refused": 1,
+     "roots": 2
+    }
+   }
+  },
+  "1_by_partner": {
+   "Amazon": {
+    "companion": {
+     "ci_owner": [
+      3.562,
+      13.807
+     ],
+     "ci_site": [
+      3.73,
+      9.955
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 18.493,
+     "exposed_owners_all": 10,
+     "exposed_roots_all": 133,
+     "observed": 111,
+     "oe_owner": 6.444,
+     "oe_site": 6.002,
+     "owner_ratio_mean_diagnostic": 7.034,
+     "owners": 10,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 133,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 133,
+     "top3_owner_share": 0.895,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      3.952
+     ],
+     "ci_site": [
+      0.0,
+      4.346
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 16.938,
+     "exposed_owners_all": 10,
+     "exposed_roots_all": 133,
+     "observed": 57,
+     "oe_owner": 1.646,
+     "oe_site": 3.365,
+     "owner_ratio_mean_diagnostic": 1.785,
+     "owners": 4,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 65,
+      "1": 3,
+      "2": 10
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 1,
+     "resamples_zero_expected_site": 1,
+     "roots": 78,
+     "top3_owner_share": 0.987,
+     "unsupported": {
+      "owners": 6,
+      "refused": 54,
+      "roots": 55
+     }
+    }
+   },
+   "Apple": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.06,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 27,
+     "resamples_zero_expected_site": 27,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.026,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 271,
+     "resamples_zero_expected_site": 271,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Google": {
+    "companion": {
+     "ci_owner": [
+      2.042,
+      4.086
+     ],
+     "ci_site": [
+      2.111,
+      3.815
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 11.415,
+     "exposed_owners_all": 23,
+     "exposed_roots_all": 55,
+     "observed": 37,
+     "oe_owner": 2.943,
+     "oe_site": 3.241,
+     "owner_ratio_mean_diagnostic": 2.469,
+     "owners": 23,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 55,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 55,
+     "top3_owner_share": 0.636,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      1.457,
+      3.831
+     ],
+     "ci_site": [
+      1.637,
+      4.198
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 9.936,
+     "exposed_owners_all": 23,
+     "exposed_roots_all": 55,
+     "observed": 35,
+     "oe_owner": 2.543,
+     "oe_site": 3.523,
+     "owner_ratio_mean_diagnostic": 2.012,
+     "owners": 19,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 49,
+      "1": 2,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 51,
+     "top3_owner_share": 0.686,
+     "unsupported": {
+      "owners": 4,
+      "refused": 2,
+      "roots": 4
+     }
+    }
+   },
+   "KDDI": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      7.276
+     ],
+     "ci_site": [
+      0.0,
+      7.416
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.593,
+     "exposed_owners_all": 4,
+     "exposed_roots_all": 5,
+     "observed": 3,
+     "oe_owner": 4.736,
+     "oe_site": 5.062,
+     "owner_ratio_mean_diagnostic": 2.934,
+     "owners": 4,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 5,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 5,
+     "top3_owner_share": 0.8,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      7.063
+     ],
+     "ci_site": [
+      0.0,
+      7.224
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.609,
+     "exposed_owners_all": 4,
+     "exposed_roots_all": 5,
+     "observed": 3,
+     "oe_owner": 4.616,
+     "oe_site": 4.925,
+     "owner_ratio_mean_diagnostic": 2.842,
+     "owners": 4,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 5,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 5,
+     "top3_owner_share": 0.8,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "LG AI Research": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.06,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 27,
+     "resamples_zero_expected_site": 27,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.026,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 271,
+     "resamples_zero_expected_site": 271,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Meta": {
+    "companion": {
+     "ci_owner": [
+      2.239,
+      7.347
+     ],
+     "ci_site": [
+      3.231,
+      10.034
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 7.844,
+     "exposed_owners_all": 11,
+     "exposed_roots_all": 57,
+     "observed": 51,
+     "oe_owner": 3.891,
+     "oe_site": 6.502,
+     "owner_ratio_mean_diagnostic": 4.106,
+     "owners": 11,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 57,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 57,
+     "top3_owner_share": 0.842,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.998,
+      2.848
+     ],
+     "ci_site": [
+      0.878,
+      3.29
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 11.418,
+     "exposed_owners_all": 11,
+     "exposed_roots_all": 57,
+     "observed": 29,
+     "oe_owner": 1.901,
+     "oe_site": 2.54,
+     "owner_ratio_mean_diagnostic": 1.251,
+     "owners": 8,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 24,
+      "1": 4,
+      "2": 6
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 34,
+     "top3_owner_share": 0.853,
+     "unsupported": {
+      "owners": 3,
+      "refused": 22,
+      "roots": 23
+     }
+    }
+   },
+   "Microsoft": {
+    "companion": {
+     "ci_owner": [
+      3.565,
+      9.247
+     ],
+     "ci_site": [
+      5.701,
+      11.218
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 25.661,
+     "exposed_owners_all": 9,
+     "exposed_roots_all": 233,
+     "observed": 226,
+     "oe_owner": 5.567,
+     "oe_site": 8.807,
+     "owner_ratio_mean_diagnostic": 6.934,
+     "owners": 9,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 233,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 233,
+     "top3_owner_share": 0.841,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      1.78,
+      5.744
+     ],
+     "ci_site": [
+      2.371,
+      6.14
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 13.225,
+     "exposed_owners_all": 9,
+     "exposed_roots_all": 233,
+     "observed": 44,
+     "oe_owner": 3.392,
+     "oe_site": 3.327,
+     "owner_ratio_mean_diagnostic": 3.302,
+     "owners": 4,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 27,
+      "1": 4,
+      "2": 14
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 45,
+     "top3_owner_share": 0.978,
+     "unsupported": {
+      "owners": 5,
+      "refused": 182,
+      "roots": 188
+     }
+    }
+   },
+   "Mistral": {
+    "companion": {
+     "ci_owner": [
+      2.238,
+      3.221
+     ],
+     "ci_site": [
+      2.238,
+      3.221
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.378,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 1,
+     "oe_owner": 2.644,
+     "oe_site": 2.644,
+     "owner_ratio_mean_diagnostic": 2.644,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      2.533,
+      3.98
+     ],
+     "ci_site": [
+      2.533,
+      3.98
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.323,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 1,
+     "oe_owner": 3.092,
+     "oe_site": 3.092,
+     "owner_ratio_mean_diagnostic": 3.092,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Moonshot AI": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.097,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.098,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "NVIDIA": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.06,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 27,
+     "resamples_zero_expected_site": 27,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.026,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 271,
+     "resamples_zero_expected_site": 271,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "OpenAI": {
+    "companion": {
+     "ci_owner": [
+      3.02,
+      6.097
+     ],
+     "ci_site": [
+      3.102,
+      7.92
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 26.033,
+     "exposed_owners_all": 23,
+     "exposed_roots_all": 207,
+     "observed": 142,
+     "oe_owner": 4.154,
+     "oe_site": 5.455,
+     "owner_ratio_mean_diagnostic": 5.047,
+     "owners": 23,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 207,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 207,
+     "top3_owner_share": 0.58,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      1.551,
+      3.505
+     ],
+     "ci_site": [
+      1.368,
+      3.23
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 25.939,
+     "exposed_owners_all": 23,
+     "exposed_roots_all": 207,
+     "observed": 61,
+     "oe_owner": 2.462,
+     "oe_site": 2.352,
+     "owner_ratio_mean_diagnostic": 2.163,
+     "owners": 16,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 92,
+      "1": 8,
+      "2": 17
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 117,
+     "top3_owner_share": 0.786,
+     "unsupported": {
+      "owners": 7,
+      "refused": 81,
+      "roots": 90
+     }
+    }
+   },
+   "OpenEvidence": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.17,
+     "exposed_owners_all": 2,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 2,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 8,
+     "resamples_zero_expected_site": 8,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.117,
+     "exposed_owners_all": 2,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 2,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 71,
+     "resamples_zero_expected_site": 71,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Particle": {
+    "companion": {
+     "ci_owner": [
+      1.841,
+      12.8
+     ],
+     "ci_site": [
+      1.841,
+      12.8
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.963,
+     "exposed_owners_all": 7,
+     "exposed_roots_all": 7,
+     "observed": 4,
+     "oe_owner": 4.154,
+     "oe_site": 4.154,
+     "owner_ratio_mean_diagnostic": 5.641,
+     "owners": 7,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 7,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 3,
+     "resamples_zero_expected_site": 3,
+     "roots": 7,
+     "top3_owner_share": 0.429,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      4.264
+     ],
+     "ci_site": [
+      0.0,
+      4.264
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.641,
+     "exposed_owners_all": 7,
+     "exposed_roots_all": 7,
+     "observed": 2,
+     "oe_owner": 3.119,
+     "oe_site": 3.119,
+     "owner_ratio_mean_diagnostic": 1.455,
+     "owners": 5,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 5,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 21,
+     "resamples_zero_expected_site": 21,
+     "roots": 5,
+     "top3_owner_share": 0.6,
+     "unsupported": {
+      "owners": 2,
+      "refused": 2,
+      "roots": 2
+     }
+    }
+   },
+   "Perplexity": {
+    "companion": {
+     "ci_owner": [
+      1.938,
+      4.668
+     ],
+     "ci_site": [
+      2.576,
+      13.987
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 20.346,
+     "exposed_owners_all": 24,
+     "exposed_roots_all": 215,
+     "observed": 173,
+     "oe_owner": 3.096,
+     "oe_site": 8.503,
+     "owner_ratio_mean_diagnostic": 3.306,
+     "owners": 24,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 215,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 215,
+     "top3_owner_share": 0.809,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.894,
+      2.457
+     ],
+     "ci_site": [
+      1.271,
+      2.789
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 10.589,
+     "exposed_owners_all": 24,
+     "exposed_roots_all": 215,
+     "observed": 24,
+     "oe_owner": 1.578,
+     "oe_site": 2.266,
+     "owner_ratio_mean_diagnostic": 1.067,
+     "owners": 18,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 61,
+      "1": 1,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 62,
+     "top3_owner_share": 0.726,
+     "unsupported": {
+      "owners": 6,
+      "refused": 149,
+      "roots": 153
+     }
+    }
+   },
+   "ProRata": {
+    "companion": {
+     "ci_owner": [
+      1.385,
+      3.926
+     ],
+     "ci_site": [
+      2.278,
+      6.564
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 27.337,
+     "exposed_owners_all": 42,
+     "exposed_roots_all": 188,
+     "observed": 106,
+     "oe_owner": 2.451,
+     "oe_site": 3.878,
+     "owner_ratio_mean_diagnostic": 2.612,
+     "owners": 42,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 188,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "associated (above 1)",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 188,
+     "top3_owner_share": 0.479,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.192,
+      1.379
+     ],
+     "ci_site": [
+      0.429,
+      3.415
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 18.991,
+     "exposed_owners_all": 42,
+     "exposed_roots_all": 188,
+     "observed": 43,
+     "oe_owner": 0.729,
+     "oe_site": 2.264,
+     "owner_ratio_mean_diagnostic": 0.471,
+     "owners": 32,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 110,
+      "1": 2,
+      "2": 7
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 119,
+     "top3_owner_share": 0.571,
+     "unsupported": {
+      "owners": 10,
+      "refused": 63,
+      "roots": 69
+     }
+    }
+   },
+   "Qwant": {
+    "companion": {
+     "ci_owner": [
+      2.384,
+      3.426
+     ],
+     "ci_site": [
+      2.387,
+      3.748
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 7.381,
+     "exposed_owners_all": 8,
+     "exposed_roots_all": 26,
+     "observed": 23,
+     "oe_owner": 2.848,
+     "oe_site": 3.116,
+     "owner_ratio_mean_diagnostic": 2.873,
+     "owners": 8,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 26,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 26,
+     "top3_owner_share": 0.692,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      1.423,
+      2.541
+     ],
+     "ci_site": [
+      1.418,
+      2.535
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 12.842,
+     "exposed_owners_all": 8,
+     "exposed_roots_all": 26,
+     "observed": 23,
+     "oe_owner": 1.862,
+     "oe_site": 1.791,
+     "owner_ratio_mean_diagnostic": 2.135,
+     "owners": 8,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 26,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 26,
+     "top3_owner_share": 0.692,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Reka AI": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.06,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 27,
+     "resamples_zero_expected_site": 27,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.026,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 271,
+     "resamples_zero_expected_site": 271,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Snowflake": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      19.482
+     ],
+     "ci_site": [
+      0.0,
+      23.53
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 7.155,
+     "exposed_owners_all": 3,
+     "exposed_roots_all": 119,
+     "observed": 116,
+     "oe_owner": 9.165,
+     "oe_site": 16.212,
+     "owner_ratio_mean_diagnostic": 9.316,
+     "owners": 3,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 119,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 2,
+     "resamples_zero_expected_site": 2,
+     "roots": 119,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      3.339
+     ],
+     "ci_site": [
+      0.0,
+      3.597
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 5.985,
+     "exposed_owners_all": 3,
+     "exposed_roots_all": 119,
+     "observed": 15,
+     "oe_owner": 1.193,
+     "oe_site": 2.506,
+     "owner_ratio_mean_diagnostic": 1.36,
+     "owners": 2,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 6,
+      "1": 4,
+      "2": 6
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 16,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 1,
+      "refused": 101,
+      "roots": 103
+     }
+    }
+   },
+   "SoftBank": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.041,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.041,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Synthesia": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.06,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 27,
+     "resamples_zero_expected_site": 27,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.026,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 271,
+     "resamples_zero_expected_site": 271,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "Uzabase": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.112,
+     "exposed_owners_all": 2,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 2,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.088,
+     "exposed_owners_all": 2,
+     "exposed_roots_all": 2,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 2,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 2,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   },
+   "You.com": {
+    "companion": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.285,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    },
+    "primary": {
+     "ci_owner": [
+      0.0,
+      0.0
+     ],
+     "ci_site": [
+      0.0,
+      0.0
+     ],
+     "comparison_families": 4951,
+     "comparison_roots": 5322,
+     "expected": 0.239,
+     "exposed_owners_all": 1,
+     "exposed_roots_all": 1,
+     "observed": 0,
+     "oe_owner": 0.0,
+     "oe_site": 0.0,
+     "owner_ratio_mean_diagnostic": 0.0,
+     "owners": 1,
+     "owners_zero_expected": 0,
+     "pool_level_roots": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "reading": "descriptive",
+     "resamples": 2000,
+     "resamples_no_pool": 0,
+     "resamples_zero_expected_owner": 0,
+     "resamples_zero_expected_site": 0,
+     "roots": 1,
+     "top3_owner_share": 1.0,
+     "unsupported": {
+      "owners": 0,
+      "refused": 0,
+      "roots": 0
+     }
+    }
+   }
+  },
+  "2_openai_only": {
+   "companion": {
+    "ci_owner": [
+     1.401,
+     3.811
+    ],
+    "ci_site": [
+     0.221,
+     3.587
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 5.52,
+    "exposed_owners_all": 7,
+    "exposed_roots_all": 48,
+    "observed": 6,
+    "oe_owner": 2.561,
+    "oe_site": 1.087,
+    "owner_ratio_mean_diagnostic": 1.918,
+    "owners": 7,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 48,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "descriptive",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 48,
+    "top3_owner_share": 0.896,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.68,
+     4.32
+    ],
+    "ci_site": [
+     0.346,
+     4.125
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 4.438,
+    "exposed_owners_all": 7,
+    "exposed_roots_all": 48,
+    "observed": 6,
+    "oe_owner": 2.861,
+    "oe_site": 1.352,
+    "owner_ratio_mean_diagnostic": 2.27,
+    "owners": 6,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 39,
+     "1": 1,
+     "2": 1
+    },
+    "reading": "descriptive",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 41,
+    "top3_owner_share": 0.927,
+    "unsupported": {
+     "owners": 1,
+     "refused": 0,
+     "roots": 7
+    }
+   }
+  },
+  "3_one_partner": {
+   "companion": {
+    "ci_owner": [
+     1.877,
+     3.265
+    ],
+    "ci_site": [
+     2.121,
+     5.29
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 37.229,
+    "exposed_owners_all": 76,
+    "exposed_roots_all": 240,
+    "observed": 126,
+    "oe_owner": 2.515,
+    "oe_site": 3.384,
+    "owner_ratio_mean_diagnostic": 2.343,
+    "owners": 76,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 240,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 240,
+    "top3_owner_share": 0.362,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.223,
+     2.279
+    ],
+    "ci_site": [
+     1.106,
+     2.202
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 30.574,
+    "exposed_owners_all": 76,
+    "exposed_roots_all": 240,
+    "observed": 48,
+    "oe_owner": 1.688,
+    "oe_site": 1.57,
+    "owner_ratio_mean_diagnostic": 1.236,
+    "owners": 66,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 136,
+     "1": 4,
+     "2": 8
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 148,
+    "top3_owner_share": 0.324,
+    "unsupported": {
+     "owners": 10,
+     "refused": 78,
+     "roots": 92
+    }
+   }
+  },
+  "3_two_or_more_partners": {
+   "companion": {
+    "ci_owner": [
+     2.791,
+     5.535
+    ],
+    "ci_site": [
+     4.154,
+     11.684
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 38.342,
+    "exposed_owners_all": 36,
+    "exposed_roots_all": 344,
+    "observed": 279,
+    "oe_owner": 3.875,
+    "oe_site": 7.277,
+    "owner_ratio_mean_diagnostic": 4.33,
+    "owners": 36,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 344,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 344,
+    "top3_owner_share": 0.552,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.376,
+     2.856
+    ],
+    "ci_site": [
+     2.114,
+     3.655
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 32.609,
+    "exposed_owners_all": 36,
+    "exposed_roots_all": 344,
+    "observed": 96,
+    "oe_owner": 2.034,
+    "oe_site": 2.944,
+    "owner_ratio_mean_diagnostic": 1.491,
+    "owners": 25,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 132,
+     "1": 7,
+     "2": 16
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 155,
+    "top3_owner_share": 0.671,
+    "unsupported": {
+     "owners": 11,
+     "refused": 183,
+     "roots": 189
+    }
+   }
+  },
+  "4_license_only": {
+   "companion": {
+    "ci_owner": [
+     2.206,
+     3.952
+    ],
+    "ci_site": [
+     3.563,
+     8.073
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 65.009,
+    "exposed_owners_all": 86,
+    "exposed_roots_all": 533,
+    "observed": 373,
+    "oe_owner": 3.025,
+    "oe_site": 5.738,
+    "owner_ratio_mean_diagnostic": 2.974,
+    "owners": 86,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 533,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 533,
+    "top3_owner_share": 0.403,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.231,
+     2.344
+    ],
+    "ci_site": [
+     1.529,
+     3.1
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 48.879,
+    "exposed_owners_all": 86,
+    "exposed_roots_all": 533,
+    "observed": 117,
+    "oe_owner": 1.727,
+    "oe_site": 2.394,
+    "owner_ratio_mean_diagnostic": 1.259,
+    "owners": 70,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 223,
+     "1": 11,
+     "2": 24
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 258,
+    "top3_owner_share": 0.43,
+    "unsupported": {
+     "owners": 16,
+     "refused": 256,
+     "roots": 275
+    }
+   }
+  },
+  "5_without_litigants": {
+   "companion": {
+    "ci_owner": [
+     2.015,
+     3.198
+    ],
+    "ci_site": [
+     2.382,
+     5.062
+    ],
+    "comparison_families": 4930,
+    "comparison_roots": 5246,
+    "expected": 39.671,
+    "exposed_owners_all": 88,
+    "exposed_roots_all": 303,
+    "observed": 144,
+    "oe_owner": 2.577,
+    "oe_site": 3.63,
+    "owner_ratio_mean_diagnostic": 2.127,
+    "owners": 88,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 303,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 303,
+    "top3_owner_share": 0.366,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.37,
+     2.293
+    ],
+    "ci_site": [
+     1.585,
+     2.926
+    ],
+    "comparison_families": 4930,
+    "comparison_roots": 5246,
+    "expected": 63.182,
+    "exposed_owners_all": 88,
+    "exposed_roots_all": 303,
+    "observed": 144,
+    "oe_owner": 1.807,
+    "oe_site": 2.279,
+    "owner_ratio_mean_diagnostic": 1.323,
+    "owners": 88,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 268,
+     "1": 11,
+     "2": 24
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 303,
+    "top3_owner_share": 0.366,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   }
+  },
+  "6_without_optout": {
+   "companion": {
+    "ci_owner": [
+     2.077,
+     3.651
+    ],
+    "ci_site": [
+     2.491,
+     4.656
+    ],
+    "comparison_families": 4659,
+    "comparison_roots": 5000,
+    "expected": 40.298,
+    "exposed_owners_all": 81,
+    "exposed_roots_all": 293,
+    "observed": 145,
+    "oe_owner": 2.792,
+    "oe_site": 3.598,
+    "owner_ratio_mean_diagnostic": 2.429,
+    "owners": 81,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 293,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 293,
+    "top3_owner_share": 0.324,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     2.023,
+     3.39
+    ],
+    "ci_site": [
+     1.873,
+     4.034
+    ],
+    "comparison_families": 4659,
+    "comparison_roots": 5000,
+    "expected": 23.045,
+    "exposed_owners_all": 81,
+    "exposed_roots_all": 293,
+    "observed": 72,
+    "oe_owner": 2.672,
+    "oe_site": 3.124,
+    "owner_ratio_mean_diagnostic": 1.592,
+    "owners": 71,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 202,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 202,
+    "top3_owner_share": 0.46,
+    "unsupported": {
+     "owners": 10,
+     "refused": 73,
+     "roots": 91
+    }
+   }
+  },
+  "7_named_title": {
+   "companion": {
+    "ci_owner": [
+     2.082,
+     3.679
+    ],
+    "ci_site": [
+     2.323,
+     3.797
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 19.621,
+    "exposed_owners_all": 82,
+    "exposed_roots_all": 116,
+    "observed": 58,
+    "oe_owner": 2.767,
+    "oe_site": 2.956,
+    "owner_ratio_mean_diagnostic": 2.814,
+    "owners": 82,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 116,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 116,
+    "top3_owner_share": 0.129,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.241,
+     2.265
+    ],
+    "ci_site": [
+     1.294,
+     2.323
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 24.551,
+    "exposed_owners_all": 82,
+    "exposed_roots_all": 116,
+    "observed": 43,
+    "oe_owner": 1.717,
+    "oe_site": 1.751,
+    "owner_ratio_mean_diagnostic": 1.297,
+    "owners": 68,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 86,
+     "1": 5,
+     "2": 6
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 97,
+    "top3_owner_share": 0.155,
+    "unsupported": {
+     "owners": 14,
+     "refused": 15,
+     "roots": 19
+    }
+   }
+  },
+  "7_named_title_wd_label_families": {
+   "companion": {
+    "ci_owner": [
+     2.181,
+     3.181
+    ],
+    "ci_site": [
+     2.207,
+     3.211
+    ],
+    "comparison_families": 5074,
+    "comparison_roots": 5389,
+    "expected": 22.013,
+    "exposed_owners_all": 111,
+    "exposed_roots_all": 117,
+    "observed": 59,
+    "oe_owner": 2.641,
+    "oe_site": 2.68,
+    "owner_ratio_mean_diagnostic": 2.402,
+    "owners": 111,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 117,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 117,
+    "top3_owner_share": 0.06,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.392,
+     2.229
+    ],
+    "ci_site": [
+     1.414,
+     2.271
+    ],
+    "comparison_families": 5074,
+    "comparison_roots": 5389,
+    "expected": 27.11,
+    "exposed_owners_all": 111,
+    "exposed_roots_all": 117,
+    "observed": 49,
+    "oe_owner": 1.778,
+    "oe_site": 1.807,
+    "owner_ratio_mean_diagnostic": 1.587,
+    "owners": 100,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 87,
+     "1": 5,
+     "2": 14
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 106,
+    "top3_owner_share": 0.066,
+    "unsupported": {
+     "owners": 11,
+     "refused": 10,
+     "roots": 11
+    }
+   }
+  },
+  "8_haiku_universe": {
+   "companion": {
+    "ci_owner": [
+     2.201,
+     3.91
+    ],
+    "ci_site": [
+     3.095,
+     7.75
+    ],
+    "comparison_families": 5135,
+    "comparison_roots": 5501,
+    "expected": 61.87,
+    "exposed_owners_all": 98,
+    "exposed_roots_all": 491,
+    "observed": 325,
+    "oe_owner": 2.951,
+    "oe_site": 5.253,
+    "owner_ratio_mean_diagnostic": 3.066,
+    "owners": 98,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 491,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 491,
+    "top3_owner_share": 0.373,
+    "unsupported": {
+     "owners": 0,
+     "refused": 0,
+     "roots": 0
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.344,
+     2.351
+    ],
+    "ci_site": [
+     1.394,
+     3.037
+    ],
+    "comparison_families": 5135,
+    "comparison_roots": 5501,
+    "expected": 49.544,
+    "exposed_owners_all": 98,
+    "exposed_roots_all": 491,
+    "observed": 108,
+    "oe_owner": 1.811,
+    "oe_site": 2.18,
+    "owner_ratio_mean_diagnostic": 1.547,
+    "owners": 81,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 244,
+     "1": 8,
+     "2": 10
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 262,
+    "top3_owner_share": 0.332,
+    "unsupported": {
+     "owners": 17,
+     "refused": 217,
+     "roots": 229
+    }
+   }
+  },
+  "9_strict_no_ladder": {
+   "companion": {
+    "ci_owner": [
+     2.142,
+     3.674
+    ],
+    "ci_site": [
+     3.285,
+     7.713
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 69.246,
+    "exposed_owners_all": 106,
+    "exposed_roots_all": 584,
+    "observed": 382,
+    "oe_owner": 2.825,
+    "oe_site": 5.517,
+    "owner_ratio_mean_diagnostic": 2.656,
+    "owners": 93,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 553,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 553,
+    "top3_owner_share": 0.385,
+    "unsupported": {
+     "owners": 26,
+     "refused": 23,
+     "roots": 31
+    }
+   },
+   "primary": {
+    "ci_owner": [
+     1.654,
+     2.674
+    ],
+    "ci_site": [
+     1.852,
+     3.451
+    ],
+    "comparison_families": 4951,
+    "comparison_roots": 5322,
+    "expected": 44.786,
+    "exposed_owners_all": 106,
+    "exposed_roots_all": 584,
+    "observed": 117,
+    "oe_owner": 2.1,
+    "oe_site": 2.612,
+    "owner_ratio_mean_diagnostic": 1.33,
+    "owners": 76,
+    "owners_zero_expected": 0,
+    "pool_level_roots": {
+     "0": 257,
+     "1": 0,
+     "2": 0
+    },
+    "reading": "associated (above 1)",
+    "resamples": 2000,
+    "resamples_no_pool": 0,
+    "resamples_zero_expected_owner": 0,
+    "resamples_zero_expected_site": 0,
+    "roots": 257,
+    "top3_owner_share": 0.385,
+    "unsupported": {
+     "owners": 39,
+     "refused": 288,
+     "roots": 327
+    }
+   }
+  }
+ }
+}

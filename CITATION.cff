@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite it as below.
+title: "claude-api-domain-info-study: data and code for \"What Claude will not fetch\""
+type: dataset
+authors:
+  - family-names: Turczynski
+    given-names: Bart
+    orcid: "https://orcid.org/0000-0002-8788-7980"
+doi: 10.5281/zenodo.24904749
+repository-code: "https://gitlab.com/bart-turczynski/claude-api-domain-info-study"
+license:
+  - MIT
+  - CC-BY-4.0

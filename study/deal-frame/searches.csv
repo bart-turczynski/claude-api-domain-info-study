@@ -1,0 +1,940 @@
+search_id,date_utc,source,query_or_page,yield
+S0001,2026-12-05,WebSearch (de),KI Lizenzvereinbarung Verlag OpenAI Mistral Perplexity Vereinbarung Medienhaus,[europe] Axel Springer-OpenAI context; no new German deal
+S0002,2026-12-05,WebSearch (fr),accord IA éditeur presse OpenAI Mistral Perplexity licence contenus,"[europe] leads: LVMH-OpenAI, Figaro-OpenAI, Le Monde/Figaro-Perplexity, Numerama-Perplexity, AFP-Mistral, RSF atlas"
+S0003,2026-12-05,WebSearch (es),acuerdo inteligencia artificial editor prensa OpenAI Google licencia contenidos,[europe] Prisa-OpenAI context only
+S0004,2026-12-05,WebSearch (it),accordo intelligenza artificiale editore OpenAI GEDI Perplexity licenza contenuti,[europe] GEDI-OpenAI (new row)
+S0005,2026-12-05,WebSearch (pl),umowa licencyjna AI wydawca OpenAI Perplexity Ringier Axel Springer Polska,[europe] none Polish; Ringier-OpenAI excludes content
+S0006,2026-12-05,WebSearch (nl),overeenkomst AI uitgever OpenAI DPG Media Mediahuis licentie,"[europe] GPT-NL/TNO lead; Google-OPR (press right, not AI); Mediahuis SPUR (coalition)"
+S0007,2026-12-05,tno.nl,https://www.tno.nl/en/newsroom/2025/07/large-dataset-news-organizations-dutch/,[europe] NDP Nieuwsmedia + ANP / GPT-NL 2025-07-17 (2 rows)
+S0008,2026-12-05,WebSearch (no),avtale KI mediehus OpenAI Amedia Schibsted lisens innhold,[europe] Schibsted-OpenAI confirmed; no Amedia deal
+S0009,2026-12-05,WebSearch (sv),avtal AI mediehus Bonnier OpenAI Perplexity licens,[europe] no Bonnier deal
+S0010,2026-12-05,WebSearch (da),aftale AI medier JP/Politikens OpenAI DPCMO licens aftale,[europe] DPCMO-OpenAI is a lawsuit (excluded); DPCMO-ProRata lead; DSK-DPCMO lead
+S0011,2026-12-05,WebSearch (fi),sopimus tekoäly mediatalo Sanoma Alma OpenAI lisenssi,"[europe] none; Sitra/Kopiosto pilot seeking AI developers (no AI party, excluded)"
+S0012,2026-12-05,WebSearch (de),Perplexity Publisher Program deutsche Verlage Partnerschaft Stern Burda RTL,[europe] RTL Deutschland (stern/ntv)-Perplexity 2024-12
+S0013,2026-12-05,WebSearch (de),kress Verlag KI-Deal Lizenz Google Gemini Meta Microsoft 2026 deutscher Verlag,[europe] general context only
+S0014,2026-12-05,WebSearch (fr),Groupe Les Echos-Le Parisien OpenAI accord date LVMH médias,[europe] LVMH media-OpenAI 2026-11-16
+S0015,2026-12-05,WebSearch (fr),Le Figaro accord OpenAI Meta AI date annonce,[europe] Figaro-OpenAI 2026-11-18; Figaro-Meta 2026-03
+S0016,2026-12-05,WebSearch (en/da),ProRata DPCMO Danish publishers agreement date Gist,[europe] LOI 2024-11-25; final deal release found
+S0017,2026-12-05,perplexity.ai,https://www.perplexity.ai/de/hub/blog/perplexity-expands-publisher-program-with-15-new-media-partners,"[europe] 2024-12-05; Prisa, stern, ntv (2 rows)"
+S0018,2026-12-05,prnewswire.com,ProRata-DPCMO release 302637182,[europe] 2025-12-10 confirmed
+S0019,2026-12-05,about.fb.com,Meta FR 2026/03 Le Figaro release,"[europe] 2026-03-13; Le Figaro, Prisa, Süddeutsche Zeitung, News Corp (3 European rows)"
+S0020,2026-12-05,WebSearch (es),Google programa piloto IA editores Der Spiegel El País diciembre 2025 acuerdo,[europe] seed Spiegel/Prisa-Google confirmed 2025-12-10
+S0021,2026-12-05,WebSearch (en),Microsoft Publisher Content Marketplace European publishers joined,[europe] no European PCM member found
+S0022,2026-12-05,WebSearch (en),Apple news AI licensing deals November 2026 publishers list European,[europe] none continental European
+S0023,2026-12-05,apple.com,https://apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses,[europe] no continental European partner named
+S0024,2026-12-05,WebSearch (en),Anthropic Claude agreement European publisher news content 2026,[europe] none found
+S0025,2026-12-05,WebSearch (fr),Mistral AI accord AFP date janvier 2025 Le Chat dépêches,[europe] AFP-Mistral 2025-01-16 confirmed
+S0026,2026-12-05,WebSearch (fr),Mistral AI partenariat presse éditeur contenus Le Chat accord 2026,[europe] no other Mistral press deal; CMA Media-Mistral is tooling (excluded)
+S0027,2026-12-05,WebSearch (fr),Perplexity accord Ebra Numerama Ouest-France Comet Plus éditeurs français,[europe] Numerama/Humanoid lead; Comet Plus Le Monde/Figaro
+S0028,2026-12-05,cbnews.fr,https://www.cbnews.fr/medias/ia-monde-figaro-s-accordent-avec-perplexity,[europe] Figaro/Le Monde Comet Plus 2025-10-05
+S0029,2026-12-05,WebSearch (fr),Le Monde Perplexity accord pluriannuel mai 2025 date,[europe] 2025-05-14 confirmed
+S0030,2026-12-05,WebSearch (fr),Mistral AI CMA Media accord BFM RMC contenus Le Chat,[europe] CMA Media-Mistral = AI tooling investment (excluded)
+S0031,2026-12-05,WebSearch (fr),Perplexity Numerama Humanoid partenariat janvier 2025,[europe] Humanoid-Perplexity 2025-01; Maddyness-Perplexity 2025-06-03
+S0032,2026-12-05,WebSearch (de),Axel Springer KI-Partnerschaft 2026 Meta OR Amazon OR Google OR Perplexity,[europe] no new Axel Springer deal found
+S0033,2026-12-05,WebSearch (de),Süddeutsche Zeitung Meta AI Vereinbarung März 2026 Lizenz,[europe] SZ-Meta 2026-03-13 confirmed
+S0034,2026-12-05,WebSearch (es),Prisa Media Meta acuerdo inteligencia artificial marzo 2026,[europe] Prisa-Meta 2026-03-13 confirmed
+S0035,2026-12-05,WebSearch (es),Vocento / Unidad Editorial / Henneo / Godó acuerdo OpenAI Perplexity Google Meta,[europe] none (robots.txt blocking context only)
+S0036,2026-12-05,rsf.org,https://rsf.org/en/ai-media-landscape-71of-ai-deals-made-media-outlets-anglophone-countries,"[europe] RSF atlas 2026-09-11: 230 deals, Qwant lead for France; no dataset link"
+S0037,2026-12-05,WebSearch (fr),Qwant accord éditeurs presse IA expérimentation rémunération médias,[europe] Qwant Réponse Flash experiment 2026-03
+S0038,2026-12-05,next.ink,https://next.ink/228053/resultats-par-ia-qwant-teste-un-partage-de-revenus-avec-des-editeurs-de-presse/,[europe] 2026-03-10; named participants (8 rows)
+S0039,2026-12-05,WebSearch (en),ProRata Gist European publishers partners Kyiv Independent,[europe] none found
+S0040,2026-12-05,WebSearch (it),Perplexity accordo editori italiani Il Sole 24 Ore RCS Corriere GEDI,[europe] none
+S0041,2026-12-05,WebSearch (it),Prima Comunicazione accordo AI editore 2026 OpenAI Google Meta Microsoft testata italiana,[europe] no Italian deal besides GEDI
+S0042,2026-12-05,agendadigitale.eu,editori-e-ai-che-rapporto-difficile article,[europe] no Italian deal named
+S0043,2026-12-05,WebSearch (pl),wirtualnemedia wydawca porozumienie sztuczna inteligencja Onet WP Agora,[europe] none
+S0044,2026-12-05,WebSearch (pl),Ringier Axel Springer Polska OpenAI umowa Onet ChatGPT treści,[europe] none beyond Axel Springer group deal
+S0045,2026-12-05,WebSearch (de),Ringier / Tamedia / TX Group / NZZ KI-Vereinbarung,"[europe] Ringier-OpenAI 2026-08 is ChatGPT Enterprise only, no content (excluded)"
+S0046,2026-12-05,WebSearch (de),APA Austria Presse Agentur KI Lizenz Vereinbarung,[europe] none
+S0047,2026-12-05,WebSearch (sv),Dagens Media Bonnier News avtal AI-bolag licens,[europe] none
+S0048,2026-12-05,WebSearch (no),Medier24 Amedia KI-avtale,[europe] Kopinor-Nasjonalbiblioteket lead
+S0049,2026-12-05,WebSearch (da),Journalisten dansk medie aftale AI-virksomhed licens,[europe] none new
+S0050,2026-12-05,WebSearch (fi),Kopiosto tekoäly lisenssi mediasisältö sopimus tekoälykehittäjä,[europe] none (pilot only)
+S0051,2026-12-05,ntb.no,Kopinor-Nasjonalbiblioteket press release 18769762,[europe] 2025-12-19 (1 row)
+S0052,2026-12-05,danskerhverv.dk,DSK-DPCMO 2025-04 article,[europe] LoI only (1 row partial)
+S0053,2026-12-05,blog.google (nl),Google-OPR licence 2025-04-14,[europe] press publishers' right/ENP; no AI mentioned (excluded)
+S0054,2026-12-05,WebSearch (nl),Villamedia uitgever deal AI-bedrijf licentie,[europe] none
+S0055,2026-12-05,WebSearch (nl),Mediahuis / DPG Media / Roularta / Rossel akkoord AI,[europe] only Google Flemish/Dutch press-right deals (excluded)
+S0056,2026-12-05,WebSearch (it),Meta AI nuovi partner editori europei 2026 Corriere Repubblica Sole,[europe] none Italian
+S0057,2026-12-05,WebSearch (en),Google news AI pilot expands 400 publications October 2026 European,[europe] no new continental European names
+S0058,2026-12-05,WebSearch (en),Amazon AI licensing deal European publisher 2026,[europe] none
+S0059,2026-12-05,WebSearch (de),Burda / Bertelsmann / FAZ / Zeit / dpa KI-Kooperation Lizenzdeal,[europe] Google DE pilot partners lead; Burda AISSIST = tooling (excluded)
+S0060,2026-12-05,blog.google (de),google-verlage-ki-2025,[europe] Spiegel named as AI pilot partner
+S0061,2026-12-05,blog.google (de),wie-wir-mit-verlagen-zusammenarbeiten,"[europe] ZEIT, FAZ (+Spiegel) original; Handelsblatt, Tagesspiegel, Ströer, KStA, RND new (undated)"
+S0062,2026-12-05,blog.google (de),google-publisher-day-berlin,[europe] no date or partner names
+S0063,2026-12-05,turi2.de,?p=4119541 and ?p=4075413,[europe] no deal information used
+S0064,2026-12-05,blog.google (pl/en),400 redakcji / news-ai-pilot-update-publishers,[europe] 2026-10-15; no continental European names
+S0065,2026-12-05,openai.com,https://openai.com/index/gedi,[europe] 2024-09-26 confirmed
+S0066,2026-12-05,WebSearch (en),OpenAI Le Monde Prisa Media partnership March 13 2024,[europe] seed rows confirmed
+S0067,2026-12-05,WebSearch (en),Axel Springer Microsoft expanded partnership April 2024,[europe] 2024-04-29 confirmed
+S0068,2026-12-05,WebSearch (en),ProRata.ai launch August 2024 Axel Springer,[europe] 2024-08-06 confirmed
+S0069,2026-12-05,openai.com,https://openai.com/index/openai-partners-with-schibsted-media-group,[europe] 2025-02-10 confirmed
+S0070,2026-12-05,about.fb.com,Meta FR 2025/12 Le Monde release,[europe] 2025-12-05 confirmed
+S0071,2026-12-05,perplexity.ai,https://perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program,[europe] 2024-07-30 confirmed
+S0072,2026-12-05,WebSearch (fr),AFP accord Google intelligence artificielle Gemini,[europe] no AFP-Google AI deal (2021 neighbouring-rights deal only)
+S0073,2026-12-05,WebSearch (es),EFE ANSA dpa Belga Europa Press acuerdo IA,[europe] EFE-Perplexity lead
+S0074,2026-12-05,WebSearch (es),Agencia EFE Perplexity acuerdo fecha,[europe] 2025-04-23 confirmed (1 row)
+S0075,2026-12-05,WebSearch (pl),press.pl wydawca umowa z firmą AI 2026 Polska Press Agora WP Interia,[europe] none
+S0076,2026-12-05,WebSearch (es),medio español acuerdo Perplexity OpenAI Meta El Confidencial 20minutos La Vanguardia ABC,[europe] none new
+S0077,2026-12-05,Press Gazette tracker,https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/ (both halves),"[google_amazon_meta] Google/Amazon/Meta deals list: pilot Dec 2025, FT Feb, Folha Apr, Oct 2026 expansion, NYT/Condé/Hearst/Reach Amazon, Meta Dec 2025, News Corp, Condé Nast, Reuters, AP, Reddit"
+S0078,2026-12-05,WebSearch,Google AI pilot program news publishers Der Spiegel El País Folha Guardian Washington Post December 2025,[google_amazon_meta] pilot launch 2025-12-10 confirmed; Oct 2026 expansion
+S0079,2026-12-05,WebSearch,Meta AI news deals CNN Fox Le Monde People Inc USA Today Daily Caller Washington Examiner,[google_amazon_meta] Meta 2025-12-05 batch confirmed (Axios/TechCrunch)
+S0080,2026-12-05,Google blog,https://blog.google/products-and-platforms/products/news/news-ai-pilot-update-publishers/,"[google_amazon_meta] 2026-10-15; names WaPo, Wash Examiner, Axios, CNN, FT, Forbes, Post and Courier, Texas Tribune, Oil City News, Shaw Media"
+S0081,2026-12-05,Press Gazette,https://pressgazette.co.uk/platforms/google-announces-first-ai-deals-with-publishers/,"[google_amazon_meta] 2025-12-11; 9 pilot publishers; Estadão, Antara, Yonhap, AP for Gemini"
+S0082,2026-12-05,WebSearch,blog.google December 2025 new ways to support publishers AI pilot Gemini Estadão Antara Yonhap,[google_amazon_meta] found pt-br Google post
+S0083,2026-12-05,Google blog (pt-br),https://blog.google/intl/pt-br/novidades/apoiando-a-web-com-novos-recursos-e-parcerias/,[google_amazon_meta] first-party 2025-12-10 list of 9 pilot partners + 4 Gemini partners
+S0084,2026-12-05,WebSearch,Reach plc Google News AI pilot October 2026,[google_amazon_meta] Reach-Google mid-Oct 2026 (InPublishing/Media Copilot/Digiday)
+S0085,2026-12-05,InPublishing,https://inpublishing.co.uk/articles/reach-and-google-announce-news-ai-partnership-27008,[google_amazon_meta] dated 2026-10-13; UK and Ireland portfolio
+S0086,2026-12-05,WebSearch,Folha Google Gemini acordo comercial IA arquivo abril 2026,[google_amazon_meta] Folha-Google Gemini deal 2026-04-08 (Meio & Mensagem)
+S0087,2026-12-05,WebSearch,Amazon AI licensing deal publisher 2026 Alexa+ news content agreement,[google_amazon_meta] NYT-Amazon 2025-05-29 confirmed
+S0088,2026-12-05,WebSearch,Condé Nast Hearst Amazon Rufus licensing deal July 2025,[google_amazon_meta] Rufus deals July 2025 confirmed
+S0089,2026-12-05,Engadget,https://www.engadget.com/big-tech/amazon-strikes-ai-licensing-deal-with-hearst-and-conde-nast-134849930.html,[google_amazon_meta] dated 2025-07-10
+S0090,2026-12-05,WebSearch,Reach Amazon AI licensing deal Nova Alexa March 2026,[google_amazon_meta] no hit
+S0091,2026-12-05,WebSearch,"""Reach"" Mirror publisher Amazon AI licence deal usage-based",[google_amazon_meta] found only Feb 2024 data/ad deal
+S0092,2026-12-05,The Media Leader FR,https://fr.themedialeader.com/reach-signe-un-accord-avec-amazon/,[google_amazon_meta] 2024-02-08 audience-data deal; out of scope (not AI content)
+S0093,2026-12-05,WebSearch,pressgazette Reach Amazon AI deal Alexa Nova (site-restricted),[google_amazon_meta] Press Gazette 2026-03-02 usage-based Nova/Alexa deal confirmed
+S0094,2026-12-05,WebSearch,News Corp Meta AI licensing deal March 2026,[google_amazon_meta] News Corp-Meta confirmed (WSJ; c. 3 Mar 2026)
+S0095,2026-12-05,Press Gazette,https://pressgazette.co.uk/north-america/news-corp-ai-meta-deal-robert-thomson/,[google_amazon_meta] dated 2026-03-04; US and UK content
+S0096,2026-12-05,WebSearch,Condé Nast Meta AI licensing deal November 2026,[google_amazon_meta] Digiday report found
+S0097,2026-12-05,Digiday,https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/,[google_amazon_meta] dated 2026-11-30; unconfirmed by parties
+S0098,2026-12-05,WebSearch,Meta AI new publisher licensing deals 2026 Axel Springer/Daily Mail/Guardian/Le Figaro,[google_amazon_meta] no new deals beyond known
+S0099,2026-12-05,WebSearch,Google AI licensing deal publisher 2026 Gemini content agreement news agency,"[google_amazon_meta] AAP Aug 2025, CNN Oct 2026, FT"
+S0100,2026-12-05,WebSearch,Stack Overflow Google Cloud Gemini OverflowAPI partnership February 2024,[google_amazon_meta] new: Stack Overflow-Google 2024-02-29
+S0101,2026-12-05,Digiday,https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers,[google_amazon_meta] 2026-11-30; programmes; no new named participants
+S0102,2026-12-05,Press Gazette,https://pressgazette.co.uk/news/google-ai-deals-uk-publishers/,[google_amazon_meta] 2026-08-04; Guardian and FT signed; two-year deals
+S0103,2026-12-05,Press Gazette,https://pressgazette.co.uk/platforms/google-search-features-deals-ai-financial-times/,[google_amazon_meta] FT-Google announced 2026-02-11 (corrects seed 2026-10)
+S0104,2026-12-05,Nieman Lab,https://www.niemanlab.org/2026/10/googles-news-ai-pilot-expands-to-over-400-publications-including-u-s-local-news-outlets/,[google_amazon_meta] 2026-10-15 expansion list
+S0105,2026-12-05,TheWrap,https://www.thewrap.com/industry-news/tech/cnn-google-ai-content-deal/,[google_amazon_meta] CNN-Google multi-year deal 2026-10-15
+S0106,2026-12-05,B&T,https://www.bandt.com.au/google-aap-strike-market-first-content-licensing-deal/,[google_amazon_meta] new: AAP-Google Gemini 2025-08-19
+S0107,2026-12-05,WebSearch,Estadão Google Gemini acordo conteúdo tempo real,[google_amazon_meta] Estadão-Google Gemini 2025-12-10 confirmed
+S0108,2026-12-05,WebSearch,Yonhap Google Gemini partnership real-time news,[google_amazon_meta] no Korean-side confirmation
+S0109,2026-12-05,WebSearch,Antara Google Gemini kerja sama berita,[google_amazon_meta] no Indonesian-side confirmation
+S0110,2026-12-05,WebSearch,Google Reddit expanded AI deal 2026 / Shutterstock Wiley T&F Elsevier,[google_amazon_meta] nothing new
+S0111,2026-12-05,WebSearch,Google AI deal publisher announced 2026 AI Mode AI Overviews licensing agreement,[google_amazon_meta] AI contribution pilot (unnamed participants)
+S0112,2026-12-05,Digiday,https://digiday.com/media/google-rolls-out-pay-per-use-ai-licensing-program-to-publishers/,[google_amazon_meta] 2026-09-14; no named participants
+S0113,2026-12-05,WebSearch (extended),Google News AI pilot joins publisher announces partnership Google AI 2026,[google_amazon_meta] Forbes confirmation; nothing new
+S0114,2026-12-05,WebSearch (extended),Meta signs AI content deal publisher 2026 Muse Meta AI news partners added,"[google_amazon_meta] leads: Le Figaro, Prisa, SZ (Mar 2026); Newsmax (Jul 2026)"
+S0115,2026-12-05,WebSearch (extended),Amazon signs AI licensing deal publisher 2026 Alexa+ news partner,[google_amazon_meta] lead: Alexa+ 200+ news partners
+S0116,2026-12-05,The Keyword (thekeyword.co),https://www.thekeyword.co/news/meta-ai-news-publisher-partnerships,[google_amazon_meta] Meta Mar 2026 additions
+S0117,2026-12-05,TNW,https://thenextweb.com/news/amazon-alexa-podcasts-ai-generated-episodes,[google_amazon_meta] 2026-05-18 Alexa Podcasts; lists Alexa licensing partners
+S0118,2026-12-05,WebSearch,Meta AI Le Figaro Prisa Süddeutsche Zeitung news partnership,[google_amazon_meta] Meta newsroom 2026-03 found
+S0119,2026-12-05,Meta newsroom,https://about.fb.com/news/2026/03/bringing-more-international-news-and-content-to-meta-ai/,"[google_amazon_meta] 2026-03-13; News Corp, Le Figaro, Prisa, SZ"
+S0120,2026-12-05,Meta newsroom,https://about.fb.com/news/2025/12/bringing-more-real-time-news-and-content-to-meta-ai/,[google_amazon_meta] 2025-12-05 (updated 2026-07-27); full partner list incl. Newsmax
+S0121,2026-12-05,WebSearch,Newsmax Meta AI content partnership July 2026,[google_amazon_meta] new: Newsmax-Meta 2026-07-28
+S0122,2026-12-05,WebSearch,Meta Reuters AI deal October 2024,[google_amazon_meta] Reuters-Meta 2024-10-25 confirmed
+S0123,2026-12-05,WebSearch,Google Reddit AI deal February 22 2024 blog.google,[google_amazon_meta] Reddit-Google 2024-02-22 confirmed
+S0124,2026-12-05,aboutamazon,https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence,[google_amazon_meta] no publishers named
+S0125,2026-12-05,TechCrunch,https://techcrunch.com/2025/02/26/amazon-says-that-alexa-is-model-agnostic,"[google_amazon_meta] Alexa+ partners Time, Reuters, AP (2025-02-26)"
+S0126,2026-12-05,aboutamazon,https://aboutamazon.com/news/devices/amazon-2025-devices-alexa-event-live-updates,"[google_amazon_meta] AP, Reuters, TIME, USA TODAY, Politico named"
+S0127,2026-12-05,WebSearch,Condé Nast Alexa+ partnership announcement February 2025,[google_amazon_meta] MediaPost: Condé Nast and others on Alexa+ launch day
+S0128,2026-12-05,Digiday,https://digiday.com/business-of-ai/conde-nast-and-hearst-strike-amazon-ai-licensing-deals-for-rufus/,"[google_amazon_meta] 2025-07-10; Alexa+ partners: Condé, Hearst, BI, Forbes, Reuters, WaPo, Time, Vox, USA Today"
+S0129,2026-12-05,Digiday,https://digiday.com/media/publishers-scorecard-for-big-techs-ai-licensing-deals,[google_amazon_meta] 2025-12-17; Rufus extended to Europe; no new names
+S0130,2026-12-05,Digiday,https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2025,[google_amazon_meta] 2025 timeline; confirms dates
+S0131,2026-12-05,keywordseverywhere tracker,https://keywordseverywhere.com/news/publisher-ai-deals/,[google_amazon_meta] cross-check; nothing new
+S0132,2026-12-05,WebSearch,German/French/Spanish searches on Google AI pilot publishers,[google_amazon_meta] no additional named partners
+S0133,2026-12-05,dplnews,https://dplnews.com/?p=299510,[google_amazon_meta] 2025-12-17; no new names
+S0134,2026-12-05,Google blog (pl-pl),https://blog.google/intl/pl-pl/nowosci-produktowe/odkrywanie-wyszukiwanie/400-redakcji-w-naszym-programie-pilotazowym-news-ai/,[google_amazon_meta] no Polish publishers named
+S0135,2026-12-05,Press Gazette tracker,https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/ (chars 0-100000),[microsoft_apple] Apple 30 Nov 2026 list of 21 publishers; Nine-Microsoft 3 July; People Inc-Microsoft 4 Nov
+S0136,2026-12-05,Press Gazette tracker,same page offset 100000,[microsoft_apple] Axel Springer-Microsoft 29 Apr 2024; Copilot Daily partners 1 Oct 2024; Informa 8 May 2024; Semafor and Lenfest (out of scope)
+S0137,2026-12-05,WebSearch,Microsoft Publisher Content Marketplace launch publishers partners February 2026,[microsoft_apple] PCM launched 2026-02-03; co-designers BI; Condé Nast; Hearst; AP; USA TODAY; Vox; People
+S0138,2026-12-05,Windows Central,https://www.windowscentral.com/microsoft/microsoft-publisher-content-marketplace-announcement,[microsoft_apple] no deal information used
+S0139,2026-12-05,SE Roundtable,https://www.seroundtable.com/microsoft-publisher-content-marketplace-40875.html,"[microsoft_apple] 2026-02-04; quotes Microsoft partner list (BI, Condé Nast, Hearst Magazines, People Inc, AP, USA TODAY Co., Vox Media)"
+S0140,2026-12-05,WebSearch,"""Publisher Content Marketplace"" Microsoft new publishers join",[microsoft_apple] Business Insider Talking Biz News lead; no later joiners
+S0141,2026-12-05,WebSearch,Microsoft Publisher Content Marketplace publisher signs deal 2026 Copilot licensing,[microsoft_apple] no new 2026 PCM publisher beyond launch list
+S0142,2026-12-05,WebSearch,People Inc Microsoft AI licensing deal November 2025 pay per use marketplace,[microsoft_apple] People Inc 2025-11-04 (TechCrunch); AP and USA Today Co leads
+S0143,2026-12-05,Digiday,https://digiday.com/media/media-briefing-associated-press-deal-cements-microsofts-quiet-rise-in-ai-licensing,[microsoft_apple] 2025-11-06; AP signed 'last week'; USA Today Co confirmed earlier
+S0144,2026-12-05,Digiday,https://digiday.com/media/qa-nikhil-kolar-vp-microsoft-ai-scales-its-click-to-sign-ai-content-marketplace,[microsoft_apple] seven pilot partners named; European outreach only
+S0145,2026-12-05,WebSearch,Associated Press Microsoft AI content marketplace deal October 2025,[microsoft_apple] Digiday timeline Nov 1 AP; USA Today Co Oct 30
+S0146,2026-12-05,WebSearch,USA TODAY Co third quarter 2025 results Microsoft AI licensing agreement,[microsoft_apple] Gannett Q3 2025 release 2025-10-30 titled with new Microsoft AI licensing deal
+S0147,2026-12-05,WebSearch,Copilot Daily authorized partners ... October 1 2024,"[microsoft_apple] Copilot Daily 2024-10-01: Reuters, Axel Springer, Hearst Magazines, USA Today Network, FT (TechCrunch)"
+S0148,2026-12-05,WebSearch,HarperCollins Microsoft AI training nonfiction books licensing deal,[microsoft_apple] new deal: Bloomberg 2024-11-19 names Microsoft
+S0149,2026-12-05,WebSearch,Axel Springer Microsoft expanded partnership AI Copilot content April 2024 press release,[microsoft_apple] Microsoft newsroom 2024-04-29
+S0150,2026-12-05,WebSearch,Informa Taylor & Francis Microsoft partnership data access agreement May 2024,[microsoft_apple] confirmed May 2024 trading update; THE backlash coverage
+S0151,2026-12-05,WebSearch,Nine Microsoft Copilot deal Sydney Morning Herald AFR July 2026,[microsoft_apple] Microsoft Source Asia 2026-07-03
+S0152,2026-12-05,Microsoft Source Asia,https://news.microsoft.com/source/asia/2026/07/03/nine-microsoft-copilot-agreement/,"[microsoft_apple] 2026-07-03; titles AFR, SMH, The Age, Brisbane Times ('including'); PCM not mentioned"
+S0153,2026-12-05,WebSearch,Microsoft AI licensing deal publisher Copilot 2026 signs agreement news,[microsoft_apple] nothing new
+S0154,2026-12-05,WebSearch,"""joins Microsoft"" ""Publisher Content Marketplace""",[microsoft_apple] People Inc; Business Insider; AP; nothing new
+S0155,2026-12-05,WebSearch,Digiday timeline major deals between publishers and AI companies 2026,[microsoft_apple] no 2026 timeline found; 2025 timeline located
+S0156,2026-12-05,Digiday,https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2025,[microsoft_apple] Microsoft entries: Oct 30 USA Today Co; Nov 1 AP; Nov 4 People Inc; no Apple entries
+S0157,2026-12-05,Talking Biz News,https://talkingbiznews.com/media-news/business-insider-joining-microsoft-content-marketplace/,[microsoft_apple] new deal: Business Insider joins PCM pilot 2025-11-23
+S0158,2026-12-05,WebSearch,Microsoft Copilot content agreement publisher announced 2026 pressgazette OR digiday OR axios,[microsoft_apple] only Nine
+S0159,2026-12-05,WebSearch,Wiley OR Elsevier OR Springer Nature Microsoft AI content licensing agreement Copilot,[microsoft_apple] no confirmed Microsoft deal beyond Taylor & Francis
+S0160,2026-12-05,WebSearch,Microsoft Publisher Content Marketplace expands international publishers UK Europe 2026,[microsoft_apple] no international PCM joiners announced
+S0161,2026-12-05,WebSearch,Apple Siri news publishers partnerships announced November 2026 Associated Press BBC Guardian,[microsoft_apple] Apple announcement 2026-11-30 (MacRumors; Bloomberg; 9to5Mac)
+S0162,2026-12-05,WebSearch,Apple AI training deals news publishers Condé Nast NBC News IAC New York Times December 2023,[microsoft_apple] Dec 2023 NYT report = talks only (out of scope); Aug 2026 WSJ talks report
+S0163,2026-12-05,WebSearch,apple.com newsroom Siri news partners 2026,[microsoft_apple] Apple newsroom post located
+S0164,2026-12-05,MacRumors,https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/,[microsoft_apple] full partner list; links Apple newsroom
+S0165,2026-12-05,Apple Newsroom,https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/,[microsoft_apple] 2026-11-30; 21 named publishers incl. USA TODAY Co. example local titles; 'commercial partnerships'; 'many more'
+S0166,2026-12-05,WebSearch,Apple Shutterstock AI training licensing deal images,[microsoft_apple] new deal: Apple-Shutterstock reported April 2024 (Reuters via 9to5Mac)
+S0167,2026-12-05,WebSearch,Apple Siri AI news partnership publisher joins December 2026,[microsoft_apple] Postmedia own release 2026-12-01; no additional publishers named
+S0168,2026-12-05,Press Gazette tracker,https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/ (part 1),"[openai_anthropic] AP-Anthropic 6 Nov 2026; OpenAI BCCL, Indian Express (23 Sep 2026), Village Media (17 Sep), Folha/UOL (26 May), WaPo, Guardian, Schibsted dates"
+S0169,2026-12-05,Press Gazette tracker,same page offset 100000,"[openai_anthropic] OpenAI older deals with dates: Axios, Future (renewed 3 Dec 2026), Hearst, Condé Nast, Time, Vox, Atlantic, News Corp, Dotdash, FT, Le Monde, Prisa, Axel Springer, AP, Shutterstock; grant programmes (Lenfest, WAN-IFRA, AJP) noted, excluded"
+S0170,2026-12-05,WebSearch,OpenAI content partnership publisher announcement 2026,[openai_anthropic] Future renewal 2026-12-03; leads to Le Figaro (2026-11-18) and LVMH media (2026-11-16)
+S0171,2026-12-05,Tracker (Ahrefs),https://ahrefs.com/blog/openai-publisher-partnerships/,[openai_anthropic] OpenAI partner list with first-party links; no new partners
+S0172,2026-12-05,Tracker (Foundation Inc),https://foundationinc.co/lab/openai-partnerships-list/,"[openai_anthropic] adds GEDI (2024-09-26), Getty Images (2026-06-21), AP election data (May 2026); Indian deals dated 7/8 Sep 2026"
+S0173,2026-12-05,OpenAI newsroom,openai.com/index/grupo-folha-grupo-uol-partnership/,[openai_anthropic] confirmed 2026-05-25
+S0174,2026-12-05,OpenAI newsroom,openai.com/index/axel-springer-partnership/,[openai_anthropic] confirmed 2023-12-13 and titles
+S0175,2026-12-05,OpenAI newsroom,openai.com/index/content-partnership-with-financial-times/,[openai_anthropic] confirmed 2024-04-29
+S0176,2026-12-05,OpenAI newsroom,openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership/,[openai_anthropic] confirmed 2024-05-22 and title list
+S0177,2026-12-05,OpenAI newsroom,openai.com/index/a-content-and-product-partnership-with-vox-media/,[openai_anthropic] confirmed 2024-05-29
+S0178,2026-12-05,OpenAI newsroom,openai.com/index/conde-nast/,[openai_anthropic] confirmed 2024-08-20
+S0179,2026-12-05,OpenAI newsroom,openai.com/index/hearst/,[openai_anthropic] confirmed 2024-10-08; US newspapers and magazines only
+S0180,2026-12-05,OpenAI newsroom,openai.com/index/openai-and-future-partner-on-specialist-content/,[openai_anthropic] confirmed 2024-12-04
+S0181,2026-12-05,OpenAI newsroom,openai.com/index/openai-and-guardian-media-group-launch-content-partnership/,[openai_anthropic] confirmed 2025-02-14
+S0182,2026-12-05,OpenAI newsroom,openai.com/index/partnering-with-axios-expands-openai-work-with-the-news-industry/,"[openai_anthropic] confirmed 2025-01-15; footnote lists Future, GEDI and Reuters as partners (Reuters new, partial)"
+S0183,2026-12-05,OpenAI newsroom,openai.com/global-affairs/the-washington-post-partners-with-openai/,[openai_anthropic] confirmed 2025-04-22
+S0184,2026-12-05,OpenAI newsroom,openai.com/index/openai-and-reddit-partnership/,[openai_anthropic] confirmed 2024-05-16
+S0185,2026-12-05,OpenAI newsroom,openai.com/index/api-partnership-with-stack-overflow/,[openai_anthropic] confirmed 2024-05-06
+S0186,2026-12-05,WebSearch,Shutterstock OpenAI six-year agreement training data July 2023,[openai_anthropic] confirmed 2023-07-11 (investor.shutterstock.com)
+S0187,2026-12-05,WebSearch,OpenAI Le Monde Prisa Media partnership March 13 2024,[openai_anthropic] confirmed 2024-03-13 (openai.com)
+S0188,2026-12-05,WebSearch,Dotdash Meredith OpenAI partnership May 7 2024 press release,[openai_anthropic] confirmed 2024-05-07 (PR Newswire)
+S0189,2026-12-05,WebSearch,The Atlantic OpenAI May 29 2024; TIME OpenAI June 27 2024,[openai_anthropic] confirmed both (openai.com; time.com)
+S0190,2026-12-05,WebSearch,Schibsted Media OpenAI partnership February 2025,[openai_anthropic] OpenAI 2025-02-10 vs Digiday 2025-02-12
+S0191,2026-12-05,OpenAI newsroom,openai.com/index/openai-partners-with-schibsted-media-group,[openai_anthropic] confirmed 2025-02-10 and four titles
+S0192,2026-12-05,WebSearch,OpenAI Times of India Bennett Coleman partnership September 2026,[openai_anthropic] BCCL 2026-09-07 (medianews4u)
+S0193,2026-12-05,WebSearch,OpenAI Indian Express Group partnership 2026,[openai_anthropic] Indian Express 2026-09-08 (medianews4u)
+S0194,2026-12-05,WebSearch,Village Media OpenAI partnership Open Door,[openai_anthropic] Axios 2026-09-15
+S0195,2026-12-05,WebSearch,Getty Images OpenAI licensing agreement ChatGPT 2026,[openai_anthropic] new: Getty-OpenAI display deal 2026-06-21
+S0196,2026-12-05,WebSearch,Associated Press OpenAI election results ChatGPT 2026,[openai_anthropic] new: AP election data to OpenAI
+S0197,2026-12-05,WebSearch,Le Figaro OpenAI accord partenariat ChatGPT,[openai_anthropic] new: Groupe Figaro 2026-11-18
+S0198,2026-12-05,WebSearch,Les Echos Le Parisien LVMH OpenAI accord 2026,[openai_anthropic] new: LVMH media division 2026-11-16
+S0199,2026-12-05,OpenAI newsroom,openai.com/index/lvmh-media-division-partnership/,[openai_anthropic] confirmed 2026-11-16; 17 brands
+S0200,2026-12-05,OpenAI newsroom,openai.com/index/le-groupe-figaro-and-openai-announce-partnership/,[openai_anthropic] confirmed 2026-11-18; titles not listed
+S0201,2026-12-05,Editor & Publisher,editorandpublisher.com/stories/ap-adds-openai-as-elections-customer,[openai_anthropic] confirmed 2026-05-28
+S0202,2026-12-05,Getty newsroom,newsroom.gettyimages.com getty-images-announces-display-partnership-with-openai,[openai_anthropic] confirmed 2026-06-21
+S0203,2026-12-05,Digiday,a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2025,[openai_anthropic] 2025 OpenAI deals only; no Anthropic deals; nothing new
+S0204,2026-12-05,WebSearch,Reuters OpenAI content partnership ChatGPT news,[openai_anthropic] no Reuters-OpenAI announcement found
+S0205,2026-12-05,WebSearch,GEDI OpenAI partnership La Repubblica La Stampa,[openai_anthropic] GEDI 2024-09-26 confirmed; Garante warning
+S0206,2026-12-05,OpenAI newsroom,openai.com/index/gedi,[openai_anthropic] confirmed 2024-09-26
+S0207,2026-12-05,Daily AI Brief,dailyaibrief.com OpenAI Future renew,[openai_anthropic] Future renewal 2026-12-03 details; points to futureplc.com release
+S0208,2026-12-05,WebSearch,OpenAI new publisher partnership ChatGPT 2025,[openai_anthropic] nothing new
+S0209,2026-12-05,WebSearch,OpenAI partnership newspaper Japan/Korea/Germany/Australia 2026,[openai_anthropic] nothing new
+S0210,2026-12-05,WebSearch,exchange4media OpenAI India publisher pipeline,"[openai_anthropic] two more Indian deals 'in the works', unnamed; rumour, not recorded"
+S0211,2026-12-05,WebSearch,OpenAI academic or financial data publisher connectors,[openai_anthropic] leads to ChatGPT for Financial Services (2026-09-10) and Morningstar plugin
+S0212,2026-12-05,WebSearch,Axel Springer OpenAI expanded partnership 2025 OR 2026,[openai_anthropic] no expansion found
+S0213,2026-12-05,OpenAI newsroom,openai.com/index/introducing-chatgpt-financial-services/,"[openai_anthropic] new data rows: S&P Global, PitchBook, Crunchbase, Daloopa, Fiscal.ai, Factiva, Moody's, MSCI, FactSet, Preqin; LSEG News noted"
+S0214,2026-12-05,OpenAI site,openai.com/business/plugins/morningstar/,[openai_anthropic] Morningstar connector (undated)
+S0215,2026-12-05,WebSearch,LSEG OpenAI ChatGPT data partnership announcement,[openai_anthropic] new: LSEG-OpenAI 2025-12-03
+S0216,2026-12-05,WebSearch,OpenAI content partnership Mediahuis/Ringier/Bonnier/Burda/RCS/Clarin/Nikkei/Yomiuri,[openai_anthropic] nothing found
+S0217,2026-12-05,WebSearch,Anthropic Claude publisher partnership news content license 2026,[openai_anthropic] AP-Anthropic only; dates 4-6 Nov 2026
+S0218,2026-12-05,Adweek,adweek.com/media/anthropic-licensing-deal-ap-election/,[openai_anthropic] parties and scope confirmed; date not shown on page
+S0219,2026-12-05,The Decoder,the-decoder.com/anthropic-reverses-course-and-pays-for-news-content-for-the-first-time/,[openai_anthropic] dated 2026-11-05; unconfirmed by parties
+S0220,2026-12-05,WebSearch,Anthropic Claude for Financial Services data partners July 2025,[openai_anthropic] leads to Anthropic post; S&P release; later Moody's and others
+S0221,2026-12-05,Anthropic newsroom,anthropic.com/news/claude-for-financial-services,"[openai_anthropic] 2025-07-15 partners: FactSet, Morningstar, PitchBook, Daloopa, S&P (non-publishers excluded)"
+S0222,2026-12-05,WebSearch,Anthropic advancing Claude for financial services connectors October 2025,[openai_anthropic] leads to Anthropic post
+S0223,2026-12-05,LSEG newsroom,lseg.com lseg-announces-collaboration-with-anthropic,[openai_anthropic] confirmed 2025-10-27
+S0224,2026-12-05,Wiley newsroom,Wiley-Partners-with-Anthropic press release,[openai_anthropic] confirmed 2025-07-09 pilot
+S0225,2026-12-05,S&P Global newsroom,press.spglobal.com 2025-07-15 Anthropic,[openai_anthropic] confirmed 2025-07-15
+S0226,2026-12-05,Anthropic newsroom,anthropic.com/news/advancing-claude-for-financial-services,"[openai_anthropic] 2025-10-27: LSEG, Moody's, MT Newswires, Aiera, Third Bridge (Chronograph, Egnyte excluded)"
+S0227,2026-12-05,WebSearch,Anthropic new data partners 2026 D&B Verisk Experian IBISWorld,[openai_anthropic] May 2026 expansion
+S0228,2026-12-05,Fortune,fortune.com/2026/05/05/anthropic-wall-street-financial-services-agents-jamie-dimon/,"[openai_anthropic] 2026-05-05 connectors incl. Experian, GLG (not in Anthropic post)"
+S0229,2026-12-05,Anthropic newsroom,anthropic.com/news/finance-agents,"[openai_anthropic] 2026-05-05: D&B, Fiscal AI, FMP, Guidepoint, IBISWorld, Third Bridge, Verisk; Moody's app; MSCI as existing"
+S0230,2026-12-05,WebSearch,Anthropic academic publisher Springer Nature Elsevier T&F OUP CUP,[openai_anthropic] Wiley; Springer Nature AdisInsight (2026-05-07); McGraw Hill; no Elsevier/T&F/OUP/CUP
+S0231,2026-12-05,WebSearch,Anthropic life sciences/healthcare connectors publisher content,[openai_anthropic] Wiley Scholar Gateway only publisher; no UpToDate/Elsevier
+S0232,2026-12-05,WebSearch,McGraw Hill Anthropic Claude for Teachers,[openai_anthropic] new: McGraw Hill 2026-11-05
+S0233,2026-12-05,WebSearch,Springer Nature AdisInsight Claude MCP,[openai_anthropic] new: Springer Nature 2026-05-07
+S0234,2026-12-05,WebSearch,Anthropic Claude connector Dow Jones Factiva/Reuters/Bloomberg/FT,[openai_anthropic] none; MT Newswires found
+S0235,2026-12-05,MT Newswires,mtnewswires.com integrates with Anthropic's Claude,[openai_anthropic] confirmed 2025-10-27
+S0236,2026-12-05,WebSearch,Claude connector Thomson Reuters Westlaw/LexisNexis/Wolters Kluwer,[openai_anthropic] new: Thomson Reuters 2026-05-12; no LexisNexis/WK
+S0237,2026-12-05,LawNext,lawnext.com Anthropic legal connectors 2026-05,[openai_anthropic] other legal connectors are startups/software; only TR recorded
+S0238,2026-12-05,Anthropic newsroom,anthropic.com/news/claude-for-teachers,"[openai_anthropic] 2026-07-14: OpenSciEd, Illustrative Mathematics (Learning Commons excluded)"
+S0239,2026-12-05,Anthropic newsroom,anthropic.com/news/claude-for-life-sciences,[openai_anthropic] 2025-10-20 Wiley Scholar Gateway connector (noted on Wiley row)
+S0240,2026-12-05,WebFetch,https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/ (part 1),[perplexity_prorata_other] Full deal list Nov 2026 back to Feb 2025 incl. Snowflake; Bria; Synthesia; Yahoo-ILC; Apple 21 publishers
+S0241,2026-12-05,WebFetch,https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/ (offset 100000),[perplexity_prorata_other] Deals Feb 2025 back to Jul 2023 with exact dates; Perplexity Dec 2024 batch; ProRata Aug/Nov 2024; AFP-Mistral 2025-01-16
+S0242,2026-12-05,WebSearch,Perplexity Publishers Program new partners joined,[perplexity_prorata_other] Dec 2024 expansion list; LLM Pulse summary
+S0243,2026-12-05,WebFetch,https://llmpulse.ai/blog/perplexity-publishers-program/,[perplexity_prorata_other] Partner list for Publishers' Program and Comet Plus (secondary)
+S0244,2026-12-05,WebFetch,https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program,[perplexity_prorata_other] First-party: 2024-07-30; 6 launch partners
+S0245,2026-12-05,WebFetch,https://www.perplexity.ai/hub/blog/perplexity-expands-publisher-program-with-15-new-media-partners,[perplexity_prorata_other] First-party: 2024-12-05; 15 partners
+S0246,2026-12-05,WebSearch,Perplexity Comet Plus publishers partners launch revenue share 80%,[perplexity_prorata_other] Comet Plus Aug 2025 announcement; launch partners
+S0247,2026-12-05,WebFetch,https://pressgazette.co.uk/news/perplexity-launches-ai-subscription-revenue-share-scheme-for-publishers/,[perplexity_prorata_other] 2025-10-02; 7 Comet Plus launch partners
+S0248,2026-12-05,WebSearch,Perplexity Comet Plus adds publishers 2026,[perplexity_prorata_other] No confirmed 2026 additions; CNN dispute flagged
+S0249,2026-12-05,WebSearch,CNN Perplexity lawsuit Comet Plus never agreed partner,[perplexity_prorata_other] CNN sued 2026-05-28; says Comet Plus arrangement never finalised; withdrew Nov 2025
+S0250,2026-12-05,WebSearch,Perplexity partnership publisher content agreement 2025 Bertelsmann OR Wiley OR Statista OR Crunchbase,[perplexity_prorata_other] Wiley-Perplexity 2025-05-08 confirmed
+S0251,2026-12-05,WebSearch,Perplexity Gannett USA Today content licensing deal July 2025,[perplexity_prorata_other] Business Wire 2025-07-30 confirmed
+S0252,2026-12-05,WebSearch,Perplexity Getty Images licensing agreement October 31 2025,[perplexity_prorata_other] Getty newsroom 2025-10-31 confirmed
+S0253,2026-12-05,WebSearch,Le Monde Perplexity partenariat accord mai 2025,[perplexity_prorata_other] 2025-05-14 confirmed (Reuters; CB News)
+S0254,2026-12-05,WebSearch,"""Perplexity"" ""publisher program"" joins newspaper 2025 OR 2026",[perplexity_prorata_other] No further named joiners
+S0255,2026-12-05,WebSearch,Perplexity signs content partnership with newspaper India OR Japan OR Korea OR Germany OR Brazil 2025 2026,[perplexity_prorata_other] Nothing new
+S0256,2026-12-05,WebSearch,"""Perplexity"" partners data provider integration Crunchbase OR FactSet OR Statista OR PitchBook OR Morningstar",[perplexity_prorata_other] Statista 2025-05-21; PitchBook 2025-07-22; Crunchbase/FactSet 2024-10
+S0257,2026-12-05,WebFetch,https://perplexity.ai/hub/blog/computer-connects-to-20-new-licensed-finance-data-sources,[perplexity_prorata_other] 2026-08-25; 23 licensed data sources
+S0258,2026-12-05,WebFetch,https://perplexity.ai/help-center/en/articles/12870803-premium-data-sources,[perplexity_prorata_other] 31 premium sources; no dates
+S0259,2026-12-05,WebSearch,Perplexity Enterprise Pro first channel partners Crunchbase FactSet October 2024,[perplexity_prorata_other] 2024-10-17 date
+S0260,2026-12-05,WebSearch,Perplexity S&P Global OR LSEG OR Morningstar OR CB Insights OR Daloopa partnership,[perplexity_prorata_other] CB Insights 2026-03-26; Daloopa; Morningstar
+S0261,2026-12-05,WebFetch,Morningstar newsroom Perplexity release,[perplexity_prorata_other] 2026-05-08
+S0262,2026-12-05,WebFetch,https://ffnews.com/newsarticle/daloopa-integrates-with-perplexity-...,[perplexity_prorata_other] 2026-05-05
+S0263,2026-12-05,WebSearch,ProRata Gist publishers partners list announcement,[perplexity_prorata_other] June 2025 500+ release; later additions
+S0264,2026-12-05,WebFetch,https://finance.yahoo.com/news/prorata-ai-signs-partnerships-more-140000434.html,[perplexity_prorata_other] ProRata 2025-06-06 release; ~25 named partners
+S0265,2026-12-05,WebFetch,https://digiday.com/media/boston-globe-future-vox-media-join-proratas-generative-ai-licensing-model/,[perplexity_prorata_other] 2025-06-06; 11 joiners
+S0266,2026-12-05,WebSearch,ProRata.ai Gist new publisher partners December 2024 launch McClatchy MIT Technology Review,[perplexity_prorata_other] Gist Answers Sept 2025; DPCMO Dec 2025
+S0267,2026-12-05,WebFetch,https://pressgazette.co.uk/publishers/digital-journalism/prorata-publishers-ai-start-up-news-widget-answers/,[perplexity_prorata_other] Background; no new dated deals
+S0268,2026-12-05,WebSearch,ProRata Gist Answers launch September 2025 early access publishers named,[perplexity_prorata_other] No named early-access partners
+S0269,2026-12-05,WebFetch,https://www.silicon.co.uk/press-release/prorata-announces-gist-ai-new-ai-search-engine-...,[perplexity_prorata_other] ProRata 2024-12-09 release; 22 new + 7 existing partners
+S0270,2026-12-05,WebFetch,https://cherryroad.com/prorata-closes-40-million-series-b-...,[perplexity_prorata_other] No partner names
+S0271,2026-12-05,WebSearch,ProRata McClatchy MIT Technology Review News/Media Alliance March 2025,[perplexity_prorata_other] NMA-ProRata 2025-03-26; McClatchy and MIT TR named as existing partners
+S0272,2026-12-05,WebSearch,ProRata Gist partnership European publisher 2026,[perplexity_prorata_other] DPCMO; FIPP; June 2026 five-publisher rollout
+S0273,2026-12-05,WebFetch,https://ppa.co.uk/ai-firm-prorata-strikes-licensing-agreement-with-publishers,[perplexity_prorata_other] DPCMO coverage 2025-12-16
+S0274,2026-12-05,WebFetch,https://www.fipp.com/news/fipp-announces-a-trio-of-ai-related-actions-for-its-members/,[perplexity_prorata_other] FIPP-ProRata 2026-02-25
+S0275,2026-12-05,WebFetch,https://www.prnewswire.com/news-releases/prorata-partners-with-danish-publishers-group-dpcmo-...,[perplexity_prorata_other] DPCMO 2025-12-10
+S0276,2026-12-05,WebSearch,ProRata launch August 2024 Financial Times Axel Springer Atlantic Fortune Universal Music Bill Gross,[perplexity_prorata_other] Launch 2024-08-06 confirmed
+S0277,2026-12-05,WebSearch,ProRata DMG Media Guardian Sky News Prospect November 2024 deal,[perplexity_prorata_other] 2024-11-20/21; Business Wire names Reach; Mediahuis; Mumsnet; HELLO!; Exponential View
+S0278,2026-12-05,WebFetch,https://pressgazette.co.uk/platforms/prorata-ai-dmg-media-guardian-sky-news/,[perplexity_prorata_other] 2024-11-21; Telegraph only in caption
+S0279,2026-12-05,WebFetch,https://www.uktech.news/ai/daily-mail-owner-acquires-stake-...,[perplexity_prorata_other] 2024-11-20; Time named as existing partner
+S0280,2026-12-05,WebSearch,TIME magazine ProRata.ai agreement announced,[perplexity_prorata_other] Time in Aug 2024 Axios list
+S0281,2026-12-05,WebFetch,https://pressgazette.co.uk/news/prorata-ai-publisher-deals-financial-times-axel-springer-fortune-atlantic/,[perplexity_prorata_other] 2024-08-07; 4 partners
+S0282,2026-12-05,WebSearch,"""Gist Answers"" publisher launches OR deploys OR partners 2026",[perplexity_prorata_other] Newstex 2026-07-21; five publishers 2026-06-22
+S0283,2026-12-05,WebFetch,https://gist.ai/facts/prorata-ai,[perplexity_prorata_other] Only 4 named partners; >1000 partners claimed
+S0284,2026-12-05,WebSearch,Mistral AI accord éditeur presse contenu Le Chat partenariat média 2025 2026,[perplexity_prorata_other] Only AFP deal found
+S0285,2026-12-05,WebSearch,Mistral AI signs content deal with publisher news agency (not AFP),[perplexity_prorata_other] Only AFP; TechCrunch 2025-01-16
+S0286,2026-12-05,WebFetch,https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2025/,[perplexity_prorata_other] 2025 timeline incl. Microsoft PCM USA Today 2025-10-30 and AP 2025-11-01
+S0287,2026-12-05,WebSearch,Digiday timeline major deals between publishers and AI companies 2024 OR 2026,[perplexity_prorata_other] Found 2024 and 2025 timelines; no 2026 timeline
+S0288,2026-12-05,WebFetch,https://digiday.com/media/2024-in-review-a-timeline-of-the-major-deals-between-publishers-and-ai-companies/,[perplexity_prorata_other] 2024 timeline; Lee-ProRata 2024-12-09
+S0289,2026-12-05,WebSearch,Tow Center AI deals tracker publishers platforms CJR,[perplexity_prorata_other] Tracker URL found
+S0290,2026-12-05,WebFetch,https://cjr.org/tow_center/who-wins-who-sues-who-pays-the-price-tow-ai-deals-tracker-...,[perplexity_prorata_other] Article; tracker URL tow.cjr.org; few named deals
+S0291,2026-12-05,WebSearch,Wikipedia list of AI content licensing deals news publishers,[perplexity_prorata_other] No Wikipedia list exists
+S0292,2026-12-05,WebSearch,Snowflake Cortex Knowledge Extensions publishers AP USA Today Washington Post,[perplexity_prorata_other] 17 publishers; Digiday
+S0293,2026-12-05,WebFetch,Snowflake investor release 2025-06-03,[perplexity_prorata_other] AP; USA Today; CB Insights; Packt; Stack Overflow
+S0294,2026-12-05,WebFetch,https://digiday.com/media/publishers-quietly-cut-six-figure-deals-via-snowflakes-ai-licensing-platform/,[perplexity_prorata_other] WaPo; People Inc among 17; undated
+S0295,2026-12-05,WebSearch,Yahoo Scout Internet Licensing Collective first licensee,[perplexity_prorata_other] ILC-Yahoo 2026-11-12
+S0296,2026-12-05,WebSearch,Bria AI News/Media Alliance licensing agreement March 2026,[perplexity_prorata_other] NMA-Bria 2026-03-24
+S0297,2026-12-05,WebSearch,Particle news app AI publisher partnership,[perplexity_prorata_other] Reuters; AFP; Fortune; Getty; TheStreet; Time; Observer 2025-10
+S0298,2026-12-05,WebFetch,https://techcrunch.com/2024/11/12/particle-launches-an-ai-news-app-...,[perplexity_prorata_other] 2024-11-12; Reuters/AFP/Fortune
+S0299,2026-12-05,WebFetch,https://pressgazette.co.uk/news/the-observer-signs-deal-to-appear-on-ai-news-platform-particle/,[perplexity_prorata_other] 2025-10-23; Atlantic and LAT existing partners
+S0300,2026-12-05,WebSearch,Particle AI news app partnership The Atlantic OR Hearst OR Newsweek OR LA Times OR AP,[perplexity_prorata_other] Atlantic and LAT confirmed; no dates
+S0301,2026-12-05,WebSearch,You.com publisher content licensing deal news AI search,[perplexity_prorata_other] You.com-dpa 2024-10-17 only
+S0302,2026-12-05,WebFetch,https://you.com/resources/you-com-partners-with-german-press-agency-dpa-...,[perplexity_prorata_other] 2024-10-17; mainly tech partnership
+S0303,2026-12-05,WebSearch,Cohere OR xAI OR Aleph Alpha signs news publisher content licensing deal,[perplexity_prorata_other] None found (only Cohere-Aleph Alpha merger)
+S0304,2026-12-05,WebSearch,xAI Grok content deal news publisher OR Grokipedia licensing agreement 2026,[perplexity_prorata_other] None found
+S0305,2026-12-05,WebSearch,ElevenLabs publisher partnership license content audio,[perplexity_prorata_other] Only tool/tech deals (out of scope) and music licences
+S0306,2026-12-05,WebSearch,Naver HyperCLOVA X news publishers AI learning compensation agreement,[perplexity_prorata_other] No deal; lawsuits/complaints only
+S0307,2026-12-05,WebSearch,Upstage OR Kakao OR LG AI Research news data contract Korean newspapers,[perplexity_prorata_other] No deal; Upstage-Daum acquisition only (out of scope)
+S0308,2026-12-05,WebSearch,Yandex OR Baidu OR DeepSeek OR Alibaba Qwen news agency content cooperation agreement,[perplexity_prorata_other] None found
+S0309,2026-12-05,WebSearch,Japanese newspaper signs AI content licensing agreement,[perplexity_prorata_other] Found iid.jp Media Innovation Database tracker
+S0310,2026-12-05,WebFetch,http://database5.media.iid.jp/ai-license/all (3 parts),[perplexity_prorata_other] Large tracker: KDDI Buffmee; SoftBank-Kyodo; Moonshot-Caixin; Wikimedia; Particle; Bria; OpenEvidence; Meta 2026-03-13 European deals; Alexa+ etc.
+S0311,2026-12-05,WebSearch,KDDI Buffmee 朝日新聞 共同通信 産経 コンテンツ 提携,[perplexity_prorata_other] Buffmee launch 2026-07-28 with ~30 publishers confirmed
+S0312,2026-12-05,WebFetch,https://k-tai.watch.impress.co.jp/docs/news/2128643.html,[perplexity_prorata_other] Launch report; 3 panelist publishers
+S0313,2026-12-05,WebFetch,https://www.itmedia.co.jp/mobile/articles/2607/28/news070.html,[perplexity_prorata_other] No partner list
+S0314,2026-12-05,WebSearch,ソフトバンク 共同通信 生成AI 記事 学習 契約 2025年5月,[perplexity_prorata_other] SoftBank-Kyodo 2025-05-23 confirmed
+S0315,2026-12-05,WebSearch,Wikimedia Enterprise new partners Mistral Perplexity Amazon Meta Microsoft January 2026,[perplexity_prorata_other] 2026-01-15 announcement confirmed
+S0316,2026-12-05,WebSearch,Caixin Moonshot Kimi partnership news content May 2025,[perplexity_prorata_other] Caixin-Moonshot confirmed
+S0317,2026-12-05,WebFetch,https://www.caixinglobal.com/2025-05-06/caixin-media-partners-with-moonshot-ai-...,[perplexity_prorata_other] 2025-05-06
+S0318,2026-12-05,WebFetch,https://www.trovereport.com/p/deals (3 parts),[perplexity_prorata_other] Tracker Aug-Nov 2026: LVMH-OpenAI; LSEG-OpenAI; D&B/Canary-Perplexity; Reuters-Snowflake; KPA; AIP-Elsevier
+S0319,2026-12-05,WebSearch,Alexa+ news partners Time Vox Media Associated Press Condé Nast February 2025,"[second_pass] Vox Media, Time confirmed as Alexa+ partners"
+S0320,2026-12-05,WebSearch,Condé Nast Hearst Amazon Rufus licensing deal July 2025,[second_pass] Rufus licence 2025-07-10 confirmed
+S0321,2026-12-05,WebSearch,Wikipedia 25 Wikimedia Enterprise partners Amazon Meta Microsoft Mistral Perplexity January 2026,[second_pass] Amazon/Meta announced 2026-01-15
+S0322,2026-12-05,WebSearch,LSEG Anthropic collaboration Claude financial data October 2025,[second_pass] LSEG-Anthropic 2025-10-27 confirmed
+S0323,2026-12-05,WebSearch,OpenSciEd Claude for Teachers Anthropic,[second_pass] OpenSciEd in Claude for Teachers 2026-07-14
+S0324,2026-12-05,WebSearch,Apple Siri news partners Guardian Postmedia November 2026,[second_pass] Guardian and Postmedia named 2026-11-30
+S0325,2026-12-05,WebSearch,Google AAP content licensing deal Gemini August 2025,[second_pass] AAP-Google 2025-08-18
+S0326,2026-12-05,WebSearch,Reach plc Google News AI partnership October 2026,[second_pass] Reach-Google Oct 2026 two-year term
+S0327,2026-12-05,WebSearch,CNN Google AI deal News AI pilot October 2026,[second_pass] CNN-Google 2026-10-15
+S0328,2026-12-05,WebSearch,オレンジページ KDDI Buffmee コンテンツ,[second_pass] Orange Page Buffmee 2026-07-28
+S0329,2026-12-05,WebSearch,Copilot Daily news partners Axel Springer Reuters FT October 2024 paying publishers,[second_pass] Axel Springer Copilot Daily Oct 2024
+S0330,2026-12-05,WebFetch,https://openai.com/index/introducing-chatgpt-financial-services/,[second_pass] Preqin and S&P mentions 2026-09-10
+S0331,2026-12-05,WebFetch,https://openai.com/business/plugins/morningstar/,[second_pass] Morningstar plugin; no date
+S0332,2026-12-05,WebFetch,https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media/,[second_pass] 2024-03-13; only Le Monde named
+S0333,2026-12-05,WebFetch,https://www.prnewswire.com/news-releases/dotdash-meredith-announces-strategic-partnership-with-openai-bringing-iconic-brands-and-trusted-content-to-chatgpt-302138231.html,[second_pass] 2024-05-07 licensing deal
+S0334,2026-12-05,WebFetch,https://openai.com/index/a-content-and-product-partnership-with-vox-media/,[second_pass] 2024-05-29 brands named
+S0335,2026-12-05,WebFetch,https://www.texastribune.org/about/,[second_pass] Austin Current and Waco Bridge launched 2025 as local newsrooms
+S0336,2026-12-05,WebFetch,https://www.francemediasmonde.com/,[second_pass] FMM brands incl ZOA ENTR InfoMigrants Mondoblog MCD
+S0337,2026-12-05,WebFetch,https://www.perplexity.ai/hub/blog/meet-our-first-channel-partners-data-integrators,[second_pass] FactSet 2024-10-17
+S0338,2026-12-05,WebFetch,https://perplexity.ai/hub/blog/computer-connects-to-20-new-licensed-finance-data-sources,[second_pass] Zacks 2026-08-25
+S0339,2026-12-05,WebFetch,https://enterprise.wikimedia.com/blog/wikipedia-25-enterprise-partners/,[second_pass] 2026-01-15 Amazon Meta first named; Pleias existing
+S0340,2026-12-05,WebFetch,https://enterprise.wikimedia.com/blog/category/announcements/,[second_pass] Pleias post 2025-02-18
+S0341,2026-12-05,WebFetch,https://www.lseg.com/en/media-centre/press-releases/2025/lseg-announces-collaboration-with-anthropic,[second_pass] 2025-10-27 confirmed
+S0342,2026-12-05,WebFetch,https://www.openevidence.com/announcements/openevidence-and-nejm,[second_pass] NEJM agreement 2025-02-19
+S0343,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/OpenEvidence,[second_pass] NEJM listed as licensing partner
+S0344,2026-12-05,WebFetch,https://techcrunch.com/2024/11/12/particle-launches-an-ai-news-app-to-help-publishers-instead-of-just-stealing-their-work,[second_pass] AFP partner 2024-11-12
+S0345,2026-12-05,WebFetch,https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program,[second_pass] Texas Tribune launch partner 2024-07-30
+S0346,2026-12-05,WebFetch,https://finance.yahoo.com/news/prorata-ai-signs-partnerships-more-140000434.html,"[second_pass] Newsday, PRISA, Vox Media 2025-06-06"
+S0347,2026-12-05,WebFetch,https://www.silicon.co.uk/press-release/prorata-announces-gist-ai-new-ai-search-engine-based-entirely-on-high-quality-licensed-content,"[second_pass] Roll Call, Healthline 2024-12-09"
+S0348,2026-12-05,WebFetch,https://prospectmagazine.co.uk/press-room/68608/prospect-partners-with-prorata.ai-to-protect-and-reward-quality-journalism,[second_pass] Prospect-ProRata 2024-11-20
+S0349,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/W_Radio_(Mexico),[second_pass] owned by Radiopolis
+S0350,2026-12-05,WebFetch,https://es.wikipedia.org/wiki/Radiópolis,[second_pass] PRISA 50% of Radiopolis
+S0351,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/Roll_Call,[second_pass] FiscalNote owner
+S0352,2026-12-05,WebFetch,https://www.healthline.com/about,[second_pass] Healthline part of RVO Health
+S0353,2026-12-05,WebFetch,https://next.ink/228053/resultats-par-ia-qwant-teste-un-partage-de-revenus-avec-des-editeurs-de-presse/,[second_pass] FMM among Qwant partners 10 March
+S0354,2026-12-05,WebFetch,https://investors.snowflake.com/news/news-details/2025/Snowflake-Marketplace-Adds-Agentic-Products-and-AI-Ready-Data-from-Leading-News-Research-and-Market-Data-Providers/default.aspx,[second_pass] Stack Overflow 2025-06-03
+S0355,2026-12-05,WebFetch,https://digiday.com/media/publishers-quietly-cut-six-figure-deals-via-snowflakes-ai-licensing-platform/,[second_pass] People Inc among 17; article 2026-05-29
+S0356,2026-12-05,WebFetch,http://database5.media.iid.jp/ai-license/all,"[second_pass] Orange Page, Reach/Prospect ProRata 2024-11-20 entries"
+S0357,2026-12-05,WebFetch,https://www.orangepage.co.jp/news/7292,[second_pass] Orange Page release 2026-07-28
+S0358,2026-12-05,WebFetch,https://www.macworld.com/article/3302387/apple-partners-with-news-organizations-to-boost-siri-ai.html,[second_pass] Siri partner list 2026-11-30
+S0359,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/Postmedia_Network,[second_pass] 12 Postmedia dailies confirmed
+S0360,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/CNN,[second_pass] infobox owner Skydance
+S0361,2026-12-05,WebFetch,https://en.wikipedia.org/wiki/Dotdash_Meredith,[second_pass] Feedfeed acquired 2025-10-01; Liquor/Serious Eats/Simply Recipes owned
+S0362,2026-12-05,WebFetch,https://www.270media.com/,[sites_part1] 3 brands listed: Marin Magazine; Local Getaways; SPACES
+S0363,2026-12-05,WebFetch,https://www.bostonglobemedia.com/,[sites_part1] brands page: bostonglobe.com; boston.com; statnews.com; bostonmagazine.com; B-Side (beehiiv); InstaTrac
+S0364,2026-12-05,WebFetch,https://270media.com/local-getaways/,[sites_part1] localgetaways.com
+S0365,2026-12-05,WebFetch,https://www.buzzfeed.com/about,[sites_part1] brands named (HuffPost; Tasty) without domains
+S0366,2026-12-05,WebSearch,Blavity Inc brands Travel Noire 21Ninety Shadow and Act AfroTech,[sites_part1] secondary sources only; brand names
+S0367,2026-12-05,WebFetch,https://www.cherryroadmedia.com/,[sites_part1] redirects to unrelated parked domain (roguefishmedia.com)
+S0368,2026-12-05,WebFetch,https://www.roguefishmedia.com/,[sites_part1] parked domain sale page; not CherryRoad
+S0369,2026-12-05,WebFetch,https://www.buzzfeed.com/,[sites_part1] footer: tasty.co; huffpost.com
+S0370,2026-12-05,WebSearch,Cherry Road Media newspapers list 2025,[sites_part1] pointed to cherryroad-media.com publications pages
+S0371,2026-12-05,WebSearch,dmg media brands Daily Mail Metro i New Scientist portfolio site,[sites_part1] secondary (Press Gazette): 2026 restructure; Metro/i/New Scientist in Harmsworth Media (DMGT)
+S0372,2026-12-05,WebFetch,https://cherryroad-media.com/,[sites_part1] no title list; links to /newspapers/
+S0373,2026-12-05,WebFetch,https://cherryroad-media.com/newspapers/,[sites_part1] full list of ~107 newspapers with domains
+S0374,2026-12-05,WebSearch,Canary Data Perplexity investment research datasets MCP,[sites_part1] secondary; product context
+S0375,2026-12-05,WebSearch,site:condenast.com brands Vogue Wired GQ The New Yorker Vanity Fair Bon Appetit list,[sites_part1] secondary only (Nieman Lab; Wikipedia); US brand names
+S0376,2026-12-05,WebSearch,site:axelspringer.com brands BILD WELT POLITICO Business Insider,[sites_part1] secondary only; flagship brand names
+S0377,2026-12-05,WebFetch,https://blavity.com/,[sites_part1] Blavity Brands menu: homeandtexture.com; afrotech.com; travelnoire.com; talentinfusion.io; 21Ninety at blavity.com/women
+S0378,2026-12-05,WebFetch,https://about.abc.net.au/,[sites_part1] redirect to abc.net.au/about
+S0379,2026-12-05,WebFetch,https://www.adweek.com/,[sites_part1] footer: adweek.com properties only
+S0380,2026-12-05,WebFetch,https://www.alamy.com/,[sites_part1] own site; footer Alamy Ltd; Part of The PA
+S0381,2026-12-05,WebFetch,https://www.abc.net.au/about,[sites_part1] abc.net.au is ABC content domain
+S0382,2026-12-05,WebFetch,https://jamanetwork.com/,[sites_part1] Home of JAMA; © American Medical Association
+S0383,2026-12-05,WebFetch,https://www.antaranews.com/,[sites_part1] ANTARA News own site
+S0384,2026-12-05,WebFetch,https://www.aap.com.au/,[sites_part1] AAP own site
+S0385,2026-12-05,WebFetch,https://wordpress.com/about/,[sites_part1] © Automattic Inc.
+S0386,2026-12-05,WebFetch,https://www.caixinglobal.com/,[sites_part1] Caixin Global home page
+S0387,2026-12-05,WebFetch,https://www.caixin.com/,[sites_part1] Caixin own site; footer lists caixinglobal.com
+S0388,2026-12-05,WebFetch,https://www.canary-data.com/,[sites_part1] redirect to canarydata.ai
+S0389,2026-12-05,WebFetch,https://www.cbnews.jp/,[sites_part1] operator CB Healthcare
+S0390,2026-12-05,WebFetch,https://canarydata.ai/,[sites_part1] Canary own site; app at app.canary-data.com
+S0391,2026-12-05,WebFetch,https://mamari.jp/,[sites_part1] © Connehito Inc.
+S0392,2026-12-05,WebFetch,https://www.crunchbase.com/,[sites_part1] © Crunchbase Inc.
+S0393,2026-12-05,WebFetch,https://daloopa.com/,[sites_part1] © Daloopa
+S0394,2026-12-05,WebFetch,https://diamond.jp/,[sites_part1] © DIAMOND INC.
+S0395,2026-12-05,WebFetch,https://www.dpa.com/en,[sites_part1] © dpa GmbH
+S0396,2026-12-05,WebFetch,https://www.futureplc.com/brands/,[sites_part2] ~53 brands with domains
+S0397,2026-12-05,WebFetch,https://www.francemediasmonde.com/,[sites_part2] group media list with domains
+S0398,2026-12-05,WebFetch,https://www.envato.com/about/,[sites_part2] redirect to elements.envato.com/about
+S0399,2026-12-05,WebFetch,https://fortune.com/,[sites_part2] footer: no sister brand sites
+S0400,2026-12-05,WebFetch,https://www.gearpatrol.com/about/,[sites_part2] Gear Patrol + DPReview
+S0401,2026-12-05,WebFetch,https://elements.envato.com/about,[sites_part2] Envato product domains
+S0402,2026-12-05,WebFetch,https://www.entrepreneur.com/,[sites_part2] footer: sister sections and editions all on entrepreneur.com
+S0403,2026-12-05,WebFetch,https://www.exponentialview.co/about,[sites_part2] single title; EPIIPLUS1 Ltd
+S0404,2026-12-05,WebFetch,https://www.dpcmo.dk/,[sites_part2] no members named
+S0405,2026-12-05,WebFetch,https://www.fipp.com/,[sites_part2] no ProRata participants named
+S0406,2026-12-05,WebSearch,Groupe EBRA nos titres Le Progrès Dauphiné Libéré Est Républicain DNA L'Alsace Bien Public,[sites_part2] secondary sources only: nine titles
+S0407,2026-12-05,WebSearch,Groupe Figaro marques Le Figaro Madame TV Magazine CCM Benchmark Doctissimo Journal des Femmes Evene liste,[sites_part2] found dassault.fr subsidiary page
+S0408,2026-12-05,WebSearch,Guardian Media Group our titles theguardian.com Observer Tortoise 2025,[sites_part2] Observer sold to Tortoise (secondary)
+S0409,2026-12-05,WebFetch,https://dassault.fr/en/subsidiary/groupe-figaro,[sites_part2] Groupe Figaro titles list
+S0410,2026-12-05,WebSearch,Frankfurter Allgemeine Zeitung GmbH Verlag Marken Portfolio F.A.Z. Sonntagszeitung FAZ.NET Frankfurter Neue Presse,[sites_part2] secondary sources only
+S0411,2026-12-05,WebSearch,Guardian Media Group annual report 2025 uploads.guim.co.uk,[sites_part2] found annual report PDF URL
+S0412,2026-12-05,WebSearch,"""groupe EBRA"" site:ebra.fr titres",[sites_part2] no ebra.fr results; secondary sources only
+S0413,2026-12-05,WebSearch,faz.net Impressum Verlag Frankfurter Allgemeine Zeitung GmbH Angebote,[sites_part2] no first-party result
+S0414,2026-12-05,WebFetch,https://www.dnb.com/,[sites_part2] D&B main domain
+S0415,2026-12-05,WebFetch,https://www.experian.com/,[sites_part2] Experian main domain
+S0416,2026-12-05,WebFetch,https://www.factset.com/,[sites_part2] FactSet main domain
+S0417,2026-12-05,WebFetch,https://glginsights.com/,[sites_part2] redirect to glg.com
+S0418,2026-12-05,WebFetch,https://www.guidepoint.com/,[sites_part2] Guidepoint main domain
+S0419,2026-12-05,WebFetch,https://glg.com/,[sites_part2] GLG main domain
+S0420,2026-12-05,WebFetch,https://rollcall.com/,[sites_part2] footer: part of FiscalNote
+S0421,2026-12-05,WebFetch,https://www.foxnews.com/,[sites_part2] footer FOX News Network LLC
+S0422,2026-12-05,WebFetch,https://www.foxsports.com/,[sites_part2] footer Fox Media LLC
+S0423,2026-12-05,WebFetch,https://www.frommers.com/,[sites_part2] footer FrommerMedia LLC
+S0424,2026-12-05,WebSearch,KELLY 名古屋 情報誌 ゲイン 公式サイト,[sites_part2] kelly-net.jp candidate
+S0425,2026-12-05,WebSearch,週刊ゴルフダイジェスト ゴルフダイジェスト社 公式サイト golfdigest.co.jp,[sites_part2] no official site in results
+S0426,2026-12-05,WebFetch,https://foreignpolicy.com/,[sites_part2] footer Graham Digital Holding Company
+S0427,2026-12-05,WebFetch,https://slate.com/,[sites_part2] footer Slate Group a Graham Holdings Company
+S0428,2026-12-05,WebSearch,GEDI vendita La Repubblica Antenna Kyriakou La Stampa SAE closing 2026,[sites_part2] GEDI to Antenna closed Mar 2026; La Stampa to SAE agreed (secondary)
+S0429,2026-12-05,WebFetch,https://kelly-net.jp/,[sites_part2] no site information used
+S0430,2026-12-05,WebFetch,https://www.golfdigest.co.jp/,[sites_part2] GDO site (different company); points to my-golfdigest.jp
+S0431,2026-12-05,WebFetch,https://my-golfdigest.jp/,[sites_part2] Golf Digest Sha site with Shukan GD
+S0432,2026-12-05,WebFetch,https://www.gain.co.jp/,[sites_part2] KELLY web URL kelly-net.jp
+S0433,2026-12-05,WebFetch,https://www.handelsblattgroup.com/,[sites_part2] brands Handelsblatt; WirtschaftsWoche
+S0434,2026-12-05,WebFetch,https://www.dpreview.com/,[sites_part2] footer Digital Photography Review
+S0435,2026-12-05,WebFetch,https://www.envato.com/products/,[sites_part2] Envato products with domains
+S0436,2026-12-05,WebFetch,https://themeforest.net/,[sites_part2] Envato Market sites; footer Envato Pty Ltd
+S0437,2026-12-05,WebSearch,Getty Images Shutterstock merger completed closing,[sites_part2] merger terminated July 2026 (Getty 10-Q)
+S0438,2026-12-05,WebFetch,https://www.handelsblatt.com/,[sites_part2] header identifies Handelsblatt; footer truncated
+S0439,2026-12-05,WebFetch,https://www.sec.gov/Archives/edgar/data/0001898496/000162828026055246/gety-20260630.htm,[sites_part2] brands Getty Images; iStock; Unsplash
+S0440,2026-12-05,WebSearch,Les Echos Le Parisien groupe marques ...,[sites_part2] not performed (session search budget used up)
+S0441,2026-12-05,WebFetch,https://fortune.com/about-us/,[sites_part2] Fortune sections only; Fortune Media IP Limited
+S0442,2026-12-05,WebFetch,https://financialmodelingprep.com/about-us,[sites_part2] redirect to site.financialmodelingprep.com/about-us
+S0443,2026-12-05,WebFetch,https://www.france24.com/en/,[sites_part2] footer France 24
+S0444,2026-12-05,WebFetch,https://www.industrydive.com/publications/,[sites_part3] 36 publications with domains
+S0445,2026-12-05,WebFetch,https://www.hellomagazine.com/,[sites_part3] hellomagazine.com; UK/US/CA editions same domain; © HELLO!
+S0446,2026-12-05,WebFetch,https://www.healthline.com/about,[sites_part3] healthline.com; RVO Health
+S0447,2026-12-05,WebFetch,https://www.ibisworld.com/,[sites_part3] ibisworld.com main research site
+S0448,2026-12-05,WebFetch,https://illustrativemathematics.org/,[sites_part3] illustrativemathematics.org; accessim.org hosts curriculum
+S0449,2026-12-05,WebFetch,https://k-tai.watch.impress.co.jp/,[sites_part3] Keitai Watch; © Impress Corporation
+S0450,2026-12-05,WebFetch,https://www.infobae.com/,[sites_part3] infobae.com home page
+S0451,2026-12-05,WebFetch,https://taylorandfrancis.com/,[sites_part3] 8 content platform/brand domains
+S0452,2026-12-05,WebFetch,https://www.jitsumu.co.jp/,[sites_part3] no mention of Juken Journal
+S0453,2026-12-05,WebFetch,https://www.jtbpublishing.co.jp/,[sites_part3] links rurubu.jp; no Rurubu DATA site
+S0454,2026-12-05,WebFetch,https://www.walkerplus.com/,[sites_part3] Ramen Walker not linked; © KADOKAWA
+S0455,2026-12-05,WebFetch,https://railf.jp/,"[sites_part3] railf.jp; KOYUSHA CO.,LTD."
+S0456,2026-12-05,WebSearch,受験ジャーナル 実務教育出版 web,[sites_part3] no web domain for Juken Journal found
+S0457,2026-12-05,WebSearch,ラーメンWalker KADOKAWA サイト,[sites_part3] ramen.walkerplus.com (KADOKAWA press releases)
+S0458,2026-12-05,WebSearch,るるぶDATA JTBパブリッシング,[sites_part3] Rurubu DATA is an API data service; no site
+S0459,2026-12-05,WebSearch,"""受験ジャーナル"" site:jitsumu.co.jp",[sites_part3] nothing on jitsumu.co.jp
+S0460,2026-12-05,WebFetch,https://ramen.walkerplus.com/,[sites_part3] Ramen Walker; © KADOKAWA ASCII Research Laboratories
+S0461,2026-12-05,WebFetch,https://www.kompas.com/,[sites_part3] kompas.com; PT Kompas Cyber Media
+S0462,2026-12-05,WebSearch,"""KStA Digitale Medien"" ksta.de express.de rundschau",[sites_part3] third-party only (app store copyright KStA Digitale Medien for KSTA and EXPRESS apps)
+S0463,2026-12-05,WebFetch,https://www.kyodo.co.jp/,[sites_part3] kyodo.co.jp news site and subdomains; 47news.jp related
+S0464,2026-12-05,WebFetch,https://www.kyodo.co.jp/ (second read),[sites_part3] no link to kyodonews.net
+S0465,2026-12-05,WebSearch,hearst.com newspapers ... (allowed_domains hearst.com),[sites_part3] no complete list; pointed to cms.hearst.com/newspapers
+S0466,2026-12-05,WebSearch,Hearst Magazines brands list ...,[sites_part3] not performed (session search budget exhausted)
+S0467,2026-12-05,WebSearch,Hearst Newspapers our newspapers sites list ...,[sites_part3] not performed (session search budget exhausted)
+S0468,2026-12-05,WebFetch,https://muse.jhu.edu/,[sites_part3] Project MUSE produced by JHU Press
+S0469,2026-12-05,WebFetch,https://www.lseg.com/en/data-analytics,[sites_part3] lseg.com data products
+S0470,2026-12-05,WebFetch,https://www.maddyness.com/,[sites_part3] maddyness.com home page
+S0471,2026-12-05,WebFetch,https://manofmany.com/,[sites_part3] manofmany.com; Man of Many Pty Ltd
+S0472,2026-12-05,WebFetch,https://www.maphappy.com/,[sites_part3] domain-for-sale placeholder
+S0473,2026-12-05,WebSearch,McClatchy our brands newspapers list site:mcclatchy.com,[sites_part4] pointed to winwithmcclatchy.com/markets
+S0474,2026-12-05,WebSearch,People Inc brands portfolio list People Inc. (formerly Dotdash Meredith),[sites_part4] secondary sources only; flagship names
+S0475,2026-12-05,WebSearch,News Corp our businesses Dow Jones New York Post News UK News Corp Australia mastheads,[sites_part4] pointed to News Corp FY2025 10-K on ASX
+S0476,2026-12-05,WebFetch,https://www.winwithmcclatchy.com/markets,[sites_part4] 30 McClatchy local titles with domains
+S0477,2026-12-05,WebFetch,https://www.winwithmcclatchy.com/about-us,"[sites_part4] Us Weekly, Woman's World named"
+S0478,2026-12-05,WebFetch,https://announcements.asx.com.au/asxpdf/20250807/pdf/06mmz0kzqkh3v1.pdf,[sites_part4] News Corp 10-K FY2025; brands and domains extracted
+S0479,2026-12-05,WebSearch,"""People Inc."" brands list Allrecipes Investopedia Verywell ...",[sites_part4] secondary sources; pointed to IAC pages
+S0480,2026-12-05,WebFetch,"https://efts.sec.gov/LATEST/search-index?q=""Serious Eats"" ""People Inc""&forms=10-K",[sites_part4] found IAC 10-K FY2025
+S0481,2026-12-05,WebFetch,https://www.sec.gov/Archives/edgar/data/1800227/000162828026009997/iaci-20251231.htm,[sites_part4] 31 People Inc brands listed
+S0482,2026-12-05,WebSearch,Postmedia Network brands National Post ...,[sites_part4] not run: session search budget exhausted
+S0483,2026-12-05,WebFetch,https://mexiconewsdaily.com/about/,[sites_part4] owner Tavana LLC; sister site mndkids.com
+S0484,2026-12-05,WebFetch,https://www.technologyreview.com/about/,[sites_part4] single title confirmed
+S0485,2026-12-05,WebFetch,https://www.mumsnet.com/i/about-us,[sites_part4] independently owned; no sister sites listed
+S0486,2026-12-05,WebFetch,https://minkabu.co.jp/,[sites_part4] 16 media services with domains
+S0487,2026-12-05,WebFetch,https://www.moodys.com/,[sites_part4] confirmed ratings/research main domain
+S0488,2026-12-05,WebFetch,https://oilcity.news/,[sites_part4] confirmed; footer Oil City News
+S0489,2026-12-05,WebFetch,https://www.msci.com/,[sites_part4] confirmed
+S0490,2026-12-05,WebFetch,https://www.mtnewswires.com/,[sites_part4] confirmed
+S0491,2026-12-05,WebFetch,https://www.preqin.com/,[sites_part4] confirmed; Preqin | BlackRock
+S0492,2026-12-05,WebFetch,https://octus.com/,[sites_part4] confirmed
+S0493,2026-12-05,WebFetch,https://www.mheducation.com/,[sites_part4] confirmed; PreK-12 programs
+S0494,2026-12-05,WebFetch,https://www.openscied.org/,[sites_part4] confirmed
+S0495,2026-12-05,WebFetch,https://www.orangepage.net/,[sites_part4] confirmed; The Orangepage Inc.
+S0496,2026-12-05,WebFetch,https://newspicks.com/,[sites_part4] confirmed; © Uzabase
+S0497,2026-12-05,WebFetch,https://www.postandcourier.com/,[sites_part4] confirmed; Evening Post Publishing Newspaper Group
+S0498,2026-12-05,WebFetch,https://www.shawmedia.com/,[sites_part5] partial title list; pointed to our-markets
+S0499,2026-12-05,WebFetch,https://www.thearenagroup.net/,[sites_part5] redirect to paradium.ai
+S0500,2026-12-05,WebFetch,https://paradium.ai/,[sites_part5] 12 brands by logo
+S0501,2026-12-05,WebFetch,https://www.shawmedia.com/our-markets/,"[sites_part5] full Shaw title list, no domains"
+S0502,2026-12-05,WebSearch,Reach plc our brands list Mirror Express regional titles,[sites_part5] 120+ brands; only third-party lists; no first-party list read
+S0503,2026-12-05,WebSearch,Ströer Content Group Portale t-online watson giga kino familie Marken,[sites_part5] third-party/older; brand names only
+S0504,2026-12-05,WebSearch,RND RedaktionsNetzwerk Deutschland Partnerzeitungen Liste Madsack Zeitungen,[sites_part5] no first-party list
+S0505,2026-12-05,WebFetch,https://paradium.ai/brands/index.html,[sites_part5] 20 Arena brands (relative links)
+S0506,2026-12-05,WebFetch,https://www.shawlocal.com/,[sites_part5] titles as shawlocal.com paths; agrinews-pubs.com
+S0507,2026-12-05,WebFetch,https://paradium.ai/brands/bike/,[sites_part5] brand domain from Visit link
+S0508,2026-12-05,WebFetch,https://paradium.ai/brands/pawnation/,[sites_part5] brand domain from Visit link
+S0509,2026-12-05,WebFetch,https://paradium.ai/brands/parade-pets/,[sites_part5] brand domain from Visit link
+S0510,2026-12-05,WebFetch,https://paradium.ai/brands/parade-home-garden/,[sites_part5] brand domain from Visit link
+S0511,2026-12-05,WebFetch,https://paradium.ai/brands/lindys-sports/,[sites_part5] brand domain from Visit link
+S0512,2026-12-05,WebFetch,https://paradium.ai/brands/snowboarder/,[sites_part5] brand domain from Visit link
+S0513,2026-12-05,WebFetch,https://paradium.ai/brands/skateboarding/,[sites_part5] brand domain from Visit link
+S0514,2026-12-05,WebFetch,https://paradium.ai/brands/tw-motocross/,[sites_part5] brand domain from Visit link
+S0515,2026-12-05,WebFetch,https://paradium.ai/brands/travelhost/,[sites_part5] brand domain from Visit link
+S0516,2026-12-05,WebFetch,https://paradium.ai/brands/mens-fitness/,[sites_part5] brand domain from Visit link
+S0517,2026-12-05,WebFetch,https://paradium.ai/brands/powder/,[sites_part5] brand domain from Visit link
+S0518,2026-12-05,WebFetch,https://paradium.ai/brands/surfer/,[sites_part5] brand domain from Visit link
+S0519,2026-12-05,WebFetch,https://paradium.ai/brands/the-spun/,[sites_part5] brand domain from Visit link
+S0520,2026-12-05,WebFetch,https://paradium.ai/brands/dengarden/,[sites_part5] brand domain from Visit link
+S0521,2026-12-05,WebFetch,https://www.outdoorlife.com/,[sites_part5] footer © Recurrent; part of eFormed Ventures
+S0522,2026-12-05,WebFetch,https://www.profootballnetwork.com/about-us/,[sites_part5] single site; no sister domains
+S0523,2026-12-05,WebFetch,https://www.prospectmagazine.co.uk/about-us,[sites_part5] owned by Resolution Group; no sister sites
+S0524,2026-12-05,WebFetch,https://quartr.com/,[sites_part5] quartr.com product domain
+S0525,2026-12-05,WebFetch,https://www.rnz.co.nz/about,[sites_part5] rnz.co.nz and radionz.co.nz
+S0526,2026-12-05,WebFetch,https://www.skift.com/about/,[sites_part5] skift.com and subdomain brands
+S0527,2026-12-05,WebFetch,https://styleblueprint.com/,[sites_part5] single domain; regional paths
+S0528,2026-12-05,WebFetch,https://www.si.com/,[sites_part5] home page content; no owner line extracted
+S0529,2026-12-05,WebFetch,https://stackoverflow.co/,[sites_part5] footer links stackoverflow.com; © Stack Exchange Inc.
+S0530,2026-12-05,WebFetch,https://www.stroeer.de/,[sites_part5] no content portals listed
+S0531,2026-12-05,WebFetch,https://www.shinyusha.co.jp/,[sites_part5] magazines and 360LiFE on shinyusha.co.jp
+S0532,2026-12-05,WebSearch,site:shoeisha.co.jp 翔泳社 Webメディア MarkeZine CodeZine EnterpriseZine ProductZine,[sites_part5] first-party codezine.jp/enterprisezine.jp pages state Shoeisha operates them
+S0533,2026-12-05,WebSearch,Ströer Content Group Marken ... site:stroeer.de OR site:stroeer.com,[sites_part5] third-party only
+S0534,2026-12-05,WebSearch,Madsack Mediengruppe Marken Tageszeitungen ... site:madsack.de,[sites_part5] third-party only; no first-party list
+S0535,2026-12-05,WebSearch,Schibsted Media brands VG Aftenposten Aftonbladet Svenska Dagbladet ...,[sites_part5] third-party confirms titles in Schibsted Media
+S0536,2026-12-05,WebSearch,Renga マンションノート mansion-note.com 運営会社,[sites_part5] third-party: Renga operates mansion-note.com
+S0537,2026-12-05,WebSearch,Springer Nature AdisInsight adisinsight.springer.com,[sites_part5] springernature.com product page; adisinsight.springer.com
+S0538,2026-12-05,WebFetch,https://reachsolutions.co.uk/resources/adspecs/ad-guidelines/site-list,"[sites_part5] 10 Reach titles named, no domains"
+S0539,2026-12-05,WebSearch,reachplc.com our brands WalesOnline ...,[sites_part5] search budget exhausted; not performed
+S0540,2026-12-05,WebSearch,Shoeisha 翔泳社 運営メディア 一覧 ...,[sites_part5] search budget exhausted; not performed
+S0541,2026-12-05,WebSearch,Ströer t-online Ströer Content Group portfolio ... 2026,[sites_part5] search budget exhausted; not performed
+S0542,2026-12-05,WebSearch,Madsack Mediengruppe Zeitungen Liste ...,[sites_part5] search budget exhausted; not performed
+S0543,2026-12-05,WebFetch,https://www.t-online.de/impressum/,"[sites_part5] Ströer Content Group network list: watson, giga, kino, familie, desired (+statista, stayfriends, dastelefonbuch)"
+S0544,2026-12-05,WebFetch,https://www.tagesspiegel.de/impressum,[sites_part5] tagesspiegel.de products; pnn.de separate company
+S0545,2026-12-05,WebFetch,https://www.mansion-note.com/,[sites_part5] no site information used
+S0546,2026-12-05,WebFetch,https://www.vg.no/,[sites_part5] home page content; no owner line extracted
+S0547,2026-12-05,WebFetch,https://www.kensho.com/,[sites_part5] Kensho = S&P Global innovation engine
+S0548,2026-12-05,WebFetch,https://www.villagemedia.ca/,[sites_part6] 4 brands named; points to 36 O&O
+S0549,2026-12-05,WebFetch,https://www.thomsonreuters.com/en/products-services.html,"[sites_part6] TR product brands incl. Westlaw, Practical Law, Reuters"
+S0550,2026-12-05,WebSearch,USA TODAY Co. our brands local publications list,[sites_part6] found usatodayco.com/brands
+S0551,2026-12-05,WebSearch,Village Media publications list sootoday baytoday guelphtoday,[sites_part6] found villagemedia.ca bulletins
+S0552,2026-12-05,WebFetch,https://www.usatodayco.com/brands/,[sites_part6] national/specialty brands; link to local brands map
+S0553,2026-12-05,WebFetch,https://www.villagemedia.ca/blog/village-media-bulletin-october-2025-update/,[sites_part6] partial list of VM titles
+S0554,2026-12-05,WebFetch,https://www.usatodayco.com/local-brands-map,"[sites_part6] full local brand list (~215 titles, 209 roots)"
+S0555,2026-12-05,WebFetch,https://www.villagemedia.ca/about/,[sites_part6] no titles named
+S0556,2026-12-05,WebFetch,https://www.villagemedia.ca/markets,[sites_part6] 36 VM-owned publications with domains
+S0557,2026-12-05,WebFetch,https://thewaltdisneycompany.com/about/,[sites_part6] Disney business list with domains
+S0558,2026-12-05,WebFetch,https://corp.toyokeizai.net/,[sites_part6] Toyo Keizai web media (toyokeizai.net)
+S0559,2026-12-05,WebFetch,https://www.wiley.com/en-us/about-us,[sites_part6] Wiley content brands
+S0560,2026-12-05,WebSearch,Vox Media brands list ... site:voxmedia.com,[sites_part6] no first-party results
+S0561,2026-12-05,WebSearch,Economist Group our businesses ... site:economistgroup.com,[sites_part6] not performed (session search budget used up)
+S0562,2026-12-05,WebSearch,ZEIT Verlagsgruppe Marken ... site:zeit-verlagsgruppe.de,[sites_part6] not performed (session search budget used up)
+S0563,2026-12-05,WebFetch,https://www.inquirer.com/about/,[sites_part6] redirect to about.inquirer.com
+S0564,2026-12-05,WebFetch,https://www.texastribune.org/about/,[sites_part6] texastribune.org + 2 local newsrooms
+S0565,2026-12-05,WebFetch,https://newrepublic.com/pages/about,[sites_part6] newrepublic.com confirmed
+S0566,2026-12-05,WebFetch,https://dailycaller.com/about-us/,[sites_part6] dailycaller.com confirmed
+S0567,2026-12-05,WebFetch,https://about.inquirer.com/,[sites_part6] inquirer.com confirmed
+S0568,2026-12-05,WebFetch,https://www.thirdbridge.com/,[sites_part6] thirdbridge.com; forum.thirdbridge.com client platform
+S0569,2026-12-05,WebFetch,https://www.verisk.com/,[sites_part6] verisk.com; little content
+S0570,2026-12-05,WebFetch,https://www.tipranks.com/,[sites_part6] tipranks.com confirmed (TipRanks Ltd/Prytek)
+S0571,2026-12-05,WebFetch,https://worth.com/about/,[sites_part6] worth.com confirmed
+S0572,2026-12-05,WebFetch,https://www.yelp.com/about,[sites_part6] Yelp Inc. confirmed
+S0573,2026-12-05,WebFetch,https://www.wikipedia.org/,[sites_part6] Wikipedia hosted by Wikimedia Foundation
+S0574,2026-12-05,web search,Hearst newspapers list of daily newspapers brands,[lead] archived hearst.com/newspapers copies and a secondary list of Hearst assets
+S0575,2026-12-05,web.archive copy of hearst.com/newspapers,https://webcf.waybackmachine.org/web/20240423151156/https://www.hearst.com/newspapers,[lead] not run: the session's permission layer refused archive fetches
+S0576,2026-12-05,Wikipedia,https://en.wikipedia.org/wiki/List_of_assets_owned_by_Hearst_Communications,[lead] 27 US newspapers and 29 magazine brands named; used as secondary list for Hearst and Hearst Magazines
+S0577,2026-12-05,web search,Lee Enterprises 10-K 2025 sec.gov daily newspapers markets list,[lead] Lee FY2025 10-K on sec.gov
+S0578,2026-12-05,SEC EDGAR,https://www.sec.gov/Archives/edgar/data/58361/000005836125000040/lee-20250928.htm,[lead] five largest Lee dailies named with domains; other dailies counted but not named
+S0579,2026-12-05,curl,https://www.futureplc.com/brands/,"[curl_portfolios] HTTP 200; 47 content brands linked (plus price-comparison, event and shop links, left out)"
+S0580,2026-12-05,curl,https://www.hearst.com/newspapers,"[curl_portfolios] HTTP 200; Hearst Newspapers brand list (30 brand cards, Hearst Connecticut Media Group page)"
+S0581,2026-12-05,curl,https://www.hearst.com/magazines,[curl_portfolios] HTTP 200; Hearst Magazines brand list (31 brand cards plus business units)
+S0582,2026-12-05,curl,https://www.hearst.com/newspapers/beaumont-enterprise,[curl_portfolios] HTTP 200; brand page links beaumontenterprise.com
+S0583,2026-12-05,curl,https://www.hearst.com/austin-american-statesman,[curl_portfolios] HTTP 200; brand page links statesman.com
+S0584,2026-12-05,curl,https://www.hearst.com/chron,[curl_portfolios] HTTP 200; brand page links chron.com
+S0585,2026-12-05,curl,https://www.hearst.com/newspapers/connecticut-post,[curl_portfolios] HTTP 200; brand page links ctpost.com
+S0586,2026-12-05,curl,https://www.hearst.com/the-dallas-morning-news,[curl_portfolios] HTTP 200; brand page links dallasnews.com
+S0587,2026-12-05,curl,https://www.hearst.com/newspapers/edwardsville-intelligencer,[curl_portfolios] HTTP 200; brand page links theintelligencer.com
+S0588,2026-12-05,curl,https://www.hearst.com/newspapers/greenwich-time,[curl_portfolios] HTTP 200; brand page links greenwichtime.com
+S0589,2026-12-05,curl,https://www.hearst.com/newspapers/houston-chronicle,[curl_portfolios] HTTP 200; brand page links houstonchronicle.com
+S0590,2026-12-05,curl,https://www.hearst.com/newspapers/the-journal-courier,[curl_portfolios] HTTP 200; brand page links myjournalcourier.com
+S0591,2026-12-05,curl,https://www.hearst.com/journal-inquirer,[curl_portfolios] HTTP 200; brand page links ctinsider.com and journalinquirer.com
+S0592,2026-12-05,curl,https://www.hearst.com/newspapers/huron-daily-tribune,[curl_portfolios] HTTP 200; brand page links michigansthumb.com
+S0593,2026-12-05,curl,https://www.hearst.com/newspapers/laredo-morning-times,[curl_portfolios] HTTP 200; brand page links lmtonline.com
+S0594,2026-12-05,curl,https://www.hearst.com/newspapers/manistee-news-advocate,[curl_portfolios] HTTP 200; brand page links manisteenews.com
+S0595,2026-12-05,curl,https://www.hearst.com/newspapers/the-middletown-press,[curl_portfolios] HTTP 200; brand page links middletownpress.com
+S0596,2026-12-05,curl,https://www.hearst.com/newspapers/midland-daily-news,[curl_portfolios] HTTP 200; brand page links ourmidland.com
+S0597,2026-12-05,curl,https://www.hearst.com/newspapers/midland-reporter-telegram,[curl_portfolios] HTTP 200; brand page links mrt.com
+S0598,2026-12-05,curl,https://www.hearst.com/mysa,[curl_portfolios] HTTP 200; brand page links mysanantonio.com
+S0599,2026-12-05,curl,https://www.hearst.com/newspapers/new-haven-register,[curl_portfolios] HTTP 200; brand page links nhregister.com
+S0600,2026-12-05,curl,https://www.hearst.com/newspapers/the-news-times,[curl_portfolios] HTTP 200; brand page links newstimes.com
+S0601,2026-12-05,curl,https://www.hearst.com/newspapers/the-hour,[curl_portfolios] HTTP 200; brand page links thehour.com
+S0602,2026-12-05,curl,https://www.hearst.com/newspapers/the-pioneer,[curl_portfolios] HTTP 200; brand page links bigrapidsnews.com
+S0603,2026-12-05,curl,https://www.hearst.com/newspapers/plainview-daily-herald,[curl_portfolios] HTTP 200; brand page links myplainview.com
+S0604,2026-12-05,curl,https://www.hearst.com/record-journal,[curl_portfolios] HTTP 200; brand page links ctinsider.com (Record-Journal section)
+S0605,2026-12-05,curl,https://www.hearst.com/republican-american,[curl_portfolios] HTTP 200; brand page links ctinsider.com and rep-am.com
+S0606,2026-12-05,curl,https://www.hearst.com/newspapers/san-antonio-express-news,[curl_portfolios] HTTP 200; brand page links expressnews.com
+S0607,2026-12-05,curl,https://www.hearst.com/newspapers/san-francisco-chronicle,[curl_portfolios] HTTP 200; brand page links sfchronicle.com
+S0608,2026-12-05,curl,https://www.hearst.com/newspapers/seattlepicom,[curl_portfolios] HTTP 200; brand page links seattlepi.com
+S0609,2026-12-05,curl,https://www.hearst.com/sfgate,[curl_portfolios] HTTP 200; brand page links sfgate.com
+S0610,2026-12-05,curl,https://www.hearst.com/newspapers/the-advocate,[curl_portfolios] HTTP 200; brand page links stamfordadvocate.com
+S0611,2026-12-05,curl,https://www.hearst.com/newspapers/the-telegraph,[curl_portfolios] HTTP 200; brand page links thetelegraph.com
+S0612,2026-12-05,curl,https://www.hearst.com/newspapers/albany-times-union,[curl_portfolios] HTTP 200; brand page links timesunion.com
+S0613,2026-12-05,curl,https://www.hearst.com/newspapers/hearst-connecticut-media-group,"[curl_portfolios] HTTP 200; brand page links names 10 CT dailies, The Register Citizen, Connecticut Magazine; links ctinsider.com"
+S0614,2026-12-05,curl,https://www.hearst.com/autoweek,[curl_portfolios] HTTP 200; brand page links autoweek.com
+S0615,2026-12-05,curl,https://www.hearst.com/bestproducts,[curl_portfolios] HTTP 200; brand page links bestproducts.com
+S0616,2026-12-05,curl,https://www.hearst.com/magazines/bicycling,[curl_portfolios] HTTP 200; brand page links bicycling.com
+S0617,2026-12-05,curl,https://www.hearst.com/magazines/car-and-driver,[curl_portfolios] HTTP 200; brand page links caranddriver.com
+S0618,2026-12-05,curl,https://www.hearst.com/magazines/cosmopolitan,[curl_portfolios] HTTP 200; brand page links cosmopolitan.com
+S0619,2026-12-05,curl,https://www.hearst.com/magazines/country-living,[curl_portfolios] HTTP 200; brand page links countryliving.com
+S0620,2026-12-05,curl,https://www.hearst.com/delish,[curl_portfolios] HTTP 200; brand page links delish.com
+S0621,2026-12-05,curl,https://www.hearst.com/magazines/elle,[curl_portfolios] HTTP 200; brand page links elle.com
+S0622,2026-12-05,curl,https://www.hearst.com/magazines/elle-decor,[curl_portfolios] HTTP 200; brand page links elledecor.com
+S0623,2026-12-05,curl,https://www.hearst.com/magazines/esquire,[curl_portfolios] HTTP 200; brand page links esquire.com
+S0624,2026-12-05,curl,https://www.hearst.com/magazines/food-network-magazine,[curl_portfolios] HTTP 200; brand page links foodnetwork.com (a Warner Bros. Discovery site; left out)
+S0625,2026-12-05,curl,https://www.hearst.com/magazines/good-housekeeping,[curl_portfolios] HTTP 200; brand page links goodhousekeeping.com
+S0626,2026-12-05,curl,https://www.hearst.com/magazines/harpers-bazaar,[curl_portfolios] HTTP 200; brand page links harpersbazaar.com
+S0627,2026-12-05,curl,https://www.hearst.com/magazines/hgtv-magazine,[curl_portfolios] HTTP 200; brand page links hgtv.com (a Warner Bros. Discovery site; left out)
+S0628,2026-12-05,curl,https://www.hearst.com/hot-rod,[curl_portfolios] HTTP 200; brand page links hotrod.com
+S0629,2026-12-05,curl,https://www.hearst.com/magazines/house-beautiful,[curl_portfolios] HTTP 200; brand page links housebeautiful.com
+S0630,2026-12-05,curl,https://www.hearst.com/magazines/mens-health,[curl_portfolios] HTTP 200; brand page links menshealth.com
+S0631,2026-12-05,curl,https://www.hearst.com/motortrend,[curl_portfolios] HTTP 200; brand page links motortrend.com
+S0632,2026-12-05,curl,https://www.hearst.com/magazines/oprah-daily,[curl_portfolios] HTTP 200; brand page links oprahdaily.com
+S0633,2026-12-05,curl,https://www.hearst.com/the-pioneer-woman-magazine,[curl_portfolios] HTTP 200; brand page links thepioneerwoman.com
+S0634,2026-12-05,curl,https://www.hearst.com/magazines/popular-mechanics,[curl_portfolios] HTTP 200; brand page links popularmechanics.com
+S0635,2026-12-05,curl,https://www.hearst.com/magazines/prevention,[curl_portfolios] HTTP 200; brand page links prevention.com
+S0636,2026-12-05,curl,https://www.hearst.com/magazines/redbook,[curl_portfolios] HTTP 200; brand page links redbookmag.com
+S0637,2026-12-05,curl,https://www.hearst.com/magazines/road-track,[curl_portfolios] HTTP 200; brand page links roadandtrack.com
+S0638,2026-12-05,curl,https://www.hearst.com/magazines/runners-world,[curl_portfolios] HTTP 200; brand page links runnersworld.com
+S0639,2026-12-05,curl,https://www.hearst.com/magazines/seventeen,[curl_portfolios] HTTP 200; brand page links seventeen.com
+S0640,2026-12-05,curl,https://www.hearst.com/magazines/town-country,[curl_portfolios] HTTP 200; brand page links townandcountrymag.com
+S0641,2026-12-05,curl,https://www.hearst.com/magazines/veranda,[curl_portfolios] HTTP 200; brand page links veranda.com
+S0642,2026-12-05,curl,https://www.hearst.com/magazines/womans-day,[curl_portfolios] HTTP 200; brand page links womansday.com
+S0643,2026-12-05,curl,https://www.hearst.com/magazines/womens-health,[curl_portfolios] HTTP 200; brand page links womenshealthmag.com
+S0644,2026-12-05,curl,https://www.hearst.com/bring-a-trailer,[curl_portfolios] HTTP 200; brand page links bringatrailer.com
+S0645,2026-12-05,curl,https://www.hearst.com/magazines/hearst-magazines-international,"[curl_portfolios] HTTP 200; brand page links unit page: 7 owned businesses, 5 JVs, 46 licensees; no brand sites linked"
+S0646,2026-12-05,curl,https://www.hearstmagazinesinternational.com/,[curl_portfolios] HTTP 200; international editions site; no owned/licensed split by domain
+S0647,2026-12-05,curl,https://www.hearst.co.uk/brands,[curl_portfolios] HTTP 200; Hearst UK brand list (16 brands)
+S0648,2026-12-05,curl,https://www.hearst.co.uk/brands/digital-spy,[curl_portfolios] HTTP 200; digitalspy.com
+S0649,2026-12-05,curl,https://www.hearst.co.uk/brands/prima,[curl_portfolios] HTTP 200; prima.co.uk
+S0650,2026-12-05,curl,https://www.hearst.co.uk/brands/red,[curl_portfolios] HTTP 200; redonline.co.uk
+S0651,2026-12-05,curl,https://www.hearst.co.uk/brands/best,[curl_portfolios] HTTP 200; no site linked
+S0652,2026-12-05,curl,https://www.hearst.co.uk/brands/inside-soap,[curl_portfolios] HTTP 200; no site linked
+S0653,2026-12-05,curl,https://www.hearst.co.uk/brands/elle-decoration,[curl_portfolios] HTTP 200; elledecoration.co.uk
+S0654,2026-12-05,curl,https://www.hearst.co.uk/brands/cosmopolitan,[curl_portfolios] HTTP 200; cosmopolitan.com (UK edition on the US root)
+S0655,2026-12-05,curl,https://www.usatodayco.com/local-brands-map,"[curl_portfolios] HTTP 200; local brands map, 211 linked roots (includes tucson.com)"
+S0656,2026-12-05,curl,https://www.usatodayco.com/brands/,[curl_portfolios] HTTP 200; national brands; links newsquest.co.uk for the UK business
+S0657,2026-12-05,curl,https://www.newsquest.co.uk/,[curl_portfolios] HTTP 200; Newsquest home
+S0658,2026-12-05,curl,https://www.newsquest.co.uk/our-brands/,[curl_portfolios] HTTP 200; brand overview: 250+ local news brands and magazines
+S0659,2026-12-05,curl,https://www.newsquest.co.uk/our-brands/news-brands/,[curl_portfolios] HTTP 200; embedded brand directory with website for each title (233 title-site pairs)
+S0660,2026-12-05,curl,https://www.newsquest.co.uk/our-brands/magazines/,"[curl_portfolios] HTTP 200; magazines page, sites listed in the news-brands directory"
+S0661,2026-12-05,curl,https://lee.net/,[curl_portfolios] HTTP 451: site refuses visitors from the EEA (GDPR notice); not usable from here
+S0662,2026-12-05,curl,https://lee.net/our-markets/,[curl_portfolios] HTTP 429
+S0663,2026-12-05,curl,https://www.lee.net/,[curl_portfolios] HTTP 451 again with browser headers (EEA geo-block)
+S0664,2026-12-05,WebSearch,Lee Enterprises list of daily newspapers markets site lee.net,[curl_portfolios] no first-party list; Wikipedia and 10-K pointers
+S0665,2026-12-05,curl,https://investors.lee.net/,[curl_portfolios] HTTP 403
+S0666,2026-12-05,curl,https://www.stltoday.com/,"[curl_portfolios] HTTP 200; footer reads 'A Lee Enterprises, Incorporated newspaper'; no network list"
+S0667,2026-12-05,WebSearch,Lee Enterprises 2026 newspapers list all markets dailies (Hoffmann) sold newspapers 2025 2026,[curl_portfolios] no current first-party list; Buffalo News ownership news noted
+S0668,2026-12-05,curl,https://en.wikipedia.org/wiki/Lee_Enterprises,"[curl_portfolios] HTTP 200; state-by-state list of Lee dailies, used as secondary list"
+S0669,2026-12-05,curl,https://www.dothaneagle.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0670,2026-12-05,curl,https://www.oanow.com/,[curl_portfolios] HTTP 429
+S0671,2026-12-05,curl,https://www.magicvalley.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0672,2026-12-05,curl,https://www.pantagraph.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0673,2026-12-05,curl,https://www.herald-review.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0674,2026-12-05,curl,https://www.qconline.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0675,2026-12-05,curl,https://www.jg-tc.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0676,2026-12-05,curl,https://www.nwitimes.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0677,2026-12-05,curl,https://www.clarindaherald.com/,[curl_portfolios] HTTP 200 after redirect to valleynewstoday.com; names Lee Enterprises
+S0678,2026-12-05,curl,https://www.nonpareilonline.com/,[curl_portfolios] HTTP 429
+S0679,2026-12-05,curl,https://www.qctimes.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0680,2026-12-05,curl,https://www.dbrnews.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0681,2026-12-05,curl,https://www.globegazette.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0682,2026-12-05,curl,https://www.muscatinejournal.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0683,2026-12-05,curl,https://www.valleynewstoday.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0684,2026-12-05,curl,https://www.siouxcityjournal.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0685,2026-12-05,curl,https://www.wcfcourier.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0686,2026-12-05,curl,https://www.twinerherald.com/,"[curl_portfolios] DNS failure; no site found, title left out"
+S0687,2026-12-05,curl,https://www.stltoday.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0688,2026-12-05,curl,https://www.winonadailynews.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0689,2026-12-05,curl,https://www.billingsgazette.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0690,2026-12-05,curl,https://www.mtstandard.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0691,2026-12-05,curl,https://www.greatfallstribune.com/,[curl_portfolios] HTTP 402 (GDPR wall of its former owner's platform)
+S0692,2026-12-05,curl,https://www.ravallirepublic.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0693,2026-12-05,curl,https://www.helenair.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0694,2026-12-05,curl,https://www.missoulian.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0695,2026-12-05,curl,https://www.beatricedailysun.com/,[curl_portfolios] HTTP 429
+S0696,2026-12-05,curl,https://www.columbustelegram.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0697,2026-12-05,curl,https://www.fremonttribune.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0698,2026-12-05,curl,https://www.theindependent.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0699,2026-12-05,curl,https://www.journalstar.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0700,2026-12-05,curl,https://www.kearneyhub.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0701,2026-12-05,curl,https://www.lexch.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0702,2026-12-05,curl,https://www.nptelegraph.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0703,2026-12-05,curl,https://www.starherald.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0704,2026-12-05,curl,https://www.wahoonewspaper.com/,[curl_portfolios] HTTP 200 after redirect to wahoo-ashland-waverly.com; names Lee Enterprises
+S0705,2026-12-05,curl,https://www.yorknewstimes.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0706,2026-12-05,curl,https://www.omaha.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0707,2026-12-05,curl,https://www.elkodaily.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0708,2026-12-05,curl,https://www.pressofatlanticcity.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0709,2026-12-05,curl,https://www.auburnpub.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0710,2026-12-05,curl,https://www.buffalonews.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0711,2026-12-05,curl,https://www.poststar.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0712,2026-12-05,curl,https://www.independenttribune.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0713,2026-12-05,curl,https://www.greensboro.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0714,2026-12-05,curl,https://www.hickoryrecord.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0715,2026-12-05,curl,https://www.mcdowellnews.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0716,2026-12-05,curl,https://www.morganton.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0717,2026-12-05,curl,https://www.mooresvilletribune.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0718,2026-12-05,curl,https://www.statesville.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0719,2026-12-05,curl,https://www.journalnow.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0720,2026-12-05,curl,https://www.bismarcktribune.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0721,2026-12-05,curl,https://www.tulsaworld.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0722,2026-12-05,curl,https://www.democratherald.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0723,2026-12-05,curl,https://www.gazettetimes.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0724,2026-12-05,curl,https://www.cumberlink.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0725,2026-12-05,curl,https://www.scnow.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0726,2026-12-05,curl,https://www.thetandd.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0727,2026-12-05,curl,https://www.aberdeennews.com/,[curl_portfolios] HTTP 402 (GDPR wall of its former owner's platform)
+S0728,2026-12-05,curl,https://www.rapidcityjournal.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0729,2026-12-05,curl,https://www.argusleader.com/,[curl_portfolios] HTTP 402 (GDPR wall of its former owner's platform)
+S0730,2026-12-05,curl,https://www.thepublicopinion.com/,[curl_portfolios] HTTP 402 (GDPR wall of its former owner's platform)
+S0731,2026-12-05,curl,https://www.theeagle.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0732,2026-12-05,curl,https://www.wacotrib.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0733,2026-12-05,curl,https://www.heraldcourier.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0734,2026-12-05,curl,https://www.dailyprogress.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0735,2026-12-05,curl,https://www.starexponent.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0736,2026-12-05,curl,https://www.godanriver.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0737,2026-12-05,curl,https://www.fredericksburg.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0738,2026-12-05,curl,https://www.newsadvance.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0739,2026-12-05,curl,https://www.martinsvillebulletin.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0740,2026-12-05,curl,https://www.richmond.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0741,2026-12-05,curl,https://www.roanoke.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0742,2026-12-05,curl,https://www.thefranklinnewspost.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0743,2026-12-05,curl,https://www.newsvirginian.com/,[curl_portfolios] HTTP 429
+S0744,2026-12-05,curl,https://www.tdn.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0745,2026-12-05,curl,https://www.chippewa.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0746,2026-12-05,curl,https://www.kenoshanews.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0747,2026-12-05,curl,https://www.lacrossetribune.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0748,2026-12-05,curl,https://www.madison.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0749,2026-12-05,curl,https://www.journaltimes.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0750,2026-12-05,curl,https://www.trib.com/,[curl_portfolios] HTTP 200; site footer names Lee Enterprises
+S0751,2026-12-05,curl,https://www.tucson.com/,"[curl_portfolios] HTTP 200; Arizona Daily Star, which passed to USA TODAY Co. on 2026-09-28; not a Lee root"
+S0752,2026-12-05,WebSearch,Argus Leader Great Falls Tribune Aberdeen American News sold to Lee Enterprises Gannett,"[curl_portfolios] USA TODAY Co.-Lee swap of 2026-09-28: Lee takes 4 papers, USA TODAY Co. takes the Arizona Daily Star"
+S0753,2026-12-05,curl,https://oanow.com/,[curl_portfolios] retry: HTTP 429
+S0754,2026-12-05,curl,https://nonpareilonline.com/,[curl_portfolios] retry: HTTP 200; site footer names Lee Enterprises
+S0755,2026-12-05,curl,https://beatricedailysun.com/,[curl_portfolios] retry: HTTP 429
+S0756,2026-12-05,curl,https://newsvirginian.com/,[curl_portfolios] retry: HTTP 429
+S0757,2026-12-05,curl,https://www.postmedia.com/brands/,"[curl_portfolios] HTTP 200; Postmedia brand list, 82 linked hosts (incl. SaltWire titles)"
+S0758,2026-12-05,curl,https://reachsolutions.co.uk/resources/adspecs/ad-guidelines/site-list,[curl_portfolios] HTTP 200; site list loads elsewhere; links the brand category pages
+S0759,2026-12-05,curl,https://www.reachplc.com/about-us/our-brands,[curl_portfolios] bot challenge page; not usable
+S0760,2026-12-05,curl,https://www.reachsolutions.co.uk/brands/category/news-websites,[curl_portfolios] HTTP 200; embedded brand directory with website for each brand (same 55 title-site pairs on each category page)
+S0761,2026-12-05,curl,https://www.reachsolutions.co.uk/brands/category/niche-websites,[curl_portfolios] HTTP 200; embedded brand directory with website for each brand (same 55 title-site pairs on each category page)
+S0762,2026-12-05,curl,https://www.reachsolutions.co.uk/brands/category/local-regional-newspapers,[curl_portfolios] HTTP 200; embedded brand directory with website for each brand (same 55 title-site pairs on each category page)
+S0763,2026-12-05,curl,https://www.reachsolutions.co.uk/brands/category/magazines,[curl_portfolios] HTTP 200; embedded brand directory with website for each brand (same 55 title-site pairs on each category page)
+S0764,2026-12-05,curl,https://www.condenast.com/brands,[curl_portfolios] HTTP 200; 20 titles
+S0765,2026-12-05,curl,https://www.condenast.com/brands/ad,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0766,2026-12-05,curl,https://www.condenast.com/brands/allure,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0767,2026-12-05,curl,https://www.condenast.com/brands/ars-technica,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0768,2026-12-05,curl,https://www.condenast.com/brands/bon-appetit,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0769,2026-12-05,curl,https://www.condenast.com/brands/conde-nast-johansens,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0770,2026-12-05,curl,https://www.condenast.com/brands/conde-nast-traveler,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0771,2026-12-05,curl,https://www.condenast.com/brands/epicurious,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0772,2026-12-05,curl,https://www.condenast.com/brands/glamour,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0773,2026-12-05,curl,https://www.condenast.com/brands/gq,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0774,2026-12-05,curl,https://www.condenast.com/brands/house-garden,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0775,2026-12-05,curl,https://www.condenast.com/brands/la-cucina-italiana,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0776,2026-12-05,curl,https://www.condenast.com/brands/pitchfork,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0777,2026-12-05,curl,https://www.condenast.com/brands/tatler,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0778,2026-12-05,curl,https://www.condenast.com/brands/teen-vogue,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0779,2026-12-05,curl,https://www.condenast.com/brands/the-new-yorker,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0780,2026-12-05,curl,https://www.condenast.com/brands/the-world-of-interiors,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0781,2026-12-05,curl,https://www.condenast.com/brands/vanity-fair,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0782,2026-12-05,curl,https://www.condenast.com/brands/vogue,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0783,2026-12-05,curl,https://www.condenast.com/brands/vogue-business,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0784,2026-12-05,curl,https://www.condenast.com/brands/wired,[curl_portfolios] HTTP 200; market list with sites; licensed markets marked * (left out)
+S0785,2026-12-05,curl,https://www.axelspringer.com/en/brands,"[curl_portfolios] HTTP 200; 11 brands (media: BILD, WELT, POLITICO, BUSINESS INSIDER, EMARKETER, Morning Brew, Bisnow, The Telegraph)"
+S0786,2026-12-05,curl,https://www.bild.de/impressum/bild-de/bild-de-impressum-81616606.bild.html,[curl_portfolios] HTTP 404
+S0787,2026-12-05,curl,https://www.welt.de/services/article7893735/Impressum.html,"[curl_portfolios] HTTP 200; imprint, no brand list; not used"
+S0788,2026-12-05,WebSearch,axelspringer.com Auto Bild Computer Bild B.Z. Marken BILD-Gruppe WELT-Gruppe Portfolio,[curl_portfolios] pointed to Media Impact (Axel Springer marketer) brand material
+S0789,2026-12-05,curl,https://mediaimpact.de/,[curl_portfolios] HTTP 200; links Axel Springer brand pages
+S0790,2026-12-05,curl,https://www.mediaimpact.de/brands/,"[curl_portfolios] HTTP 200; brand list: AUTO BILD, B.Z., BILD, COMPUTER BILD, SPORT BILD, WELT, BUSINESS INSIDER, FITBOOK, myHOMEBOOK, PETBOOK, TECHBOOK, TRAVELBOOK, toralarm and others"
+S0791,2026-12-05,curl,https://www.mediahuis.com/brands,"[curl_portfolios] HTTP 200; brand directory (news, radio, online platforms, magazines, marketplaces)"
+S0792,2026-12-05,curl,https://www.mediahuis.com/en/brands/<60 brand pages>,"[curl_portfolios] first pass: 6 HTTP 200, 54 HTTP 429 (rate limit)"
+S0793,2026-12-05,curl,https://www.mediahuis.com/en/brands/irish-independent,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0794,2026-12-05,curl,https://www.mediahuis.com/en/brands/sunday-independent,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0795,2026-12-05,curl,https://www.mediahuis.com/en/brands/de-telegraaf,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0796,2026-12-05,curl,https://www.mediahuis.com/en/brands/nieuwsblad,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0797,2026-12-05,curl,https://www.mediahuis.com/en/brands/nrc,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0798,2026-12-05,curl,https://www.mediahuis.com/en/brands/belfast-telegraph,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0799,2026-12-05,curl,https://www.mediahuis.com/en/brands/aachener-zeitung,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0800,2026-12-05,curl,https://www.mediahuis.com/en/brands/gazet-van-antwerpen,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0801,2026-12-05,curl,https://www.mediahuis.com/en/brands/het-belang-van-limburg,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0802,2026-12-05,curl,https://www.mediahuis.com/en/brands/crime-world,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0803,2026-12-05,curl,https://www.mediahuis.com/en/brands/sunday-world,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0804,2026-12-05,curl,https://www.mediahuis.com/en/brands/de-standaard,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0805,2026-12-05,curl,https://www.mediahuis.com/en/brands/de-limburger,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0806,2026-12-05,curl,https://www.mediahuis.com/en/brands/noordhollands-dagblad,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0807,2026-12-05,curl,https://www.mediahuis.com/en/brands/the-herald,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0808,2026-12-05,curl,https://www.mediahuis.com/en/brands/dagblad-van-het-noorden,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0809,2026-12-05,curl,https://www.mediahuis.com/en/brands/leeuwarder-courant,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0810,2026-12-05,curl,https://www.mediahuis.com/en/brands/luxemburger-wort,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0811,2026-12-05,curl,https://www.mediahuis.com/en/brands/haarlems-dagblad,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0812,2026-12-05,curl,https://www.mediahuis.com/en/brands/contacto,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0813,2026-12-05,curl,https://www.mediahuis.com/en/brands/de-gooi-en-eemlander,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0814,2026-12-05,curl,https://www.mediahuis.com/en/brands/rapporteur,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0815,2026-12-05,curl,https://www.mediahuis.com/en/brands/sunday-life,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0816,2026-12-05,curl,https://www.mediahuis.com/en/brands/spilnews,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0817,2026-12-05,curl,https://www.mediahuis.com/en/brands/irish-regional-newspapers,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0818,2026-12-05,curl,https://www.mediahuis.com/en/brands/virgule,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0819,2026-12-05,curl,https://www.mediahuis.com/en/brands/luxembourg-times,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0820,2026-12-05,curl,https://www.mediahuis.com/en/brands/ijmuider-courant,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0821,2026-12-05,curl,https://www.mediahuis.com/en/brands/friesch-dagblad,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0822,2026-12-05,curl,https://www.mediahuis.com/en/brands/de-gentenaar,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0823,2026-12-05,curl,https://www.mediahuis.com/en/brands/leidsch-dagblad,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0824,2026-12-05,curl,https://www.mediahuis.com/en/brands/zeitung-am-sonntag,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0825,2026-12-05,curl,https://www.mediahuis.com/en/brands/metro,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0826,2026-12-05,curl,https://www.mediahuis.com/en/brands/audiohuis,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0827,2026-12-05,curl,https://www.mediahuis.com/en/brands/nostalgie,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0828,2026-12-05,curl,https://www.mediahuis.com/en/brands/radio-veronica,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0829,2026-12-05,curl,https://www.mediahuis.com/en/brands/slam,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0830,2026-12-05,curl,https://www.mediahuis.com/en/brands/nrj,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0831,2026-12-05,curl,https://www.mediahuis.com/en/brands/nostalgie-fr,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0832,2026-12-05,curl,https://www.mediahuis.com/en/brands/sublime,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0833,2026-12-05,curl,https://www.mediahuis.com/en/brands/radio-latina,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0834,2026-12-05,curl,https://www.mediahuis.com/en/brands/nostalgie-plus,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0835,2026-12-05,curl,https://www.mediahuis.com/en/brands/100-nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0836,2026-12-05,curl,https://www.mediahuis.com/en/brands/culy,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0837,2026-12-05,curl,https://www.mediahuis.com/en/brands/sikkom,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0838,2026-12-05,curl,https://www.mediahuis.com/en/brands/dumpert.nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0839,2026-12-05,curl,https://www.mediahuis.com/en/brands/bedrock.nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0840,2026-12-05,curl,https://www.mediahuis.com/en/brands/manners.nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0841,2026-12-05,curl,https://www.mediahuis.com/en/brands/made-in.be,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0842,2026-12-05,curl,https://www.mediahuis.com/en/brands/jmouders.nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0843,2026-12-05,curl,https://www.mediahuis.com/en/brands/uittipslimburg.nl,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0844,2026-12-05,curl,https://www.mediahuis.com/en/brands/routeyou,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0845,2026-12-05,curl,https://www.mediahuis.com/en/brands/vrouw,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0846,2026-12-05,curl,https://www.mediahuis.com/en/brands/billie,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0847,2026-12-05,curl,https://www.mediahuis.com/en/brands/klenkes,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0848,2026-12-05,curl,https://www.mediahuis.com/en/brands/auto-moto,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0849,2026-12-05,curl,https://www.mediahuis.com/en/brands/telecran,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0850,2026-12-05,curl,https://www.mediahuis.com/en/brands/autovisie,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0851,2026-12-05,curl,https://www.mediahuis.com/en/brands/prive,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0852,2026-12-05,curl,https://www.mediahuis.com/en/brands/flanders-classics,"[curl_portfolios] second pass, rate-limited: HTTP 200; brand page with site link"
+S0853,2026-12-05,curl,https://www.groupelemonde.fr/,[curl_portfolios] TLS error (unrecognized name)
+S0854,2026-12-05,curl,https://www.voxmedia.com/pages/about-vox-media,[curl_portfolios] HTTP 500
+S0855,2026-12-05,curl,https://www.voxmedia.com/brands,[curl_portfolios] HTTP 404
+S0856,2026-12-05,curl,https://www.prisa.com/en,[curl_portfolios] HTTP 200; links the media page
+S0857,2026-12-05,curl,https://www.prisamedia.com/,[curl_portfolios] DNS failure
+S0858,2026-12-05,curl,https://www.voxmedia.com/,"[curl_portfolios] HTTP 200; portfolio: Curbed, The Cut, Grub Street, Intelligencer, New York Magazine, The Strategist, Vox, Vulture"
+S0859,2026-12-05,curl,https://groupelemonde.fr/,[curl_portfolios] DNS failure
+S0860,2026-12-05,WebSearch,Vox Media sells The Verge Eater SB Nation 2026,"[curl_portfolios] Lupa Systems bought Vox.com, NYMag and podcasts (2026-05); Penske Media to buy The Verge, Eater, SB Nation and others (2026-06-18)"
+S0861,2026-12-05,WebSearch,Groupe Le Monde nos titres Le Monde Télérama Courrier international La Vie L'Obs HuffPost site officiel groupe,[curl_portfolios] no group site found; Wikipedia and OJIM list the titles
+S0862,2026-12-05,curl,https://www.mpublicite.fr/,[curl_portfolios] TLS certificate mismatch
+S0863,2026-12-05,curl,https://www.groupe-lemonde.fr/,[curl_portfolios] DNS failure
+S0864,2026-12-05,curl,https://mpublicite.fr/,"[curl_portfolios] HTTP 200; maintenance page, no brand list"
+S0865,2026-12-05,curl,https://www.lemonde.fr/mentions-legales/,[curl_portfolios] HTTP 402
+S0866,2026-12-05,curl,https://fr.wikipedia.org/wiki/Groupe_Le_Monde,[curl_portfolios] HTTP 200; titles of the group (used as secondary list)
+S0867,2026-12-05,curl,https://www.courrierinternational.com/,[curl_portfolios] HTTP 200; title site
+S0868,2026-12-05,curl,https://www.monde-diplomatique.fr/,[curl_portfolios] HTTP 200; title site
+S0869,2026-12-05,curl,https://www.lavie.fr/,[curl_portfolios] HTTP 200; title site
+S0870,2026-12-05,curl,https://www.prisa.com/media-en/,[curl_portfolios] HTTP 200; PRISA Media brands with sites (25 linked hosts)
+S0871,2026-12-05,WebSearch,Groupe SIPA Ouest-France nos marques titres Le Maine Libre Presse Océan Courrier de l'Ouest 20 Minutes actu.fr,[curl_portfolios] four dailies; Groupe actu (actu.fr) is a SIPA subsidiary; SIPA exiting 20 Minutes
+S0872,2026-12-05,curl,https://www.sipa-ouestfrance.fr/,[curl_portfolios] DNS failure
+S0873,2026-12-05,curl,https://www.groupe-sipa-ouest-france.fr/,[curl_portfolios] HTTP 403
+S0874,2026-12-05,curl,https://www.additi.fr/,"[curl_portfolios] HTTP 200 (additi.ouest-france.fr); names Ouest-France, Presse Océan, Courrier de l'Ouest, Le Maine Libre, maVille, Diverto"
+S0875,2026-12-05,curl,https://www.madsack.de/,"[curl_portfolios] HTTP 200; 23 regional newspaper brands, RND"
+S0876,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/,[curl_portfolios] HTTP 200; links product overview
+S0877,2026-12-05,curl,https://www.economistgroup.com/,"[curl_portfolios] HTTP 200; three brands: The Economist, Economist Enterprise, Economist Education"
+S0878,2026-12-05,curl,https://www.independent.co.uk/service/about-us,[curl_portfolios] HTTP 404 page; footer links the US and Spanish editions and the licensed language editions
+S0879,2026-12-05,curl,https://www.faz.net/faz-group/,[curl_portfolios] HTTP 404
+S0880,2026-12-05,curl,https://www.madsack.de/portfolio/,[curl_portfolios] HTTP 200; no content titles
+S0881,2026-12-05,curl,https://www.madsack.de/portfolio/journalistische-staerke/,[curl_portfolios] HTTP 200; media brands with sites
+S0882,2026-12-05,curl,https://www.madsack.de/portfolio/digitale-weitsicht/,[curl_portfolios] HTTP 200; no content titles
+S0883,2026-12-05,curl,https://www.madsack.de/portfolio/nationale-groesse/,[curl_portfolios] HTTP 200; no content titles
+S0884,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/,[curl_portfolios] HTTP 200; product slugs
+S0885,2026-12-05,curl,https://www.economistgroup.com/businesses/economist-enterprise,"[curl_portfolios] HTTP 200 (economistenterprise.com); links eiu.com, economistenterprise.com"
+S0886,2026-12-05,curl,https://www.economistgroup.com/businesses/economist-education,[curl_portfolios] HTTP 200; education.economist.com
+S0887,2026-12-05,curl,https://www.economistgroup.com/businesses,"[curl_portfolios] HTTP 200; economist.com, economistenterprise.com"
+S0888,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/deutsch-perfekt/,[curl_portfolios] HTTP 200; product page with site link
+S0889,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/ecoute/,[curl_portfolios] HTTP 200; product page with site link
+S0890,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/ecos/,[curl_portfolios] HTTP 200; product page with site link
+S0891,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/adesso/,[curl_portfolios] HTTP 200; product page with site link
+S0892,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/spotlight/,[curl_portfolios] HTTP 200; product page with site link
+S0893,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/business-spotlight/,[curl_portfolios] HTTP 200; product page with site link
+S0894,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/kunst-und-auktionen/,[curl_portfolios] HTTP 200; product page with site link
+S0895,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/weltkunst/,[curl_portfolios] HTTP 200; product page with site link
+S0896,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/e-fellows/,[curl_portfolios] HTTP 200; product page with site link
+S0897,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/academics/,[curl_portfolios] HTTP 200; product page with site link
+S0898,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/studienfuehrer/,[curl_portfolios] HTTP 200; product page with site link
+S0899,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/zeit-leo/,[curl_portfolios] HTTP 200; product page with site link
+S0900,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/goodjobs/,[curl_portfolios] HTTP 200; product page with site link
+S0901,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/zeit-fuer-die-schule/,[curl_portfolios] HTTP 200; product page with site link
+S0902,2026-12-05,curl,https://www.zeit-verlagsgruppe.de/produkte/die-zeit/,[curl_portfolios] HTTP 200; product page with site link
+S0903,2026-12-05,curl,https://www.independentadvertising.com/,"[curl_portfolios] HTTP 200; Independent Media comprises The Independent, The Standard, Bulletin, BuzzFeed UK, HuffPost UK, Tasty UK, Seasoned, IndyBest, indy100"
+S0904,2026-12-05,curl,https://aboutus.ft.com/,[curl_portfolios] HTTP 200; FT Group overview
+S0905,2026-12-05,curl,https://verlag.faz.net/,[curl_portfolios] HTTP 200 (frankfurterallgemeine.de); company site
+S0906,2026-12-05,curl,https://www.faz.net/asv/unternehmen/,[curl_portfolios] HTTP 404
+S0907,2026-12-05,curl,https://www.frankfurterallgemeine.de/unsere-produkte,"[curl_portfolios] HTTP 200; products: faz.net, F.A.Z. Metropol (faz-metropol.de), archive, shop"
+S0908,2026-12-05,curl,https://www.frankfurterallgemeine.de/karriere/tochterunternehmen,"[curl_portfolios] HTTP 200; subsidiaries (service companies, no further titles)"
+S0909,2026-12-05,curl,https://aboutus.ft.com/company/ft-group,"[curl_portfolios] HTTP 200; FT, FT Chinese, FT Specialist, Headspring"
+S0910,2026-12-05,curl,https://www.ftspecialist.com/,[curl_portfolios] HTTP 200; 16 specialist brands
+S0911,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/fund-management-professionals/asset-allocator/,[curl_portfolios] HTTP 200; brand page with site link
+S0912,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/fund-management-professionals/boardiq/,[curl_portfolios] HTTP 200; brand page with site link
+S0913,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/fund-management-professionals/fundfire/,[curl_portfolios] HTTP 200; brand page with site link
+S0914,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/fund-management-professionals/ignites/,[curl_portfolios] HTTP 200; brand page with site link
+S0915,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/fund-management-professionals/mandatewire/,[curl_portfolios] HTTP 200; brand page with site link
+S0916,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/financial-advisers/financial-advisor-iq/,[curl_portfolios] HTTP 200; brand page with site link
+S0917,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/financial-advisers/ftadviser/,[curl_portfolios] HTTP 200; brand page with site link
+S0918,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/banking-professionals/professional-wealth-management/,[curl_portfolios] HTTP 200; brand page with site link
+S0919,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/banking-professionals/the-banker/,[curl_portfolios] HTTP 200; brand page with site link
+S0920,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/banking-professionals/the-banker-database/,[curl_portfolios] HTTP 200; brand page with site link
+S0921,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/sustainable-professionals/sustainable-views/,[curl_portfolios] HTTP 200; brand page with site link
+S0922,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/personal-investors/investors-chronicle/,[curl_portfolios] HTTP 200; brand page with site link
+S0923,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/economic-development-and-foreign-investment-professionals/fdi-intelligence/,[curl_portfolios] HTTP 200; brand page with site link
+S0924,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/us-corporate-boards/agenda/,[curl_portfolios] HTTP 200; brand page with site link
+S0925,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/us-insurance-professionals/health-payer-specialist/,[curl_portfolios] HTTP 200; brand page with site link
+S0926,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/us-insurance-professionals/life-annuity-specialist/,[curl_portfolios] HTTP 200; brand page with site link
+S0927,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/us-insurance-professionals/pc-specialist/,[curl_portfolios] HTTP 200; brand page with site link
+S0928,2026-12-05,curl,https://www.ftspecialist.com/en-gb/our-brands/biopharma-professionals/endpoints/,[curl_portfolios] HTTP 200; brand page with site link
+S0929,2026-12-05,WebSearch,Future plc full list of brands websites Android Central iMore MusicRadar Real Homes ITPro portfolio page,[curl_portfolios] pointed to futureplc.com/brands/a-z/
+S0930,2026-12-05,curl,https://www.futureplc.com/brands/a-z/,"[curl_portfolios] HTTP 200; A-Z brand list, 121 brand links (99 hosts)"
+S0931,2026-12-05,curl,https://www.hearst.es/,"[curl_portfolios] HTTP 200; unit home page, brand sites not linked"
+S0932,2026-12-05,curl,https://www.hearst.it/,"[curl_portfolios] HTTP 200; unit home page, brand sites not linked"
+S0933,2026-12-05,curl,https://www.hearst.nl/,"[curl_portfolios] HTTP 200; unit home page, brand sites not linked"
+S0934,2026-12-05,curl,https://www.hearst.co.jp/,"[curl_portfolios] HTTP 200; unit home page, brand sites not linked"
+S0935,2026-12-05,curl,https://www.hearst.com.tw/,"[curl_portfolios] HTTP 200; unit home page, brand sites not linked"
+S0936,2026-12-05,curl,https://www.hearst.com.cn/,[curl_portfolios] connection failed
+S0937,2026-12-05,curl,https://www.businesswire.com/news/home/20260928771743/en/USA-TODAY-Co.-and-Lee-Enterprises-Realign-Local-Newspaper-Portfolios,[curl_portfolios] HTTP/2 stream error; not read
+S0938,2026-12-05,curl,"https://editorandpublisher.com/stories/usa-today-takes-arizona-daily-star-as-lee-acquires-four-newspapers,263763",[curl_portfolios] HTTP 200; confirms the 2026-09-28 swap and the four papers
+S0939,2026-12-05,curl,https://fr.themedialeader.com/?p=95898,[curl_portfolios] HTTP 200; Groupe actu (ex-Publihebdos) is part of groupe SIPA Ouest-France; used as secondary source for actu.fr

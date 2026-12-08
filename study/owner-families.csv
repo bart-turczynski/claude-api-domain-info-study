@@ -1,0 +1,7 @@
+owners_run,classes_run,psl_run,view,large,names,refused,share_names,families,names_in_families,refused_in_families,families_any_refused,families_all_refused,families_split,large_families,names_in_large,units,units_refused_any,share_units_any,units_refused_all,share_units_all,share_units_mean
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,label,kept,100000,1692,0.0169,6658,18482,429,298,33,265,2,308,88176,1561,0.0177,1296,0.0147,0.0159
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,label,dissolved,100000,1692,0.0169,6656,18174,429,298,33,265,2,308,88482,1561,0.0176,1296,0.0146,0.0159
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,wikidata,kept,100000,1692,0.0169,1115,3255,156,76,44,32,0,0,97860,1612,0.0165,1580,0.0161,0.0163
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,wikidata,dissolved,100000,1692,0.0169,1115,3255,156,76,44,32,0,0,97860,1612,0.0165,1580,0.0161,0.0163
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,combined,kept,100000,1692,0.0169,6901,20482,520,317,47,270,3,387,86419,1489,0.0172,1219,0.0141,0.0154
+wikidata-owners-20261113,wikidata-owner-classes-20261114,psl-20261113,combined,dissolved,100000,1692,0.0169,6901,20136,520,317,47,270,3,387,86765,1489,0.0172,1219,0.0140,0.0153

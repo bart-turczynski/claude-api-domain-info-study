@@ -1,0 +1,20 @@
+# The data archive is unpacked into data/ (README.md); git keeps its hashes in data/SHA256SUMS.
+data/raw/domaininfo-tranco-PY2NJ/
+data/raw/ut1-20261204/
+data/raw/wikidata-owners-20261113/
+data/raw/wikidata-owner-classes-20261114/
+data/derived/crux-features.csv
+data/derived/curlie-columns.*
+data/derived/domaininfo-names.csv
+data/derived/haiku-columns.*
+data/derived/owner-families.csv
+data/derived/owner-families.json
+data/derived/wikidata-*
+
+# The built paper
+paper/build/
+
+__pycache__/
+.DS_Store
+.Rhistory
+.RData

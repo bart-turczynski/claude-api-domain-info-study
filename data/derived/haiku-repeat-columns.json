@@ -1,0 +1,31 @@
+{
+ "effort": "low",
+ "languages_file": "scripts/iso639-languages.txt",
+ "languages_sha256": "f950c450394e8bb7d71b4271cd4e34c54edaf702c3dd15282cc623264a6efd82",
+ "model": "claude-haiku-5-5",
+ "prompt_file": "study/haiku-prompt-v1.md",
+ "prompt_sha256": "6258bed5f078e2fbac6f5ee2fd6db552f56d15af21d11902e01a2300416da264",
+ "raw_run": "haiku-names-check-20261113",
+ "results_sha256": {
+  "round-01/results-000.jsonl": "5db19183278388a212d90cd620ada9d85b0923cc4879087c0ec2567b03216617"
+ },
+ "run_json_sha256": "72a01a9eea9a42ff71329f0ce25943f88b8c5281b8a74f76bda0955d243709b9",
+ "source": "haiku-names",
+ "stats": {
+  "failed": 0,
+  "forced_unknown": 0,
+  "names": 200,
+  "ok": 200,
+  "round_status": {
+   "1": {
+    "ok": 200
+   }
+  },
+  "rounds": 1,
+  "scope_dropped": 0,
+  "scope_missing": 0,
+  "status": {
+   "ok": 200
+  }
+ }
+}

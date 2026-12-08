@@ -1,0 +1,201 @@
+rank,domain,site_type_haiku,news_publisher_haiku,news_scope_haiku,language_haiku,evidence_haiku,recognized_haiku,status_haiku,round_haiku
+956,character.ai,online_service,no,,en,"Character.AI is a web platform for chatting with user-created AI characters, functioning as an AI tool and service; not a news site.",true,ok,1
+1548,shahvani.com,unknown,unknown,,unknown,"I do not recognise the domain shahvani.com as a specific site or organisation, so I cannot ground its function or language.",false,ok,1
+3219,nipr.mil,unknown,unknown,,unknown,"I do not recognise the specific domain nipr.mil; it appears to be a US military network domain (NIPRNet), but I have no grounded knowledge of a site at this name.",false,ok,1
+3476,prtimes.jp,online_service,no,,ja,"PR Times is a Japanese press-release distributor that companies use to publish their own announcements, not staff-edited news coverage.",true,ok,1
+3702,ventraip.net.au,commerce,no,,en,"VentraIP is an Australian web hosting and internet service provider whose site mainly sells domains, hosting and internet plans to consumers online.",true,ok,1
+3748,uniqlo.com,commerce,no,,en,"Global online store of the Japanese apparel brand UNIQLO selling clothing to consumers, with multilingual editions; main purpose is retail rather than news.",true,ok,1
+5158,ilmessaggero.it,editorial,yes,general,it,Il Messaggero is a long-established Italian daily newspaper with its own editorial staff covering national and international current events.,true,ok,1
+5932,share-dns.net,unknown,unknown,,unknown,I do not recognise the domain share-dns.net and cannot tell what it does from the name alone.,false,ok,1
+7362,qustodio.com,online_service,no,,en,"Qustodio is a parental control and screen-time monitoring app and web service, a tool people use on the site itself; it is not a news publisher.",true,ok,1
+7543,convertkit.com,online_service,no,,en,"ConvertKit is a known email marketing and creator newsletter SaaS platform (now Kit), used by creators to build audiences and send newsletters, so it is a web tool rather than a news publisher.",true,ok,1
+7973,chmfin.com,unknown,unknown,,unknown,"I do not recognise the specific site chmfin.com and have no grounded knowledge of what it does, so I cannot classify it beyond the name.",false,ok,1
+8399,uoguelph.ca,education_research,no,,en,"University of Guelph's main website in Ontario, Canada, a public university presenting programs, research and campus information.",true,ok,1
+9561,wholefoodsmarket.com,commerce,no,,en,"Whole Foods Market is a US supermarket chain whose website mainly sells groceries and offers store and delivery services, with recipes and wellness articles as secondary content.",true,ok,1
+9715,trueconf.com,corporate,no,,en;ru,"I know TrueConf as a video conferencing software vendor, and its site mainly presents the company and its conferencing products, with English and Russian versions.",true,ok,1
+11618,rapidshare.com,online_service,no,,en,"RapidShare is a well-known file hosting and sharing service where users upload and download files, so it is an online service rather than a news or content site.",true,ok,1
+13437,codeproject.com,reference,no,,en,"CodeProject is a well-known developer site hosting programming articles, tutorials and code samples, a reference-style resource rather than a news outlet.",true,ok,1
+14035,webinar.ru,unknown,unknown,,unknown,I do not specifically recognise webinar.ru; the name suggests online seminars but I have no grounded knowledge of this site.,false,ok,1
+14360,gadsme.com,unknown,unknown,,unknown,"I do not recognise the domain gadsme.com as a specific site, so I have no grounded knowledge of what it does.",false,ok,1
+14793,slack-redir.net,unknown,unknown,,unknown,I do not recognise slack-redir.net as a specific site; the name suggests a redirect service for Slack but I have no grounded knowledge of it.,false,ok,1
+15318,deichmann.com,commerce,no,,de;en,"Deichmann is a German shoe retailer whose website sells footwear online and in its stores, with a multilingual site mainly in German and English.",true,ok,1
+16168,investingchannel.com,unknown,unknown,,unknown,"I do not have grounded knowledge of this specific site's function, so I cannot classify it beyond the name.",false,ok,1
+16333,nationalrail.co.uk,commerce,no,,en,"Official National Rail website for UK train times, journey planning and ticket sales, run by the rail industry; main function is selling rail tickets to consumers.",true,ok,1
+16371,delfi.lv,editorial,yes,general,lv;ru,"Delfi.lv is a major Latvian online news portal publishing staff-edited general news on current events in Latvia and abroad, with Latvian and some Russian-language content.",true,ok,1
+16904,accounts.dev,unknown,unknown,,unknown,"I do not recognise the domain accounts.dev as a specific site or organisation, so I cannot say what it is for.",false,ok,1
+18366,playnccdn.com,unknown,unknown,,unknown,I do not recognise the domain playnccdn.com as a specific site or organisation; the name suggests a CDN-style host but I have no grounded knowledge of it.,false,ok,1
+18493,skyscanner.de,commerce,no,,de,"German edition of Skyscanner, the travel search and booking comparison service for flights, hotels and car hire, so it sells travel to consumers rather than publishing news.",true,ok,1
+18577,rekhta.org,reference,no,,ur;hi,"Rekhta is a digital library and archive of Urdu and Hindi poetry, ghazals and literature with dictionaries and text resources, not a news outlet.",true,ok,1
+19203,exct.net,unknown,unknown,,unknown,"I do not recognise the specific site exct.net and have no grounded knowledge of what it does, so I cannot classify it.",false,ok,1
+19350,uqload.vc,community,no,,unknown,"I recognise Uqload as a video file-hosting service used for uploading and embedding videos, which fits blog and video hosting under community; I do not know its content language.",true,ok,1
+19439,hidglobal.com,corporate,no,,en,"HID Global is a known identity and security technology company whose website presents its products, solutions and investor and press-release information, so it is a corporate site, not a news publisher.",true,ok,1
+19550,epochtimes.com,editorial,yes,general,en,"The Epoch Times is a known international newspaper and news website publishing daily general news coverage in English, with Chinese-language editions.",true,ok,1
+19602,polestar.com,corporate,no,,en,"Polestar is the electric performance car brand; its polestar.com site presents the company, its vehicles and investor information, with no news publishing as a main function.",true,ok,1
+19707,football.ua,editorial,yes,specialist,uk,"football.ua is a Ukrainian football news website publishing staff-written coverage of football matches, clubs and transfers for readers.",true,ok,1
+19741,nt.gov.au,public_civic,no,,en,"nt.gov.au is the official website of the Northern Territory Government in Australia, a government site rather than a news outlet.",true,ok,1
+20160,pfxprod.com,unknown,unknown,,unknown,I do not recognise the domain pfxprod.com and have no grounded knowledge of what it does.,false,ok,1
+20232,laxd.com,editorial,yes,specialist,en,"LAX.com (laxd.com) is a sports news and results/community site covering lacrosse, but I rely only on general knowledge that it is a lacrosse news outlet; its main functions are editorial coverage and scores, so I label it editorial.",true,ok,1
+20236,pypa.io,reference,no,,en,"pypa.io is the Python Packaging Authority's documentation site for packaging tools such as pip and setuptools, which is reference material, not news.",true,ok,1
+22129,viaggiatreno.it,online_service,no,,it,"ViaggiaTreno is the Italian rail operator's real-time train tracking and timetable lookup tool, a service used on the site itself rather than a news publication.",true,ok,1
+22573,wku.edu,education_research,no,,en,"wku.edu is the official website of Western Kentucky University, a public university in Bowling Green, Kentucky, USA.",true,ok,1
+23060,myfico.com,online_service,no,,en,"myfico.com is the consumer site of FICO, offering credit scores and credit-monitoring tools for individuals, a service people use on the site itself.",true,ok,1
+23094,giornalone.it,unknown,unknown,,unknown,"I do not reliably recognise giornalone.it well enough to describe what it does, so I cannot label it beyond the name.",false,ok,1
+23257,pennmedicine.org,education_research,no,,en,"Penn Medicine is the academic health system of the University of Pennsylvania, running hospitals, clinical care and medical research; its site mainly provides patient care information and presents the institution, not news as a main function.",true,ok,1
+23415,workorder.support,unknown,unknown,,unknown,I do not recognise this specific domain name; the wording suggests a work-order or support service but that is a guess from the name alone.,false,ok,1
+23584,xcoinsystem.com,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot say what it does; the name alone is not enough to tell.",false,ok,1
+24055,lacasadelosfamososmexico.tv,unknown,unknown,,unknown,"I know of the reality show La Casa de los Famosos, but I do not recognise this specific domain or what it hosts, so I cannot label it.",false,ok,1
+24189,comss.one,unknown,unknown,,unknown,I do not recognise the domain comss.one and have no grounded knowledge of what it does.,false,ok,1
+25030,tpv-analytics.com,unknown,unknown,,unknown,I do not recognise the specific domain tpv-analytics.com; the name alone suggests an analytics business but I have no grounded knowledge of what it does.,false,ok,1
+25342,cdn-d12.com,unknown,unknown,,unknown,I do not recognise this specific domain name; the cdn- prefix suggests infrastructure but I have no grounded knowledge of it.,false,ok,1
+25638,topfinancial.ca,unknown,unknown,,unknown,"I do not recognise the domain topfinancial.ca as a specific site or organisation, so I cannot tell what it does beyond its wording.",false,ok,1
+26031,gardeningknowhow.com,editorial,no,,en,"Gardening Know How is a known English-language gardening advice and how-to content site, not a news outlet, with staff-written guides rather than current-events coverage.",true,ok,1
+26657,jkcdns.com,unknown,unknown,,unknown,I do not recognise the domain jkcdns.com and have no grounded knowledge of what it serves; the name suggests a CDN but that is only a guess from the wording.,false,ok,1
+26938,buzzerbeater.com,entertainment,no,,en,"Buzzer Beater is a long-running online basketball manager game in which users run teams, so its main purpose is leisure gaming rather than news.",true,ok,1
+27010,wmata.com,public_civic,no,,en,"WMATA.com is the official website of the Washington Metropolitan Area Transit Authority, a public transit agency serving the Washington DC region, providing schedules, fares and service information; not a news publisher.",true,ok,1
+27662,ah.gov.cn,public_civic,no,,zh-Hans,"ah.gov.cn is the official Anhui provincial government portal in China, a government site rather than a news publisher.",true,ok,1
+28799,mandarake.co.jp,commerce,no,,ja,"Mandarake is a Japanese retailer and online marketplace for second-hand anime, manga, doujinshi and collectible goods, not a news site.",true,ok,1
+28879,fluxsp.com,unknown,unknown,,unknown,"I do not recognise the domain fluxsp.com as a specific site or organisation, so I cannot ground any label in knowledge of what it does.",false,ok,1
+29592,simplelivingshop.site,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot rely on any knowledge of what it does; the name alone suggests a shop but that is not grounds for classification.",false,ok,1
+30887,playerauctions.com,commerce,no,,en,"PlayerAuctions is a marketplace where users buy and sell video game currency, accounts and items, so it is a consumer commerce site and not a news publisher.",true,ok,1
+30984,webexapis.com,infrastructure,no,,zxx,"webexapis.com is the Cisco Webex REST API endpoint domain used by applications and devices, serving machines rather than people.",true,ok,1
+31310,ksdk.com,editorial,yes,local,en,"KSDK.com is the website of NBC affiliate KSDK in St. Louis, publishing regularly updated local news, weather and sports coverage for the St. Louis region.",true,ok,1
+31577,commercialappeal.com,editorial,yes,local,en,"The Commercial Appeal is a long-established daily newspaper serving Memphis, Tennessee, publishing staff-reported local news on a regular schedule.",true,ok,1
+31841,hh.kz,online_service,no,,ru;kk,"I recognise hh.kz as the Kazakhstan edition of the HeadHunter job-search platform, a tool for job seekers and employers, not a news site.",true,ok,1
+33329,play-asia.com,commerce,no,,en,"Play-Asia.com is a known online retailer selling video games, consoles and Asian import media to consumers, with English-language store pages.",true,ok,1
+33727,stevemadden.com,commerce,no,,en,"Steve Madden is a footwear and accessories brand whose website mainly sells its products online to consumers, and it is not a news outlet.",true,ok,1
+34710,sunlife.com,finance,no,,en,"Sun Life is a Canadian financial services company offering insurance, wealth and asset management; its site presents these products and investor information, and it is not a news publisher.",true,ok,1
+34827,samokat.io,unknown,unknown,,unknown,"I do not recognise samokat.io specifically; I know the Samokat grocery delivery brand mainly at samokat.ru, so I cannot confirm what this domain does.",false,ok,1
+35347,mec.ca,commerce,no,,en;fr,"mec.ca is the website of Mountain Equipment Co-op, a Canadian member-owned retailer selling outdoor gear and clothing online in English and French.",true,ok,1
+35537,blogofanna.site,unknown,unknown,,unknown,I do not recognise the domain blogofanna.site as a specific site and cannot infer its function from the name alone.,false,ok,1
+35632,net318.cn,unknown,unknown,,unknown,I do not recognise the domain net318.cn and have no grounded knowledge of what it does.,false,ok,1
+36624,cyberport.de,commerce,no,,de,"Cyberport.de is the German online shop for computers, components and electronics, selling goods to consumers.",true,ok,1
+36916,matific.com,education_research,no,,en,"Matific is a known edtech provider of subscription math games and activities for primary school classrooms, which fits an online learning provider rather than news.",true,ok,1
+38021,pacourts.us,public_civic,no,,en,"pacourts.us is the official website of the Pennsylvania Unified Judicial System, a government court system that publishes court information and notices, not news.",true,ok,1
+38150,ba.com,commerce,no,,en,"ba.com is the British Airways corporate-branded airline site where customers book flights and manage travel, a travel booking service rather than a news outlet.",true,ok,1
+38342,pentair.com,corporate,no,,en,"Pentair is a water treatment and pool equipment manufacturer whose website presents the company, its products and investor information; it does not sell goods online as its main function and its newsroom is corporate press releases.",true,ok,1
+38503,southwestwifi.com,unknown,unknown,,unknown,I do not recognise this specific domain; the name suggests a local internet or wifi provider but that is only a guess from the wording.,false,ok,1
+38742,cgsociety.org,community,no,,en,"CGSociety is a community forum and portfolio site for digital and 3D artists, with user galleries, forums and tutorials, and it is not mainly a news publisher.",true,ok,1
+39707,hackerearth.com,education_research,no,,en,"HackerEarth is a platform for coding challenges, hackathons, and technical assessments and courses for developers and recruiters, not a news publisher.",true,ok,1
+40080,lyko.com,commerce,no,,en;de,"Lyko is a Nordic-German online beauty retailer selling cosmetics and skincare to consumers, not a news site.",true,ok,1
+42146,analysiscloud.info,unknown,unknown,,unknown,I do not recognise the domain analysiscloud.info as a specific site; the name alone does not establish what it does.,false,ok,1
+42376,wikimd.org,community,no,,en,"WikiMD is a medical encyclopedia wiki that Wikipedia-style editors build, so it is labelled community as an editable wiki, not news.",true,ok,1
+42730,nml.com,unknown,unknown,,unknown,"I do not recognise nml.com as a specific site or organisation, so I cannot say what it does.",false,ok,1
+43595,cnb.cool,unknown,unknown,,unknown,I do not recognise the domain cnb.cool and have no grounded knowledge of what it does.,false,ok,1
+43785,getfirebug.com,corporate,no,,en,"I know getfirebug.com as the product site for Firebug, a free web-development add-on for Firefox that presented and distributed the tool, with no news coverage.",true,ok,1
+45942,pyn.ru,unknown,unknown,,unknown,I do not recognise the domain pyn.ru and have no grounded knowledge of what it does.,false,ok,1
+46330,bgaming-system.com,unknown,unknown,,unknown,I do not recognise this specific domain name; the wording suggests a gaming-related business but that is only a guess from the name.,false,ok,1
+46751,ignitioncasino.eu,gambling,no,,en,"Ignition Casino is a known online poker and casino operator that takes bets, so its main function is gambling; it is not a news publisher.",true,ok,1
+46824,westminster.gov.uk,public_civic,no,,en,"Official website of Westminster City Council, the local government authority for the City of Westminster in London, providing council services and information.",true,ok,1
+47476,hudie920.com,unknown,unknown,,unknown,I do not recognise the domain hudie920.com and have no grounded knowledge of what it does.,false,ok,1
+47648,sportsbookreview.com,gambling,no,,en,"SportsBookReview is a well-known sports betting site offering odds comparison, picks, tips and bookmaker reviews, so its main purpose is directing visitors to bookmakers.",true,ok,1
+47749,ihago.net,unknown,unknown,,unknown,"I do not reliably recognise ihago.net as a specific site; the name resembles the Hago social gaming brand, but I cannot confirm what this domain itself does.",false,ok,1
+47976,vestas.com,corporate,no,,en,"Vestas is the Danish wind turbine manufacturer; its .com site presents the company, its products and investor information, with news releases from its corporate newsroom rather than independent editorial coverage.",true,ok,1
+48155,civilaviation.gov.in,public_civic,no,,en;hi,"Official website of India's Ministry of Civil Aviation, a government ministry site that posts notices and press releases rather than independent news coverage.",true,ok,1
+48545,alliedmods.net,community,no,,en,"AlliedModders is a community forum and file host for Source engine game modding and SourceMod plugins, with content mainly posted by users.",true,ok,1
+48689,telva.com,editorial,no,,es,"Telva is a Spanish women's lifestyle and fashion magazine from the Vocento group, covering beauty, fashion and wellbeing rather than current-events news.",true,ok,1
+48985,ufhealth.org,corporate,no,,en,"UF Health is the University of Florida's academic health system, presenting its hospitals, clinics and patient services; it is not a news outlet.",true,ok,1
+49268,jackinthebox.com,commerce,no,,en,"Jack in the Box is a US fast-food restaurant chain whose website mainly offers menus, locations and online food ordering, not news.",true,ok,1
+49671,fountain.com,online_service,no,,en,"I recognise fountain.com as Fountain, a hiring and workforce-management software platform for hourly workers, which is a web app rather than a news or editorial site.",true,ok,1
+50321,kickass.ws,unknown,unknown,,unknown,"I know the KickassTorrents brand, but I do not have grounded knowledge of what the kickass.ws domain itself currently serves, so I cannot label it.",false,ok,1
+51208,computeruniverse.net,commerce,no,,de,"Computeruniverse.net is an online retailer selling computer hardware, software and electronics to consumers, primarily German-language, based in Germany.",true,ok,1
+51729,teleport.com,unknown,unknown,,unknown,"I cannot confidently identify what teleport.com itself does; the name alone matches several unrelated organisations, so I do not recognise this specific site.",false,ok,1
+52045,duluthnewstribune.com,editorial,yes,local,en,"Duluth News Tribune is a daily newspaper serving Duluth, Minnesota and the Northland region, publishing staff-reported local news.",true,ok,1
+53117,gtaforums.com,community,no,,en,"GTAForums is a long-running fan forum for the Grand Theft Auto games where users post discussions, mods and questions, though it also carries some gaming news.",true,ok,1
+55031,xiaoba001.com,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot say what it does; the name alone is not evidence of its function.",false,ok,1
+55140,willer.co.jp,commerce,no,,ja,"I recognise willer.co.jp as the site of Willer Inc., the Japanese operator behind Willer Express highway buses, whose site mainly sells bus tickets and travel bookings in Japanese.",true,ok,1
+55389,blancco.cloud,unknown,unknown,,unknown,"I do not specifically recognise blancco.cloud; Blancco is a known data-erasure software company, but I have no grounded knowledge of this particular domain's content.",false,ok,1
+55663,edgedns.co,unknown,unknown,,unknown,I do not recognise the domain edgedns.co and cannot tell what it does from the name alone.,false,ok,1
+55671,sita.sk,editorial,yes,general,sk,"I recognise sita.sk as the website of SITA, the Slovak press agency, which publishes edited news on current events in Slovak.",true,ok,1
+56345,footba11.net,unknown,unknown,,unknown,I do not recognise the domain footba11.net as a specific site; the name alone suggests football content but I have no grounded knowledge of what it does.,false,ok,1
+56656,avid.wiki,unknown,unknown,,unknown,I do not recognise avid.wiki as a specific site; the name alone does not tell me its function.,false,ok,1
+56720,sunbeltsoftware.com,corporate,no,,en,"Sunbelt Software is a known software company whose site presents its security products and corporate information, not news.",true,ok,1
+56756,nudgesecurity.io,corporate,no,,en,"Nudge Security is a SaaS security company whose website presents its product and company to businesses, with no news publishing as a main function.",true,ok,1
+57355,tatacapital.com,finance,no,,en,"Tata Capital is an Indian non-banking financial company offering loans, investments and insurance products, and its website is corporate financial-services information rather than news.",true,ok,1
+57374,pikoya.com,unknown,unknown,,unknown,I do not recognise the domain pikoya.com and have no grounded knowledge of what it does.,false,ok,1
+57431,vhx.com,online_service,no,,en,"VHX is a software platform that lets creators host, stream and sell their own video subscriptions, so it is a web service rather than a news or media site.",true,ok,1
+57521,cdnhom.com,unknown,unknown,,unknown,"I do not recognise the domain cdnhom.com as a specific known site or organisation, so I cannot say what it does.",false,ok,1
+57701,movabletype.com,online_service,no,,en,"Movable Type is a known blogging and content management platform (Six Apart, now Movable Type LLC), a software service rather than a news outlet.",true,ok,1
+58168,kepco.co.kr,corporate,no,,ko,"KEPCO (Korea Electric Power Corporation) is the state-owned electricity utility; its site presents the company, its services and investor information, with a corporate newsroom that is not a main news publisher.",true,ok,1
+58958,emburse.app,online_service,no,,en,Emburse is a business expense management and corporate card software company whose app is a SaaS tool for employees and finance teams.,true,ok,1
+59338,next.ua,editorial,unknown,,uk,"I have a vague recollection of next.ua as a Ukrainian online magazine covering technology, business and lifestyle, but I am not sure whether current-events news is its main function.",true,ok,1
+59613,gameboost.com,unknown,unknown,,unknown,"I do not recognise gameboost.com as a specific site, so I cannot say what it does beyond its name, which is not evidence of its function.",false,ok,1
+59649,faproulette.co,unknown,unknown,,unknown,"I do not recognise the domain faproulette.co or any specific site at that name; the wording suggests a roulette-related site but that is a guess, not knowledge.",false,ok,1
+59950,hl365.com,unknown,unknown,,unknown,"I do not recognise the domain hl365.com, so I have no grounded knowledge of what it does.",false,ok,1
+60334,auqot.com,unknown,unknown,,unknown,I do not recognise the domain auqot.com and have no grounded knowledge of what it does.,false,ok,1
+62572,intymna.pl,unknown,unknown,,unknown,"I do not recognise this specific site; the name suggests a Polish-language intimate-products or related site, but that is only a guess from the wording.",false,ok,1
+63030,iifl.com,finance,no,,en,"I know iifl.com as the website of IIFL, an Indian financial services group offering broking, wealth management and lending, with English-language content.",true,ok,1
+63069,doctorpiter.ru,unknown,unknown,,unknown,I do not recognise the domain doctorpiter.ru as a specific known site; the name alone does not establish its function.,false,ok,1
+63485,stokomani.fr,unknown,unknown,,unknown,I do not recognise the domain stokomani.fr and have no grounded knowledge of what it does.,false,ok,1
+63840,tafeldiploma.nl,unknown,unknown,,unknown,I do not recognise the specific site tafeldiploma.nl; the name suggests a Dutch table-service certificate but I have no grounded knowledge of it.,false,ok,1
+63890,goaloo28.com,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot say what it does.",false,ok,1
+64596,xtremepape.rs,unknown,unknown,,unknown,"I do not recognise the domain xtremepape.rs; it appears to be a Serbian ccTLD name, but that alone does not tell me what the site does.",false,ok,1
+64656,canoe.com,editorial,yes,specialist,en,"canoe.com is the Canadian sports and entertainment news network operated by Post Media/Sun Media (Canoe, formerly Canoe.ca), publishing staff-written sports and entertainment coverage; news is a main function, with sports as the dominant topic.",true,ok,1
+64872,alturl.com,online_service,no,,en,"I recognise alturl.com as a URL shortening web service that users employ to create short links, so it is a tool used on the site itself, not a news site.",true,ok,1
+65168,uniecampus.it,education_research,no,,it,"uniecampus.it is the site of Università eCampus, an Italian private online university, so its function is education.",true,ok,1
+65583,bpifrance-creation.fr,public_civic,no,,fr,"I recognise this as the business-creation guidance portal of Bpifrance, the French state-owned public investment bank, which offers practical guides and funding information for entrepreneurs rather than news.",true,ok,1
+66205,maxnet.ru,unknown,unknown,,unknown,"I do not recognise maxnet.ru as a specific site or organisation, so I cannot describe what it does.",false,ok,1
+66241,stripchats.site,unknown,unknown,,unknown,"I do not recognise the specific domain stripchats.site; it resembles the adult cam site Stripchat, but I have no grounded knowledge of this exact domain.",false,ok,1
+66567,elv.com,unknown,unknown,,unknown,"I do not recognise elv.com specifically; the well-known ELV electronics retailer is at elv.de, so I have no grounded knowledge of this domain's function.",false,ok,1
+67005,bigassz.com,unknown,unknown,,unknown,"I do not recognise the domain bigassz.com as a specific site, so I have no grounded knowledge of its function.",false,ok,1
+67157,benefit-one.inc,unknown,unknown,,unknown,I do not recognise the specific domain benefit-one.inc; the name alone does not tell me what it does.,false,ok,1
+67952,al-islam.org,reference,no,,en,"I know al-islam.org as the Ahlul Bayt Digital Islamic Library Project, a digital library of religious books and texts with no news coverage as a main function.",true,ok,1
+67993,glamlora.com,unknown,unknown,,unknown,"I do not recognise the domain glamlora.com as a specific site, so I have no grounded knowledge of what it does.",false,ok,1
+68508,lsaccess.me,unknown,unknown,,unknown,I do not recognise the domain lsaccess.me and have no grounded knowledge of what it does.,false,ok,1
+69003,dom2.ru,entertainment,no,,ru,"I recognise dom2.ru as the website for Dom-2, a long-running Russian reality TV show, where visitors follow the show's episodes and participants.",true,ok,1
+69017,portnews.ru,editorial,yes,specialist,ru,"PortNews is a Russian-language trade news site covering maritime shipping and port industry, with staff-edited current coverage of that sector.",true,ok,1
+70139,agfg.com.au,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot say what the site does and rely only on the name's wording, which is not evidence of function.",false,ok,1
+70792,highlandradio.com,unknown,unknown,,unknown,I do not specifically recognise highlandradio.com as a known site; the name alone suggests a radio broadcaster but I have no grounded knowledge of it.,false,ok,1
+72554,dcrainmaker.com,editorial,no,,en,"I recognise DC Rainmaker as an English-language sports technology and fitness gadget review blog, with product reviews and guides rather than current-events news coverage as its main function.",true,ok,1
+72894,scotiabankcolpatria.com,finance,no,,es,"I know Scotiabank Colpatria as a Colombian retail bank operated under Scotiabank, so the site serves banking customers.",true,ok,1
+72978,ominho.pt,unknown,unknown,,unknown,I do not reliably recognise the site ominho.pt; the name alone suggests a Portuguese regional site related to Minho but I have no grounded knowledge of what it publishes.,false,ok,1
+73886,wwwxxx.vip,unknown,unknown,,unknown,I do not recognise the domain wwwxxx.vip; the name alone gives no grounded knowledge of what it does.,false,ok,1
+74110,white-pages.gr,unknown,unknown,,unknown,"I do not recognise this specific domain name; it appears to be a Greek white pages style directory, but I have no grounded knowledge of the site itself.",false,ok,1
+74240,isdin.com,corporate,no,,en,"ISDIN is a Spanish dermocosmetics company whose website presents its sun care and skincare products and corporate information; it is a brand site rather than a news outlet, with mainly English content.",true,ok,1
+74309,charlierose.com,editorial,unknown,,en,"I know charlierose.com as the website of the Charlie Rose PBS talk show, offering video interviews and transcripts; I am unsure whether current-events coverage is its main function, so news_publisher is unknown.",true,ok,1
+75725,oxforddnb.com,reference,no,,en,"Oxford Dictionary of National Biography online, a subscription reference database of biographies of notable people from Oxford University Press.",true,ok,1
+76933,indoporn.mobi,unknown,unknown,,unknown,I do not recognise this specific domain; the name suggests adult content but I have no grounded knowledge of the site itself.,false,ok,1
+78397,protectt.ai,corporate,no,,en,"I recognise protectt.ai as the website of Protectt.ai, a mobile app security company that sells runtime protection and fraud-prevention products, so it is a corporate presentation site rather than a news source.",true,ok,1
+79176,ltm.com,unknown,unknown,,unknown,I do not recognise the specific site at ltm.com well enough to say what it does; the name alone is not enough to identify it.,false,ok,1
+79375,unibestzs.com,unknown,unknown,,unknown,I do not recognise the domain unibestzs.com and have no grounded knowledge of what it does.,false,ok,1
+79634,flashexpress.co.th,corporate,no,,th;en,"Flash Express is a Thai parcel delivery and logistics company, and this site presents the company and its services, which are mainly Thai-language with some English.",true,ok,1
+79952,supplyon.com,online_service,no,,en;de,"SupplyOn is a B2B supply chain collaboration platform (SaaS) for manufacturers and their suppliers, based in Germany, so its main function is a web-based service rather than news.",true,ok,1
+80448,tropical-islands.de,commerce,no,,de,"I know Tropical Islands as an indoor tropical leisure resort near Berlin in Brandenburg, and its German site sells day tickets and resort stays.",true,ok,1
+80458,turkish123.pro,unknown,unknown,,unknown,"I do not recognise the domain turkish123.pro as a specific site, so I cannot ground its function or language from knowledge.",false,ok,1
+80617,shoppingchina.com.py,unknown,unknown,,unknown,I do not recognise this specific domain; the name suggests a shopping site in Paraguay (.com.py) but that is guesswork from the wording.,false,ok,1
+82489,livinginsider.com,commerce,no,,en,"Living Insider is a Thailand property listing site in English for buying, selling and renting homes and condos, so its main function is classifieds rather than news.",true,ok,1
+82551,littleleague.org,public_civic,no,,en,"Little League Baseball and Softball's official site, run by a nonprofit youth sports organisation, mainly for league information, registration and event news about its programmes rather than independent current-events reporting.",true,ok,1
+83175,innovation-image.com,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I cannot say what it does; the name alone is not enough to infer its function.",false,ok,1
+83263,ecofamily.hu,unknown,unknown,,unknown,I do not recognise the specific site ecofamily.hu; the name alone suggests a family or eco-themed site but I have no grounded knowledge of it.,false,ok,1
+83823,kirklees.gov.uk,public_civic,no,,en,"Official website of Kirklees Council, the local authority for Kirklees in West Yorkshire, England; government sites are not news publishers.",true,ok,1
+83921,slotnara2.com,unknown,unknown,,unknown,I do not recognise the domain slotnara2.com and have no grounded knowledge of what it does; the name alone suggests slot gambling but that is a guess.,false,ok,1
+84045,boy.jp,unknown,unknown,,unknown,"I do not specifically recognise the domain boy.jp, and the word 'boy' in the name is not evidence of what the site does.",false,ok,1
+84115,bettime90.com,unknown,unknown,,unknown,I do not recognise the domain bettime90.com; the name suggests a betting-related site but I have no grounded knowledge of what it does.,false,ok,1
+85578,happycasastore.it,unknown,unknown,,unknown,I do not recognise the specific domain happycasastore.it; the name suggests a home-goods shop but that is inferred from wording only.,false,ok,1
+85661,racefans.net,editorial,yes,specialist,en,"RaceFans is a long-running English-language motorsport website publishing staff-written Formula 1 and motorsport news, reports and analysis.",true,ok,1
+85784,doujin-th.com,unknown,unknown,,unknown,"I do not recognise the domain doujin-th.com as a specific site, so I cannot say what it does.",false,ok,1
+86175,indielite.org,unknown,unknown,,unknown,"I do not recognise the domain indielite.org as a specific site or organisation, so I cannot ground its function or language.",false,ok,1
+86233,sexaraby.to,unknown,unknown,,unknown,I do not recognise the domain sexaraby.to; the name alone suggests adult content but I have no grounded knowledge of the site.,false,ok,1
+86505,sexvideos.rodeo,unknown,unknown,,unknown,I do not recognise this specific domain name; the .rodeo TLD and the words in the name do not establish what the site does.,false,ok,1
+86879,kqxs.vn,gambling,no,,vi,"I believe kqxs.vn is a Vietnamese lottery results site (kết quả xổ số) that serves lottery players, tied to betting, but I hold only a general recollection of it.",true,ok,1
+87249,world-weather.info,unknown,unknown,,unknown,I do not have grounded knowledge of this specific site; the name suggests weather information but I cannot confirm its function or language.,false,ok,1
+88398,ea77.net,unknown,unknown,,unknown,"I do not recognise the domain ea77.net as a specific site or organisation, so I cannot say what it does.",false,ok,1
+88715,writerpro.com,online_service,no,,en,"WriterPro is a grammar and writing-assistance software and browser tool from the makers of WriterPro, and I recognise it as a writing-help service rather than a news outlet.",true,ok,1
+89102,myvirtua.org,unknown,unknown,,unknown,"I do not recognise the domain myvirtua.org, so I have no grounded knowledge of what it does.",false,ok,1
+90986,nikka-home.co.jp,unknown,unknown,,unknown,"I do not recognise this specific domain or the organisation behind it, so I cannot say what the site does.",false,ok,1
+91234,chatzone.jp,unknown,unknown,,unknown,I do not recognise chatzone.jp as a specific site; the name alone suggests a chat or community service but I have no grounded knowledge of it.,false,ok,1
+91683,peladas69.com,unknown,unknown,,unknown,"I do not recognise the domain peladas69.com; the name alone suggests a Portuguese-style term with a number, but that is not knowledge of the site.",false,ok,1
+91905,arrogancedanderuntruth.com,unknown,unknown,,unknown,"I do not recognise this specific domain name, so I have no grounded knowledge of what the site does.",false,ok,1
+92282,touchmed.ru,unknown,unknown,,unknown,"I do not recognise the domain touchmed.ru as a specific site or organisation, so I have no grounded knowledge of its function.",false,ok,1
+92993,cgmmssy.in,unknown,unknown,,unknown,"I do not recognise the domain cgmmssy.in as a specific site or organisation, so its function and language cannot be established.",false,ok,1
+93081,ctet.nic.in,public_civic,no,,en,"CTET is the Central Teacher Eligibility Test website run by the Central Board of Secondary Education in India under the nic.in government domain; it provides exam notices and information, not news coverage.",true,ok,1
+94306,olchamarket.uz,unknown,unknown,,unknown,"I do not recognise the domain olchamarket.uz as a specific site or organisation, so I cannot describe its function; the .uz suffix and name wording are not evidence.",false,ok,1
+94556,radioua.net,unknown,unknown,,unknown,"I do not recognise the domain radioua.net as a specific site or organisation, so I cannot ground its function or language.",false,ok,1
+95004,terongganas.live,unknown,unknown,,unknown,I do not recognise the domain terongganas.live; the name suggests a Terengganu-related site but I have no grounded knowledge of what it does.,false,ok,1
+96178,dila.edu.tw,education_research,no,,zh-Hant;en,"I recognise dila.edu.tw as the website of Dharma Drum Institute of Liberal Arts, a university in Taiwan, so it is an education site rather than a news publisher.",true,ok,1
+96271,safe.ai,education_research,no,,en,"I recognise safe.ai as the website of the Center for AI Safety, a nonprofit AI research organisation that publishes its research, statements and courses rather than news.",true,ok,1
+96566,gogowell.com,unknown,unknown,,unknown,"I do not recognise the domain gogowell.com as a specific site or organisation, so I have no grounded knowledge of what it does.",false,ok,1
+97005,15five.com,online_service,no,,en,"15Five is a SaaS platform for employee check-ins, performance reviews and engagement surveys, used by businesses through its web app.",true,ok,1
+97030,melapelogays.com,unknown,unknown,,unknown,I do not recognise the domain melapelogays.com and have no grounded knowledge of what it does.,false,ok,1
+98013,ugoerp.com,unknown,unknown,,unknown,I do not recognise the domain ugoerp.com and have no grounded knowledge of what it does.,false,ok,1
+99755,checkpointcloudsec.com,unknown,unknown,,unknown,I do not recognise this specific domain; the name suggests a cloud security vendor but that is only a guess from the wording.,false,ok,1
+99978,zeus138holo.com,unknown,unknown,,unknown,I do not recognise the domain zeus138holo.com and have no grounded knowledge of what it does; the name alone suggests nothing reliable.,false,ok,1

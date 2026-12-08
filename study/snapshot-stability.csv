@@ -1,0 +1,7 @@
+run_a,dates_a,run_b,dates_b,shared,agree,agree_true,agree_false,flips_true_to_false,flips_false_to_true,flips_withheld
+agentview-2026-10-31,2026-10-31,domaininfo-2026-11-10,2026-11-10/11,227,226,141,85,0,1,0
+agentview-2026-10-31,2026-10-31,domaininfo-tranco-PY2NJ,2026-11-12/13,3250,3249,3090,159,0,1,0
+agentview-2026-10-31,2026-10-31,domaininfo-steinacker-2026-11-25,2026-11-25,149,149,107,42,0,0,0
+domaininfo-2026-11-10,2026-11-10/11,domaininfo-tranco-PY2NJ,2026-11-12/13,3635,3635,2840,795,0,0,0
+domaininfo-2026-11-10,2026-11-10/11,domaininfo-steinacker-2026-11-25,2026-11-25,3948,3948,2886,1062,0,0,0
+domaininfo-tranco-PY2NJ,2026-11-12/13,domaininfo-steinacker-2026-11-25,2026-11-25,1489,1489,1166,323,0,0,0

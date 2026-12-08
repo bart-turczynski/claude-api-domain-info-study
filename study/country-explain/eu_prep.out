@@ -1,0 +1,96 @@
+
+===== Assignment A: EU non-news names 8296, refused 150, expected 51.2, O/E 2.93
+
+[A] EU non-news by member state (states with < 3 refusals pooled)
+  group                          names  refused  expected    O/E  excess
+  fr                               888       25       5.6   4.47    19.4
+  de                              1949       30      12.7   2.37    17.3
+  pl                               691       20       4.2   4.81    15.8
+  nl                               549       12       3.3   3.62     8.7
+  bg                               117        8       0.7  12.13     7.3
+  es                               468        9       3.1   2.95     5.9
+  hu                               222        7       1.3   5.60     5.7
+  it                               768        9       4.7   1.92     4.3
+  be                               203        4       1.3   3.12     2.7
+  ro                               239        4       1.3   3.04     2.7
+  gr                               266        4       1.6   2.54     2.4
+  sk                               147        3       0.9   3.42     2.1
+  cz                               378        4       2.3   1.75     1.7
+  se                               240        3       1.5   2.04     1.5
+  other EU                        1171        8       7.0   1.14     1.0
+  top 3 states carry 52.6 of 98.8 excess (53%)
+
+[A] EU non-news by Curlie kind (pooling of kinds with < 3 refusals not in the plan)
+  group                          names  refused  expected    O/E  excess
+  no Curlie                       4451       89      25.3   3.52    63.7
+  World only                      3026       57      20.2   2.82    36.8
+  other kinds                      819        4       5.7   0.70    -1.7
+
+[A] EU non-news, press family vs retained (refused and O/E columns not in the plan)
+  group                          names  refused  expected    O/E  excess
+  retained                        8052      121      49.5   2.44    71.5
+  press family                     244       29       1.7  17.29    27.3
+  press family: rank bands {0: 1, 1: 28, 2: 106, 3: 109}; top kinds [('no Curlie', 120), ('World only', 89), ('Regional', 14), ('Reference', 7), ('Kids_and_Teens', 3)]
+  retained: rank bands {0: 22, 1: 523, 2: 2941, 3: 4566}; top kinds [('no Curlie', 4331), ('World only', 2937), ('Regional', 271), ('Reference', 176), ('Computers', 59)]
+  EU non-news refusals by ledger requester: [('(not in ledger)', 141), ('CEDRO', 2), ('Groupe Sud Ouest', 1), ('Marie Clare', 1), ('News Media Alliance', 1), ('DPG Media', 1), ('Danish Rights Alliance', 1), ('Cote Maison', 1)]
+
+===== Assignment B: EU non-news names 4932, refused 62, expected 33.7, O/E 1.84
+
+[B] EU non-news by member state (states with < 3 refusals pooled)
+  group                          names  refused  expected    O/E  excess
+  nl                               338        7       2.4   2.96     4.6
+  de                              1190       13       8.4   1.54     4.6
+  se                               214        6       1.5   4.12     4.5
+  pl                               250        6       1.7   3.45     4.3
+  other EU                        1272       12       8.5   1.41     3.5
+  bg                                59        3       0.3   9.37     2.7
+  es                               410        5       2.8   1.77     2.2
+  fr                               827        7       5.7   1.23     1.3
+  it                               372        3       2.4   1.23     0.6
+  top 3 states carry 13.8 of 28.3 excess (49%)
+
+[B] EU non-news by Curlie kind (pooling of kinds with < 3 refusals not in the plan)
+  group                          names  refused  expected    O/E  excess
+  no Curlie                       1635       30      10.5   2.86    19.5
+  World only                      2112       28      14.4   1.95    13.6
+  other kinds                     1185        4       8.9   0.45    -4.9
+
+[B] EU non-news, press family vs retained (refused and O/E columns not in the plan)
+  group                          names  refused  expected    O/E  excess
+  retained                        4822       52      32.9   1.58    19.1
+  press family                     110       10       0.9  11.64     9.1
+  press family: rank bands {0: 1, 1: 17, 2: 63, 3: 29}; top kinds [('World only', 49), ('no Curlie', 31), ('Regional', 12), ('Reference', 7), ('Society', 3)]
+  retained: rank bands {0: 30, 1: 448, 2: 2237, 3: 2107}; top kinds [('World only', 2063), ('no Curlie', 1604), ('Regional', 319), ('Business', 243), ('Reference', 174)]
+  EU non-news refusals by ledger requester: [('(not in ledger)', 58), ('Danish Rights Alliance', 2), ('EBRA', 1), ('DPG Media', 1)]
+
+===== Assignment C: EU non-news names 7537, refused 90, expected 44.6, O/E 2.02
+
+[C] EU non-news by member state (states with < 3 refusals pooled)
+  group                          names  refused  expected    O/E  excess
+  pl                               721       20       4.2   4.76    15.8
+  nl                               384        9       2.3   3.96     6.7
+  bg                               173        7       1.0   6.85     6.0
+  hu                               248        7       1.4   4.97     5.6
+  be                               192        4       1.2   3.46     2.8
+  es                               545        6       3.2   1.89     2.8
+  de                              1467       12       9.3   1.29     2.7
+  ro                               255        4       1.4   2.96     2.6
+  sk                               138        3       0.8   3.79     2.2
+  cz                               334        4       1.9   2.10     2.1
+  it                               661        5       3.7   1.37     1.3
+  other EU                        2419        9      14.4   0.63    -5.4
+  top 3 states carry 28.5 of 45.4 excess (63%)
+
+[C] EU non-news by Curlie kind (pooling of kinds with < 3 refusals not in the plan)
+  group                          names  refused  expected    O/E  excess
+  no Curlie                       4188       50      23.2   2.16    26.8
+  World only                      2377       37      14.8   2.50    22.2
+  other kinds                      972        3       6.6   0.45    -3.6
+
+[C] EU non-news, press family vs retained (refused and O/E columns not in the plan)
+  group                          names  refused  expected    O/E  excess
+  retained                        7368       77      43.5   1.77    33.5
+  press family                     169       13       1.1  12.32    11.9
+  press family: rank bands {1: 9, 2: 73, 3: 87}; top kinds [('no Curlie', 82), ('World only', 61), ('Regional', 12), ('Reference', 7), ('Kids_and_Teens', 2)]
+  retained: rank bands {0: 11, 1: 323, 2: 2628, 3: 4406}; top kinds [('no Curlie', 4106), ('World only', 2316), ('Regional', 281), ('Reference', 166), ('Computers', 123)]
+  EU non-news refusals by ledger requester: [('(not in ledger)', 89), ('News Media Alliance', 1)]

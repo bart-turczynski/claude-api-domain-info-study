@@ -1,0 +1,50 @@
+Ledger names in the 100k: 837
+  all            in ledger 457/837 (54.6%), not 1235/99163 (1.25%)
+  news-like      in ledger 395/655 (60.3%), not 681/5446 (12.50%)
+  not news-like  in ledger 62/182 (34.1%), not 554/93717 (0.59%)
+  News Media Alliance                                199/253
+  Nexstar                                            0/66
+  DCN - Hearst Magazines, Hearst Newspapers, Hearst  29/63
+  CEDRO                                              14/44
+  DCN - Warner Brothers Discovery                    0/32
+  Mediebedriftenes Klareringstjeneste (the Norwegian 0/29
+  DPG Media                                          18/22
+  Belga                                              10/21
+  DCN - News Corp                                    20/20
+  DCN - Conde Naste                                  18/18
+  EBRA                                               13/13
+  Advance Publications                               12/12
+  Danish Rights Alliance                             8/11
+  DCN - Voxmedia                                     10/10
+
+Refusal by class and rank band: {'other0': '1.9%', 'other1': '1.3%', 'other2': '0.8%', 'other3': '0.4%', 'news0': '45.8%', 'news1': '29.5%', 'news2': '17.7%', 'news3': '11.9%'}
+  Amazon / license               26 names   22 refused, expected   7.1, O/E 3.12
+  Anthropic / lawsuit            15 names   14 refused, expected   3.1, O/E 4.57
+  Anthropic / license             2 names    2 refused, expected   0.8, O/E 2.65
+  Anthropic / partnership         3 names    0 refused, expected   0.5, O/E 0.00
+  Apple / license                60 names   48 refused, expected  16.3, O/E 2.94
+  Google / license                4 names    4 refused, expected   1.7, O/E 2.39
+  Google / partnership           25 names   15 refused, expected   7.6, O/E 1.98
+  Meta / license                 40 names   34 refused, expected  11.2, O/E 3.05
+  Microsoft / license            32 names   29 refused, expected   8.5, O/E 3.41
+  Microsoft / partnership        22 names   18 refused, expected   6.9, O/E 2.61
+  Mistral / license               1 names    1 refused, expected   0.3, O/E 3.38
+  OpenAI / license               78 names   61 refused, expected  22.7, O/E 2.68
+  OpenAI / partnership            2 names    0 refused, expected   0.6, O/E 0.00
+  Perplexity / license            2 names    0 refused, expected   0.0, O/E 0.00
+  Perplexity / partnership       34 names   22 refused, expected   9.5, O/E 2.31
+  ProRata / license              28 names   23 refused, expected   8.9, O/E 2.59
+  any non-Anthropic deal        165 names  113 refused, expected  44.8, O/E 2.52
+
+Names with exactly one non-Anthropic partner, by partner:
+  Amazon                          2 names    2 refused, expected   0.6, O/E 3.15
+  Apple                          21 names   16 refused, expected   5.3, O/E 3.00
+  Google                          5 names    0 refused, expected   1.2, O/E 0.00
+  Meta                            4 names    0 refused, expected   1.2, O/E 0.00
+  Microsoft                       8 names    5 refused, expected   2.0, O/E 2.50
+  Mistral                         1 names    1 refused, expected   0.3, O/E 3.38
+  OpenAI                         18 names    6 refused, expected   4.1, O/E 1.48
+  Perplexity                     12 names    3 refused, expected   2.0, O/E 1.50
+  ProRata                        12 names    9 refused, expected   3.0, O/E 3.00
+  one partner, any               83 names   42 refused, expected  19.8, O/E 2.12
+  two or more partners           82 names   71 refused, expected  25.0, O/E 2.84

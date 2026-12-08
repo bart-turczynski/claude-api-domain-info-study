@@ -1,0 +1,61 @@
+section,match_kind,band,names_in_band,names_matched
+Low Effort Articles,root,1-1000,1000,1
+Low Effort Articles,root,1001-10000,9000,0
+Low Effort Articles,root,10001-50000,40000,3
+Low Effort Articles,root,50001-100000,50000,3
+Low Effort Articles,root,all,100000,7
+Low Effort Articles,path,1-1000,1000,2
+Low Effort Articles,path,1001-10000,9000,0
+Low Effort Articles,path,10001-50000,40000,3
+Low Effort Articles,path,50001-100000,50000,1
+Low Effort Articles,path,all,100000,6
+Low Effort Articles,subdomain,1-1000,1000,1
+Low Effort Articles,subdomain,1001-10000,9000,1
+Low Effort Articles,subdomain,10001-50000,40000,0
+Low Effort Articles,subdomain,50001-100000,50000,0
+Low Effort Articles,subdomain,all,100000,2
+Misleading Ad Websites,root,1-1000,1000,0
+Misleading Ad Websites,root,1001-10000,9000,1
+Misleading Ad Websites,root,10001-50000,40000,4
+Misleading Ad Websites,root,50001-100000,50000,3
+Misleading Ad Websites,root,all,100000,8
+Misleading Ad Websites,path,1-1000,1000,5
+Misleading Ad Websites,path,1001-10000,9000,17
+Misleading Ad Websites,path,10001-50000,40000,25
+Misleading Ad Websites,path,50001-100000,50000,9
+Misleading Ad Websites,path,all,100000,56
+Misleading Ad Websites,subdomain,1-1000,1000,1
+Misleading Ad Websites,subdomain,1001-10000,9000,0
+Misleading Ad Websites,subdomain,10001-50000,40000,1
+Misleading Ad Websites,subdomain,50001-100000,50000,1
+Misleading Ad Websites,subdomain,all,100000,3
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",root,1-1000,1000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",root,1001-10000,9000,2
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",root,10001-50000,40000,3
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",root,50001-100000,50000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",root,all,100000,5
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",path,1-1000,1000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",path,1001-10000,9000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",path,10001-50000,40000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",path,50001-100000,50000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",path,all,100000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",subdomain,1-1000,1000,1
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",subdomain,1001-10000,9000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",subdomain,10001-50000,40000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",subdomain,50001-100000,50000,0
+"Viruses, Tampered Downloads, Fake Versions of Real Websites",subdomain,all,100000,1
+all sections,root,1-1000,1000,1
+all sections,root,1001-10000,9000,3
+all sections,root,10001-50000,40000,10
+all sections,root,50001-100000,50000,6
+all sections,root,all,100000,20
+all sections,path,1-1000,1000,7
+all sections,path,1001-10000,9000,17
+all sections,path,10001-50000,40000,28
+all sections,path,50001-100000,50000,10
+all sections,path,all,100000,62
+all sections,subdomain,1-1000,1000,3
+all sections,subdomain,1001-10000,9000,1
+all sections,subdomain,10001-50000,40000,1
+all sections,subdomain,50001-100000,50000,1
+all sections,subdomain,all,100000,6

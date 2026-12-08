@@ -1,0 +1,9 @@
+{
+ "source": "psl",
+ "url": "https://publicsuffix.org/list/public_suffix_list.dat",
+ "user_agent": "claude-domain-info-study/1.0 (research)",
+ "fetched_utc": "2026-11-13T17:44:28Z",
+ "bytes": 339788,
+ "sha256": "8576b335b871dea99dc0fccd04138311bd43f7a8da256c31bf964f11e2f7c179",
+ "complete": true
+}

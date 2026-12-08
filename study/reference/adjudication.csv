@@ -1,0 +1,11 @@
+name,site_type,news_publisher,news_scope,language,audience_class,audience_countries,audience_region,note
+unsplash.com,community,no,,en,broad,,,second pass: localized directories are an international layer
+angrybirdsbigadventure.net,infrastructure,no,,zxx,broad,,,"first pass: operator identified, so infrastructure by operator"
+voice123.com,commerce,no,,en,broad,,,second pass: a marketplace is commerce (labels.md)
+upday.com,editorial,yes,general,de,regional,,eu,"first pass without the de focus: own newsroom, not an aggregator"
+unruly.co,corporate,no,,en,broad,,,"second pass: redirects to the acquirer, labelled by what it is now"
+anlian.co,infrastructure,no,,zxx,narrow,cn,,second pass: the operator is documented
+meta1s.com,parked_spam,no,,en,unknown,,,neither pass: a spam page gives no audience evidence
+decanter.com,editorial,no,,en,broad,gb,,second pass: states a worldwide readership; UK-centred content
+arc-dns.net,infrastructure,no,,zxx,broad,,,first pass: Arc XP serves publishers in many countries
+theathletic.com,editorial,yes,specialist,en,broad,us,,second pass: US-centred content
