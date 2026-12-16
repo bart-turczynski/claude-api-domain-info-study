@@ -1,6 +1,6 @@
 # claude-api-domain-info-study
 
-Code, data and source of the paper "What Claude will not fetch". On 2026-11-12/13 the study asked Claude's `domain_info` endpoint (`https://api.anthropic.com/api/web/domain_info`) about each domain of the Tranco top 100,000. It refused 1,692 of them. The paper describes which ones, and what they have in common.
+Code, data and source of the paper ["What Claude will not fetch"](https://www.alphaxiv.org/abs/2612.anthropic-api-web-domain-info-tranco) (DOI: [10.83249/tdbz-5253](https://doi.org/10.83249/tdbz-5253)). On 2026-11-12/13 the study asked Claude's `domain_info` endpoint (`https://api.anthropic.com/api/web/domain_info`) about each domain of the Tranco top 100,000. It refused 1,692 of them. The paper describes which ones, and what they have in common.
 
 ## Reproduce
 
